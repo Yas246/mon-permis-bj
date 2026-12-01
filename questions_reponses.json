@@ -114,8 +114,8 @@
         "image": null
       },
       {
-        "type": "image",
-        "content": "",
+        "type": "text",
+        "content": "3m",
         "image": null
       }
     ],
@@ -172,7 +172,8 @@
     "answer": [
       "a"
     ],
-    "page": 1
+    "page": 1,
+    "contextImages": []
   },
   {
     "id": 8,
@@ -184,8 +185,8 @@
         "image": null
       },
       {
-        "type": "image",
-        "content": "",
+        "type": "text",
+        "content": "5m",
         "image": null
       },
       {
@@ -453,7 +454,7 @@
     ],
     "page": 3,
     "contextImages": [
-      "/images_extraites/page_3_image_3.png"
+      "/images_extraites/page_3_image_7.png"
     ]
   },
   {
@@ -487,7 +488,7 @@
     ],
     "page": 3,
     "contextImages": [
-      "/images_extraites/page_3_image_4.png"
+      "/images_extraites/page_3_image_3.png"
     ]
   },
   {
@@ -515,7 +516,7 @@
     ],
     "page": 3,
     "contextImages": [
-      "/images_extraites/page_3_image_5.png"
+      "/images_extraites/page_3_image_4.png"
     ]
   },
   {
@@ -543,7 +544,7 @@
     ],
     "page": 3,
     "contextImages": [
-      "/images_extraites/page_3_image_6.png"
+      "/images_extraites/page_3_image_5.png"
     ]
   },
   {
@@ -576,7 +577,7 @@
     ],
     "page": 3,
     "contextImages": [
-      "/images_extraites/page_3_image_7.png"
+      "/images_extraites/page_3_image_6.png"
     ]
   },
   {
@@ -609,7 +610,7 @@
     ],
     "page": 4,
     "contextImages": [
-      "/images_extraites/page_4_image_1.png"
+      "/images_extraites/page_4_image_2.png"
     ]
   },
   {
@@ -637,7 +638,7 @@
     ],
     "page": 4,
     "contextImages": [
-      "/images_extraites/page_4_image_2.png"
+      "/images_extraites/page_4_image_3.png"
     ]
   },
   {
@@ -670,7 +671,7 @@
     ],
     "page": 4,
     "contextImages": [
-      "/images_extraites/page_4_image_3.png"
+      "/images_extraites/page_4_image_4.png"
     ]
   },
   {
@@ -704,8 +705,39 @@
     ],
     "page": 4,
     "contextImages": [
-      "/images_extraites/page_4_image_4.png"
+      "/images_extraites/page_4_image_1.png"
     ]
+  },
+  {
+    "id": 26,
+    "question": "En agglomération, les panneaux de danger sont implantés à quelle distance du danger ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "150m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "200m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "50m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "250m",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 5,
+    "contextImages": []
   },
   {
     "id": 27,
@@ -823,7 +855,7 @@
     ],
     "page": 5,
     "contextImages": [
-      "/images_extraites/page_5_image_3.png"
+      "/images_extraites/page_5_image_1.png"
     ]
   },
   {
@@ -851,7 +883,7 @@
     ],
     "page": 5,
     "contextImages": [
-      "/images_extraites/page_5_image_4.png"
+      "/images_extraites/page_5_image_2.png"
     ]
   },
   {
@@ -884,7 +916,7 @@
     ],
     "page": 5,
     "contextImages": [
-      "/images_extraites/page_5_image_5.png"
+      "/images_extraites/page_5_image_3.png"
     ]
   },
   {
@@ -910,7 +942,10 @@
     "answer": [
       "b"
     ],
-    "page": 5
+    "page": 5,
+    "contextImages": [
+      "/images_extraites/page_5_image_4.png"
+    ]
   },
   {
     "id": 34,
@@ -935,7 +970,39 @@
     "answer": [
       "c"
     ],
-    "page": 5
+    "page": 5,
+    "contextImages": [
+      "/images_extraites/page_5_image_5.png"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "A la vue du panneau B6a1 :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je peux m'arrêter avant ou après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux stationner après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux stationner avant le panneau",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 7,
+    "contextImages": [
+      "/images_extraites/page_6_image_7.png"
+    ]
   },
   {
     "id": 36,
@@ -1080,6 +1147,66 @@
     ]
   },
   {
+    "id": 41,
+    "question": "La balise J4 annonce :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Un virage très dangereux",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Une déviation prochaine",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Un rétrécissement de la chaussée",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 8,
+    "contextImages": [
+      "/images_extraites/page_6_image_6.png"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Sur les bandes et les pistes cyclables",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Les automobilistes peuvent s'arrêter pour prendre un passager",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Les piétons peuvent circuler",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Les automobilistes peuvent stationner en cas de panne",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rien de tout ce qui précède",
+        "image": null
+      }
+    ],
+    "answer": [
+      "d"
+    ],
+    "page": 8,
+    "contextImages": []
+  },
+  {
     "id": 43,
     "question": "Le panneau A25 signifie :",
     "choices": [
@@ -1111,7 +1238,7 @@
     ],
     "page": 7,
     "contextImages": [
-      "/images_extraites/page_7_image_1.png"
+      "/images_extraites/page_7_image_5.png"
     ]
   },
   {
@@ -1139,7 +1266,7 @@
     ],
     "page": 7,
     "contextImages": [
-      "/images_extraites/page_7_image_2.png"
+      "/images_extraites/page_7_image_1.png"
     ]
   },
   {
@@ -1167,7 +1294,7 @@
     ],
     "page": 7,
     "contextImages": [
-      "/images_extraites/page_7_image_3.png"
+      "/images_extraites/page_7_image_2.png"
     ]
   },
   {
@@ -1185,9 +1312,9 @@
         "image": null
       },
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_7_image_1.png"
+        "type": "text",
+        "content": "0m",
+        "image": null
       }
     ],
     "answer": [
@@ -1195,7 +1322,7 @@
     ],
     "page": 7,
     "contextImages": [
-      "/images_extraites/page_7_image_4.png"
+      "/images_extraites/page_7_image_2.png"
     ]
   },
   {
@@ -1223,7 +1350,35 @@
     ],
     "page": 7,
     "contextImages": [
-      "/images_extraites/page_7_image_5.png"
+      "/images_extraites/page_7_image_3.png"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "A la vue du panneau B1, quel panneau l'usager venant en sens inverse aurait rencontré ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Le panneau \"priorité par rapport à la circulation venant en sens inverse\"",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le panneau \"céder le passage à la circulation venant en sens inverse\"",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le panneau \"circulation à sens unique\"",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 9,
+    "contextImages": [
+      "/images_extraites/page_7_image_4.png"
     ]
   },
   {
@@ -1334,9 +1489,7 @@
       "a"
     ],
     "page": 8,
-    "contextImages": [
-      "/images_extraites/page_8_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 53,
@@ -1399,7 +1552,10 @@
     "answer": [
       "b"
     ],
-    "page": 8
+    "page": 8,
+    "contextImages": [
+      "/images_extraites/page_8_image_4.png"
+    ]
   },
   {
     "id": 55,
@@ -1432,6 +1588,39 @@
     "page": 9,
     "contextImages": [
       "/images_extraites/page_9_image_1.png"
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Que signifie le panneau B27",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Arrêt d'autobus",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Parking réservé aux autobus",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Voie réservée aux véhicules de transport en commun de personnes",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Arrêt obligatoire aux autobus",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 10,
+    "contextImages": [
+      "/images_extraites/page_9_image_6.png"
     ]
   },
   {
@@ -1529,6 +1718,34 @@
     ]
   },
   {
+    "id": 60,
+    "question": "Le panneau B29(2) :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Ne concerne pas les motocyclettes roulant à moins de 60km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Concerne tout véhicule à moteur roulant à moins de 60km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Concerne seulement les véhicules automobiles roulant à moins de 60km/h",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 11,
+    "contextImages": [
+      "/images_extraites/page_9_image_5.jpeg"
+    ]
+  },
+  {
     "id": 61,
     "question": "Le panneau B8 interdit l’accès :",
     "choices": [
@@ -1555,6 +1772,67 @@
     "page": 10,
     "contextImages": [
       "/images_extraites/page_10_image_1.png"
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Que signifie le panneau B13 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Accès interdit aux véhicules pesant 5,5T",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Accès interdit aux véhicules pesant plus de 5,5T",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Accès interdit aux véhicules pesant moins de 5,5T",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 12,
+    "contextImages": [
+      "/images_extraites/page_10_image_2.png"
+    ]
+  },
+  {
+    "id": 63,
+    "question": "Le panneau B14(4) concerne",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Les véhicules de transport en commun de personnes",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Les véhicules de transport de marchandises",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Tout véhicule de transport",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Tout véhicule de tourisme",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 12,
+    "contextImages": [
+      "/images_extraites/page_10_image_4.png"
     ]
   },
   {
@@ -1586,9 +1864,7 @@
       "b"
     ],
     "page": 10,
-    "contextImages": [
-      "/images_extraites/page_10_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 65,
@@ -1643,7 +1919,7 @@
     ],
     "page": 10,
     "contextImages": [
-      "/images_extraites/page_10_image_4.png"
+      "/images_extraites/page_10_image_3.png"
     ]
   },
   {
@@ -1914,7 +2190,7 @@
     ],
     "page": 12,
     "contextImages": [
-      "/images_extraites/page_12_image_2.png"
+      "/images_extraites/page_12_image_7.png"
     ]
   },
   {
@@ -1942,7 +2218,7 @@
     ],
     "page": 12,
     "contextImages": [
-      "/images_extraites/page_12_image_3.png"
+      "/images_extraites/page_12_image_2.png"
     ]
   },
   {
@@ -1976,7 +2252,7 @@
     ],
     "page": 12,
     "contextImages": [
-      "/images_extraites/page_12_image_4.png"
+      "/images_extraites/page_12_image_3.png"
     ]
   },
   {
@@ -2004,7 +2280,7 @@
     ],
     "page": 12,
     "contextImages": [
-      "/images_extraites/page_12_image_5.png"
+      "/images_extraites/page_12_image_4.png"
     ]
   },
   {
@@ -2034,7 +2310,7 @@
     ],
     "page": 12,
     "contextImages": [
-      "/images_extraites/page_12_image_6.png"
+      "/images_extraites/page_12_image_5.png"
     ]
   },
   {
@@ -2062,7 +2338,7 @@
     ],
     "page": 12,
     "contextImages": [
-      "/images_extraites/page_12_image_7.png"
+      "/images_extraites/page_12_image_6.png"
     ]
   },
   {
@@ -2118,9 +2394,7 @@
       "c"
     ],
     "page": 13,
-    "contextImages": [
-      "/images_extraites/page_13_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 83,
@@ -2151,9 +2425,7 @@
       "b"
     ],
     "page": 13,
-    "contextImages": [
-      "/images_extraites/page_13_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 84,
@@ -2185,9 +2457,7 @@
       "d"
     ],
     "page": 13,
-    "contextImages": [
-      "/images_extraites/page_13_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 85,
@@ -2213,9 +2483,7 @@
       "c"
     ],
     "page": 13,
-    "contextImages": [
-      "/images_extraites/page_13_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 86,
@@ -2241,9 +2509,7 @@
       "a"
     ],
     "page": 13,
-    "contextImages": [
-      "/images_extraites/page_13_image_5.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 87,
@@ -2294,9 +2560,7 @@
       "c"
     ],
     "page": 14,
-    "contextImages": [
-      "/images_extraites/page_14_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 89,
@@ -2322,9 +2586,33 @@
       "b"
     ],
     "page": 14,
-    "contextImages": [
-      "/images_extraites/page_14_image_2.png"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 90,
+    "question": "A une distance raisonnable du feu orange fixe ; je me prépare",
+    "choices": [
+      {
+        "type": "text",
+        "content": "A passer",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A m'arrêter",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A céder le passage",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 17,
+    "contextImages": []
   },
   {
     "id": 91,
@@ -2350,9 +2638,7 @@
       "c"
     ],
     "page": 14,
-    "contextImages": [
-      "/images_extraites/page_14_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 92,
@@ -2378,9 +2664,7 @@
       "a"
     ],
     "page": 14,
-    "contextImages": [
-      "/images_extraites/page_14_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 93,
@@ -2406,9 +2690,7 @@
       "b"
     ],
     "page": 14,
-    "contextImages": [
-      "/images_extraites/page_14_image_5.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 94,
@@ -2434,9 +2716,7 @@
       "b"
     ],
     "page": 14,
-    "contextImages": [
-      "/images_extraites/page_14_image_6.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 95,
@@ -2462,9 +2742,7 @@
       "a"
     ],
     "page": 15,
-    "contextImages": [
-      "/images_extraites/page_15_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 96,
@@ -2495,9 +2773,7 @@
       "a"
     ],
     "page": 15,
-    "contextImages": [
-      "/images_extraites/page_15_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 97,
@@ -2528,9 +2804,7 @@
       "c"
     ],
     "page": 15,
-    "contextImages": [
-      "/images_extraites/page_15_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 98,
@@ -2561,9 +2835,7 @@
       "c"
     ],
     "page": 15,
-    "contextImages": [
-      "/images_extraites/page_15_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 99,
@@ -2590,9 +2862,7 @@
       "c"
     ],
     "page": 15,
-    "contextImages": [
-      "/images_extraites/page_15_image_5.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 100,
@@ -2673,9 +2943,7 @@
       "a"
     ],
     "page": 16,
-    "contextImages": [
-      "/images_extraites/page_16_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 103,
@@ -2702,7 +2970,7 @@
     ],
     "page": 16,
     "contextImages": [
-      "/images_extraites/page_16_image_2.png"
+      "/images_extraites/page_16_image_1.png"
     ]
   },
   {
@@ -2730,7 +2998,7 @@
     ],
     "page": 16,
     "contextImages": [
-      "/images_extraites/page_16_image_3.png"
+      "/images_extraites/page_16_image_2.png"
     ]
   },
   {
@@ -2757,9 +3025,7 @@
       "b"
     ],
     "page": 16,
-    "contextImages": [
-      "/images_extraites/page_16_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 106,
@@ -2786,7 +3052,7 @@
     ],
     "page": 16,
     "contextImages": [
-      "/images_extraites/page_16_image_5.png"
+      "/images_extraites/page_16_image_2.png"
     ]
   },
   {
@@ -2812,7 +3078,10 @@
     "answer": [
       "c"
     ],
-    "page": 16
+    "page": 16,
+    "contextImages": [
+      "/images_extraites/page_16_image_3.png"
+    ]
   },
   {
     "id": 108,
@@ -2837,7 +3106,10 @@
     "answer": [
       "b"
     ],
-    "page": 16
+    "page": 16,
+    "contextImages": [
+      "/images_extraites/page_16_image_4.png"
+    ]
   },
   {
     "id": 109,
@@ -2897,6 +3169,258 @@
     ]
   },
   {
+    "id": 111,
+    "question": "A quelle vitesse peut-on rouler à la vue du panneau B43 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "A 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A plus de 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A la vitesse réglementaire",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A moins de 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rien de tout ce qui précède",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "page": 22,
+    "contextImages": [
+      "/images_extraites/page_17_image_3.png"
+    ]
+  },
+  {
+    "id": 112,
+    "question": "A la vue du panneau B43 :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je respecte une vitesse de 30 km/h obligatoirement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux faire plus de 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux faire moins de 30 km/h",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "c"
+    ],
+    "page": 22,
+    "contextImages": [
+      "/images_extraites/page_17_image_3.png"
+    ]
+  },
+  {
+    "id": 113,
+    "question": "Quelles sont les précautions à prendre pour aborder un virage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Garder la même vitesse pour vite aborder le virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Ralentir avant d'aborder le virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rouler au milieu de la chaussée avant d'atteindre le virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Bien serrer la droite avant d'aborder le virage",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "page": 23,
+    "contextImages": []
+  },
+  {
+    "id": 114,
+    "question": "Que signifie le panneau B2c ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Interdiction de tourner à gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdiction de faire marche arrière",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdiction de faire demi-tour jusqu'à la prochaine intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdiction de faire marche arrière jusqu'à la prochaine intersection incluse",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 23,
+    "contextImages": [
+      "/images_extraites/page_17_image_4.png"
+    ]
+  },
+  {
+    "id": 115,
+    "question": "A la vue du panneau B6a1 :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je peux stationner avant ou après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux stationner après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux stationner avant le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je ne peux stationner ni avant ni après le panneau",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 26,
+    "contextImages": [
+      "/images_extraites/page_17_image_5.png"
+    ]
+  },
+  {
+    "id": 116,
+    "question": "A la vue du panneau B21b :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je peux tourner à droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux tourner à gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je vais tout droit à la prochaine intersection",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 26,
+    "contextImages": [
+      "/images_extraites/page_18_image_2.png"
+    ]
+  },
+  {
+    "id": 117,
+    "question": "Que signifie le panneau B43",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Stationnement interdit à 30m devant le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Stationnement interdit à 30m après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Fin de vitesse minimale obligatoire",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 26,
+    "contextImages": [
+      "/images_extraites/page_18_image_1.png"
+    ]
+  },
+  {
+    "id": 118,
+    "question": "Que signifie le panneau C12 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Obligation d'aller tout droit après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Obligation d'aller tout droit jusqu'à la prochaine intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Circulation à sens unique",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 26,
+    "contextImages": [
+      "/images_extraites/page_18_image_3.jpeg"
+    ]
+  },
+  {
     "id": 119,
     "question": "Que signifie le panneau A21b ?",
     "choices": [
@@ -2921,7 +3445,7 @@
     ],
     "page": 18,
     "contextImages": [
-      "/images_extraites/page_18_image_1.png"
+      "/images_extraites/page_18_image_4.png"
     ]
   },
   {
@@ -2955,7 +3479,7 @@
     ],
     "page": 18,
     "contextImages": [
-      "/images_extraites/page_18_image_2.png"
+      "/images_extraites/page_18_image_5.png"
     ]
   },
   {
@@ -2991,7 +3515,42 @@
     ],
     "page": 19,
     "contextImages": [
-      "/images_extraites/page_19_image_1.png"
+      "/images_extraites/page_19_image_4.jpeg"
+    ]
+  },
+  {
+    "id": 123,
+    "question": "Quels sont les panneaux qui mettent fin à ce panneau (B3) ?",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_19_image_1.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_19_image_2.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_19_image_3.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "page": 28,
+    "contextImages": [
+      "/images_extraites/page_19_image_5.png"
     ]
   },
   {
@@ -3020,9 +3579,7 @@
       "c"
     ],
     "page": 19,
-    "contextImages": [
-      "/images_extraites/page_19_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 125,
@@ -3053,9 +3610,7 @@
       "a"
     ],
     "page": 19,
-    "contextImages": [
-      "/images_extraites/page_19_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 126,
@@ -3094,13 +3649,11 @@
       "d"
     ],
     "page": 19,
-    "contextImages": [
-      "/images_extraites/page_19_image_4.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 127,
-    "question": "A la vue du panneau A18-1:",
+    "question": "A la vue du panneau A18-1 :",
     "choices": [
       {
         "type": "text",
@@ -3121,9 +3674,9 @@
     "answer": [
       "c"
     ],
-    "page": 20,
+    "page": 29,
     "contextImages": [
-      "/images_extraites/page_20_image_1.png"
+      "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png"
     ]
   },
   {
@@ -3184,7 +3737,7 @@
     ],
     "page": 20,
     "contextImages": [
-      "/images_extraites/page_20_image_3.png"
+      "/images_extraites/page_20_image_5.png"
     ]
   },
   {
@@ -3193,12 +3746,12 @@
     "choices": [
       {
         "type": "text",
-        "content": "une entrée d’agglomération",
+        "content": "une entrée d'agglomération",
         "image": null
       },
       {
         "type": "text",
-        "content": "une fin d’interdiction de klaxonner",
+        "content": "une fin d'interdiction de klaxonner",
         "image": null
       },
       {
@@ -3217,9 +3770,9 @@
       "c",
       "d"
     ],
-    "page": 20,
+    "page": 30,
     "contextImages": [
-      "/images_extraites/page_20_image_4.png"
+      "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png"
     ]
   },
   {
@@ -3253,7 +3806,7 @@
     ],
     "page": 20,
     "contextImages": [
-      "/images_extraites/page_20_image_5.png"
+      "/images_extraites/page_20_image_1.png"
     ]
   },
   {
@@ -3314,9 +3867,7 @@
       "c"
     ],
     "page": 20,
-    "contextImages": [
-      "/images_extraites/page_20_image_7.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 134,
@@ -3342,9 +3893,7 @@
       "a"
     ],
     "page": 21,
-    "contextImages": [
-      "/images_extraites/page_21_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 135,
@@ -3369,9 +3918,9 @@
     "answer": [
       "c"
     ],
-    "page": 21,
+    "page": 31,
     "contextImages": [
-      "/images_extraites/page_21_image_1.png"
+      "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png"
     ]
   },
   {
@@ -3404,7 +3953,7 @@
     ],
     "page": 21,
     "contextImages": [
-      "/images_extraites/page_21_image_2.png"
+      "/images_extraites/page_21_image_1.png"
     ]
   },
   {
@@ -3432,7 +3981,7 @@
     ],
     "page": 21,
     "contextImages": [
-      "/images_extraites/page_21_image_3.png"
+      "/images_extraites/page_21_image_4.png"
     ]
   },
   {
@@ -3467,7 +4016,7 @@
     ],
     "page": 21,
     "contextImages": [
-      "/images_extraites/page_21_image_4.png"
+      "/images_extraites/page_21_image_5.png"
     ]
   },
   {
@@ -3475,9 +4024,9 @@
     "question": "En rase campagne, le panneau AB1 est implanté à quelle distance de l’intersection ?",
     "choices": [
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_21_image_1.jpeg"
+        "type": "text",
+        "content": "0m",
+        "image": null
       },
       {
         "type": "text",
@@ -3505,7 +4054,7 @@
     ],
     "page": 21,
     "contextImages": [
-      "/images_extraites/page_21_image_5.png"
+      "/images_extraites/page_21_image_6.png"
     ]
   },
   {
@@ -3608,9 +4157,7 @@
       "a"
     ],
     "page": 22,
-    "contextImages": [
-      "/images_extraites/page_22_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 143,
@@ -3637,7 +4184,7 @@
     ],
     "page": 22,
     "contextImages": [
-      "/images_extraites/page_22_image_4.png"
+      "/images_extraites/page_22_image_6.jpeg"
     ]
   },
   {
@@ -3665,7 +4212,7 @@
     ],
     "page": 22,
     "contextImages": [
-      "/images_extraites/page_22_image_5.png"
+      "/images_extraites/page_22_image_3.png"
     ]
   },
   {
@@ -3699,7 +4246,8 @@
     ],
     "page": 22,
     "contextImages": [
-      "/images_extraites/page_22_image_6.jpeg"
+      "/images_extraites/page_22_image_4.png",
+      "/images_extraites/page_22_image_5.png"
     ]
   },
   {
@@ -3728,7 +4276,7 @@
     ],
     "page": 23,
     "contextImages": [
-      "/images_extraites/page_23_image_1.png"
+      "/images_extraites/page_23_image_3.png"
     ]
   },
   {
@@ -3763,7 +4311,7 @@
     ],
     "page": 23,
     "contextImages": [
-      "/images_extraites/page_23_image_2.png"
+      "/images_extraites/page_23_image_4.png"
     ]
   },
   {
@@ -3786,7 +4334,7 @@
     ],
     "page": 23,
     "contextImages": [
-      "/images_extraites/page_23_image_3.png"
+      "/images_extraites/page_23_image_5.png"
     ]
   },
   {
@@ -3820,7 +4368,7 @@
     ],
     "page": 23,
     "contextImages": [
-      "/images_extraites/page_23_image_4.png"
+      "/images_extraites/page_23_image_2.png"
     ]
   },
   {
@@ -3849,7 +4397,7 @@
     ],
     "page": 23,
     "contextImages": [
-      "/images_extraites/page_23_image_5.png"
+      "/images_extraites/page_23_image_6.png"
     ]
   },
   {
@@ -3879,7 +4427,7 @@
     ],
     "page": 23,
     "contextImages": [
-      "/images_extraites/page_23_image_6.png"
+      "/images_extraites/page_23_image_1.png"
     ]
   },
   {
@@ -3941,9 +4489,7 @@
       "a"
     ],
     "page": 24,
-    "contextImages": [
-      "/images_extraites/page_24_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 154,
@@ -3974,9 +4520,7 @@
       "b"
     ],
     "page": 24,
-    "contextImages": [
-      "/images_extraites/page_24_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 155,
@@ -4009,7 +4553,7 @@
     ],
     "page": 24,
     "contextImages": [
-      "/images_extraites/page_24_image_2.png"
+      "/images_extraites/page_24_image_2.jpeg"
     ]
   },
   {
@@ -4037,7 +4581,7 @@
     ],
     "page": 24,
     "contextImages": [
-      "/images_extraites/page_24_image_3.png"
+      "/images_extraites/page_24_image_1.png"
     ]
   },
   {
@@ -4060,7 +4604,7 @@
     ],
     "page": 24,
     "contextImages": [
-      "/images_extraites/page_24_image_4.png"
+      "/images_extraites/page_24_image_3.png"
     ]
   },
   {
@@ -4146,9 +4690,9 @@
       "b",
       "d"
     ],
-    "page": 25,
+    "page": 34,
     "contextImages": [
-      "/images_extraites/page_25_image_1.png"
+      "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png"
     ]
   },
   {
@@ -4177,7 +4721,7 @@
     ],
     "page": 25,
     "contextImages": [
-      "/images_extraites/page_25_image_2.png"
+      "/images_extraites/page_25_image_3.png"
     ]
   },
   {
@@ -4205,9 +4749,7 @@
       "b"
     ],
     "page": 25,
-    "contextImages": [
-      "/images_extraites/page_25_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 164,
@@ -4233,9 +4775,39 @@
       "b"
     ],
     "page": 25,
-    "contextImages": [
-      "/images_extraites/page_25_image_4.png"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 165,
+    "question": "Les balises qui positionnent un virage sont :",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{6372ACD6-2DA8-44A3-A7FB-F88EFBFD9A61}.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{1B4B9938-3399-487A-9EF5-CE0134A6F606}.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{F9D7F8DE-1B92-4AF1-BC17-530303C297AC}.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{905A45C3-1EC7-40AF-8D5B-4D280057960F}.png"
+      }
+    ],
+    "answer": [
+      "a",
+      "d"
+    ],
+    "page": 34,
+    "contextImages": []
   },
   {
     "id": 166,
@@ -4256,9 +4828,7 @@
       "b"
     ],
     "page": 26,
-    "contextImages": [
-      "/images_extraites/page_26_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 167,
@@ -4350,9 +4920,7 @@
       "b"
     ],
     "page": 26,
-    "contextImages": [
-      "/images_extraites/page_26_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 170,
@@ -4414,7 +4982,7 @@
     ],
     "page": 27,
     "contextImages": [
-      "/images_extraites/page_27_image_2.jpeg"
+      "/images_extraites/page_27_image_1.jpeg"
     ]
   },
   {
@@ -4442,7 +5010,7 @@
     ],
     "page": 27,
     "contextImages": [
-      "/images_extraites/page_27_image_2.png"
+      "/images_extraites/page_27_image_2.jpeg"
     ]
   },
   {
@@ -4505,7 +5073,7 @@
     ],
     "page": 28,
     "contextImages": [
-      "/images_extraites/page_28_image_1.png"
+      "/images_extraites/page_28_image_1.jpeg"
     ]
   },
   {
@@ -4527,9 +5095,7 @@
       "a"
     ],
     "page": 28,
-    "contextImages": [
-      "/images_extraites/page_28_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 176,
@@ -4555,9 +5121,34 @@
       "c"
     ],
     "page": 28,
-    "contextImages": [
-      "/images_extraites/page_28_image_2.png"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 177,
+    "question": "Un panneau de zone de stationnement placé sur le même support qu'un panneau d'entrée d'agglomération peut concerner :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Plusieurs rues",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Une seule rue",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Toutes les rues de l'agglomération",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 37,
+    "contextImages": []
   },
   {
     "id": 178,
@@ -4590,9 +5181,7 @@
       "d"
     ],
     "page": 29,
-    "contextImages": [
-      "/images_extraites/page_29_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 179,
@@ -4682,7 +5271,7 @@
     ],
     "page": 29,
     "contextImages": [
-      "/images_extraites/page_29_image_4.jpeg"
+      "/images_extraites/page_29_image_1.png"
     ]
   },
   {
@@ -4717,12 +5306,12 @@
     ],
     "page": 29,
     "contextImages": [
-      "/images_extraites/page_29_image_4.png"
+      "/images_extraites/page_29_image_4.jpeg"
     ]
   },
   {
     "id": 183,
-    "question": "La limitation de vitesse:",
+    "question": "La limitation de vitesse :",
     "choices": [
       {
         "type": "text",
@@ -4736,7 +5325,7 @@
       },
       {
         "type": "text",
-        "content": "s’étend sur 300 mètres",
+        "content": "s'étend sur 300 mètres",
         "image": null
       }
     ],
@@ -4744,9 +5333,9 @@
       "a",
       "c"
     ],
-    "page": 29,
+    "page": 38,
     "contextImages": [
-      "/images_extraites/page_29_image_5.png"
+      "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png"
     ]
   },
   {
@@ -4768,9 +5357,7 @@
       "b"
     ],
     "page": 30,
-    "contextImages": [
-      "/images_extraites/page_30_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 185,
@@ -4796,9 +5383,99 @@
       "c"
     ],
     "page": 30,
-    "contextImages": [
-      "/images_extraites/page_30_image_2.png"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 186,
+    "question": "Lorsque des panneaux accompagnent des feux, je respecte les panneaux si le feu est :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "rouge",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "jaune clignotant",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "jaune fixe",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "éteint",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "page": 38,
+    "contextImages": []
+  },
+  {
+    "id": 187,
+    "question": "L'agent vu de profil peut m'indiquer :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "de passer",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "de m'arrêter",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "d'accélérer",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "page": 38,
+    "contextImages": []
+  },
+  {
+    "id": 188,
+    "question": "Les panneaux qui ont la forme ronde peuvent être des panneaux :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "d'obligation",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "d'indication",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "d'interdiction",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "de danger",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 39,
+    "contextImages": []
   },
   {
     "id": 189,
@@ -4824,8 +5501,41 @@
       "a"
     ],
     "page": 30,
+    "contextImages": []
+  },
+  {
+    "id": 190,
+    "question": "Cette signalisation :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "impose une limitation de vitesse aux transports de marchandises",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "interdit accès à tous véhicules",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "interdit l'accès aux véhicules de transport de marchandises",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "impose la limitation de vitesse à tous véhicules",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c",
+      "d"
+    ],
+    "page": 39,
     "contextImages": [
-      "/images_extraites/page_30_image_3.png"
+      "/images_extraites/page_30_image_1.png",
+      "/images_extraites/page_30_image_2.png"
     ]
   },
   {
@@ -4859,7 +5569,7 @@
     ],
     "page": 31,
     "contextImages": [
-      "/images_extraites/page_31_image_1.png"
+      "/images_extraites/page_31_image_2.png"
     ]
   },
   {
@@ -4894,7 +5604,7 @@
     ],
     "page": 31,
     "contextImages": [
-      "/images_extraites/page_31_image_2.png"
+      "/images_extraites/page_31_image_1.png"
     ]
   },
   {
@@ -4959,6 +5669,34 @@
     ]
   },
   {
+    "id": 195,
+    "question": "Le panneau B7a :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Interdit le stationnement à tout véhicule léger et aux motocyclettes",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdit l'accès aux véhicules à moteur à l'exception des cyclomoteurs",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdit le stationnement à tout véhicule sauf les motocycles et les véhicules légers.",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 40,
+    "contextImages": [
+      "/images_extraites/page_31_image_5.png"
+    ]
+  },
+  {
     "id": 196,
     "question": "La bande jaune continue le long du trottoir interdit :",
     "choices": [
@@ -4983,9 +5721,7 @@
       "b"
     ],
     "page": 31,
-    "contextImages": [
-      "/images_extraites/page_31_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 197,
@@ -5011,9 +5747,7 @@
       "b"
     ],
     "page": 31,
-    "contextImages": [
-      "/images_extraites/page_31_image_5.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 198,
@@ -5049,6 +5783,34 @@
     ]
   },
   {
+    "id": 199,
+    "question": "A la rencontre du panneau \"arrêt et stationnement interdits\", l'interdiction finit :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Avant la prochaine intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A la prochaine intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "30 mètres après l'intersection",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 41,
+    "contextImages": [
+      "/images_extraites/page_32_image_1.png"
+    ]
+  },
+  {
     "id": 200,
     "question": "Le panneau B2b :",
     "choices": [
@@ -5078,7 +5840,7 @@
     ],
     "page": 32,
     "contextImages": [
-      "/images_extraites/page_32_image_2.jpeg"
+      "/images_extraites/page_32_image_3.png"
     ]
   },
   {
@@ -5106,7 +5868,7 @@
     ],
     "page": 32,
     "contextImages": [
-      "/images_extraites/page_32_image_2.png"
+      "/images_extraites/page_32_image_4.png"
     ]
   },
   {
@@ -5141,9 +5903,7 @@
       "d"
     ],
     "page": 32,
-    "contextImages": [
-      "/images_extraites/page_32_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 203,
@@ -5169,9 +5929,7 @@
       "a"
     ],
     "page": 32,
-    "contextImages": [
-      "/images_extraites/page_32_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 204,
@@ -5204,9 +5962,7 @@
       "d"
     ],
     "page": 33,
-    "contextImages": [
-      "/images_extraites/page_33_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 205,
@@ -5238,7 +5994,7 @@
     ],
     "page": 33,
     "contextImages": [
-      "/images_extraites/page_33_image_2.png"
+      "/images_extraites/page_33_image_1.jpeg"
     ]
   },
   {
@@ -5265,9 +6021,7 @@
       "b"
     ],
     "page": 34,
-    "contextImages": [
-      "/images_extraites/page_34_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 207,
@@ -5293,9 +6047,7 @@
       "b"
     ],
     "page": 34,
-    "contextImages": [
-      "/images_extraites/page_34_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 208,
@@ -5321,9 +6073,7 @@
       "c"
     ],
     "page": 34,
-    "contextImages": [
-      "/images_extraites/page_34_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 209,
@@ -5481,9 +6231,7 @@
       "b"
     ],
     "page": 35,
-    "contextImages": [
-      "/images_extraites/page_35_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 215,
@@ -5509,9 +6257,38 @@
       "a"
     ],
     "page": 35,
-    "contextImages": [
-      "/images_extraites/page_35_image_2.jpeg"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 216,
+    "question": "A une distance raisonnable du feu jaune fixe, je me prépare à :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Appliquer la règle de priorité à droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Passer",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "M'arrêter",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Céder le passage",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 44,
+    "contextImages": []
   },
   {
     "id": 217,
@@ -5566,7 +6343,10 @@
     "answer": [
       "c"
     ],
-    "page": 35
+    "page": 35,
+    "contextImages": [
+      "/images_extraites/page_35_image_1.jpeg"
+    ]
   },
   {
     "id": 219,
@@ -5592,23 +6372,21 @@
       "c"
     ],
     "page": 36,
-    "contextImages": [
-      "/images_extraites/page_36_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 220,
     "question": "A cette intersection I14, quel doit être l’ordre de passage des véhicules?",
     "choices": [
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_36_image_1.jpeg"
+        "type": "text",
+        "content": "1. le véhicule bleu démarre, fait ¼ de tour et s’arrête 2. le véhicule rouge passe ensuite 3. le véhicule jaune passe 4. le véhicule bleu après",
+        "image": null
       },
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_36_image_2.jpeg"
+        "type": "text",
+        "content": "1. le véhicule bleu démarre, fait ¼ de tour et s’arrête 2. le véhicule jaune passe, 3. le véhicule rouge passe ensuite 4. le véhicule bleu passe après",
+        "image": null
       }
     ],
     "answer": [
@@ -5616,7 +6394,7 @@
     ],
     "page": 36,
     "contextImages": [
-      "/images_extraites/page_36_image_2.jpeg"
+      "/images_extraites/page_36_image_1.jpeg"
     ]
   },
   {
@@ -5670,6 +6448,32 @@
     "page": 36
   },
   {
+    "id": 223,
+    "question": "A l'intersection d'une route revêtue et d'une route en terre, quelle est la règle de priorité à observer hors agglomération par l'usager circulant sur la route en terre ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "La priorité de passage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "La perte de priorité",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "La priorité à droite",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 46,
+    "contextImages": []
+  },
+  {
     "id": 224,
     "question": "Dans quels cas dois-je céder le passage aux usagers venant de gauche comme de droite ?",
     "choices": [
@@ -5699,9 +6503,7 @@
       "b"
     ],
     "page": 37,
-    "contextImages": [
-      "/images_extraites/page_37_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 225,
@@ -5728,7 +6530,7 @@
     ],
     "page": 37,
     "contextImages": [
-      "/images_extraites/page_37_image_1.png"
+      "/images_extraites/page_37_image_1.jpeg"
     ]
   },
   {
@@ -5790,7 +6592,7 @@
     ],
     "page": 38,
     "contextImages": [
-      "/images_extraites/page_38_image_1.jpeg"
+      "/images_extraites/page_38_image_2.jpeg"
     ]
   },
   {
@@ -5823,7 +6625,41 @@
     ],
     "page": 38,
     "contextImages": [
-      "/images_extraites/page_38_image_1.png"
+      "/images_extraites/page_38_image_3.jpeg"
+    ]
+  },
+  {
+    "id": 229,
+    "question": "A cette intersection I7, hors agglomération, le véhicule rouge est sur la chaussée revêtue et le véhicule jaune est sur la chaussée en terre, quelle est la règle de priorité à appliquer ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "La priorité de passage par le véhicule rouge",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "La perte de priorité par le véhicule jaune",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "La priorité à droite par les deux véhicules",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "La règle de courtoisie par les deux véhicules",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 48,
+    "contextImages": [
+      "/images_extraites/page_38_image_1.jpeg"
     ]
   },
   {
@@ -5831,14 +6667,14 @@
     "question": "A cette intersection I8, quel doit être l’ordre de passage des véhicules ?",
     "choices": [
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_39_image_1.jpeg"
+        "type": "text",
+        "content": "1. les véhicules, jaune, bleu et la moto passent simultanément 2. le véhicule rouge passe après",
+        "image": null
       },
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_39_image_1.png"
+        "type": "text",
+        "content": "1. les véhicules jaune et bleu passent 2. le véhicule rouge passe 3. la moto passe après",
+        "image": null
       }
     ],
     "answer": [
@@ -5846,7 +6682,7 @@
     ],
     "page": 39,
     "contextImages": [
-      "/images_extraites/page_39_image_1.jpeg"
+      "/images_extraites/page_39_image_2.jpeg"
     ]
   },
   {
@@ -5879,7 +6715,84 @@
     ],
     "page": 39,
     "contextImages": [
-      "/images_extraites/page_39_image_1.png"
+      "/images_extraites/page_39_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 232,
+    "question": "A une intersection de route de même valeur où aucun usager n'a sa droite libre, s'applique :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "la priorité de passage pour les usagers venant de droite et de gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le jeu de courtoisie et ensuite la règle de la priorité à droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "la perte de priorité de passage pour les usagers venant de face",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 49,
+    "contextImages": []
+  },
+  {
+    "id": 233,
+    "question": "A cette intersection I10, quel doit être l'ordre de passage des véhicules ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "1. la moto, 2. le véhicule jaune ensuite, 3. le véhicule bleu après",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "1. le véhicule jaune, 2. le véhicule bleu ensuite, 3. la moto après",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 49,
+    "contextImages": [
+      "/images_extraites/page_40_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 234,
+    "question": "A cette intersection I12, quel doit être l'ordre de passage des véhicules ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "le véhicule bleu, le véhicule rouge et le véhicule vert",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le véhicule vert démarre, fait ¼ de tour et s'arrête, le véhicule bleu tourne, le véhicule rouge passe et le vert continue",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le véhicule rouge avance en suivant le véhicule bleu qui tourne puis le véhicule vert tourne après",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 50,
+    "contextImages": [
+      "/images_extraites/page_40_image_2.jpeg"
     ]
   },
   {
@@ -5907,7 +6820,7 @@
     ],
     "page": 41,
     "contextImages": [
-      "/images_extraites/page_41_image_1.jpeg"
+      "/images_extraites/page_41_image_2.jpeg"
     ]
   },
   {
@@ -5930,7 +6843,63 @@
     ],
     "page": 41,
     "contextImages": [
-      "/images_extraites/page_41_image_2.jpeg"
+      "/images_extraites/page_41_image_3.jpeg"
+    ]
+  },
+  {
+    "id": 237,
+    "question": "A cette intersection I17, quel sera l'ordre de passage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "le véhicule jaune, le véhicule vert et le véhicule bleu",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le véhicule bleu, le véhicule vert et le véhicule jaune",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le véhicule bleu passe derrière le véhicule jaune et le véhicule vert après",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 51,
+    "contextImages": [
+      "/images_extraites/page_41_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 238,
+    "question": "A cette intersection I22, quel sera l'ordre de passage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Les véhicules jaune et bleu passent simultanément le véhicule rouge laisse passer les piétons et tourne à droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule rouge tourne immédiatement à droite et les véhicules jaune et bleu passent après",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Pendant que les véhicules jaune et bleu passent simultanément, le véhicule rouge tourne à droite",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 51,
+    "contextImages": [
+      "/images_extraites/page_42_image_1.jpeg"
     ]
   },
   {
@@ -5957,9 +6926,7 @@
       "b"
     ],
     "page": 42,
-    "contextImages": [
-      "/images_extraites/page_42_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 240,
@@ -6014,7 +6981,7 @@
     ],
     "page": 43,
     "contextImages": [
-      "/images_extraites/page_43_image_1.jpeg"
+      "/images_extraites/page_43_image_2.jpeg"
     ]
   },
   {
@@ -6042,7 +7009,7 @@
     ],
     "page": 43,
     "contextImages": [
-      "/images_extraites/page_43_image_2.jpeg"
+      "/images_extraites/page_43_image_1.jpeg"
     ]
   },
   {
@@ -6070,6 +7037,29 @@
       "c"
     ],
     "page": 43
+  },
+  {
+    "id": 244,
+    "question": "A cette intersection I11, quel sera l'ordre de passage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "1- la moto, 2-le véhicule jaune ensuite, 3-le véhicule rouge après",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "1- le véhicule jaune, 2-le véhicule rouge ensuite, 3-la moto après",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 53,
+    "contextImages": [
+      "/images_extraites/page_44_image_2.jpeg"
+    ]
   },
   {
     "id": 245,
@@ -6119,7 +7109,7 @@
     ],
     "page": 45,
     "contextImages": [
-      "/images_extraites/page_45_image_1.jpeg"
+      "/images_extraites/page_45_image_2.jpeg"
     ]
   },
   {
@@ -6152,7 +7142,35 @@
     ],
     "page": 45,
     "contextImages": [
-      "/images_extraites/page_45_image_2.jpeg"
+      "/images_extraites/page_45_image_3.jpeg"
+    ]
+  },
+  {
+    "id": 248,
+    "question": "Quel panneau verra le véhicule jaune à cette intersection I3 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Panneau d'intersection de deux routes de même nature",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Panneau indiquant le caractère prioritaire d'une route",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Aucun panneau",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 55,
+    "contextImages": [
+      "/images_extraites/page_45_image_1.jpeg"
     ]
   },
   {
@@ -6207,6 +7225,29 @@
     ]
   },
   {
+    "id": 251,
+    "question": "A cette intersection I5, quel sera l'ordre de passage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "1-le véhicule vert marque un arrêt, 2-les véhicules rouge et jaune passent ensuite, 3-enfin le véhicule vert passe",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "1- le véhicule rouge passe, 2-le véhicule vert passe, 3-le véhicule jaune passe après",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 56,
+    "contextImages": [
+      "/images_extraites/page_47_image_2.jpeg"
+    ]
+  },
+  {
     "id": 252,
     "question": "A cette intersection I14, quel sera l’ordre de passage ?",
     "choices": [
@@ -6232,6 +7273,34 @@
     "page": 47,
     "contextImages": [
       "/images_extraites/page_47_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 253,
+    "question": "A cette intersection I23, quel sera l'ordre de passage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "1- les véhicules vert et rouge passent, 2-les véhicules jaune et bleu passent après",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "1- les véhicules jaune et bleu s'arrêtent, 2-les véhicules vert et rouge passent, 3-le véhicule bleu tourne",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "1- le véhicule bleu tourne, 2-les véhicules vert et rouge passent, 3-le véhicule jaune passe au feu vert",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 57,
+    "contextImages": [
+      "/images_extraites/page_48_image_2.jpeg"
     ]
   },
   {
@@ -6288,7 +7357,7 @@
     ],
     "page": 49,
     "contextImages": [
-      "/images_extraites/page_49_image_1.jpeg"
+      "/images_extraites/page_49_image_2.jpeg"
     ]
   },
   {
@@ -6316,7 +7385,40 @@
     ],
     "page": 49,
     "contextImages": [
-      "/images_extraites/page_49_image_2.jpeg"
+      "/images_extraites/page_49_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 257,
+    "question": "A cette intersection I20, quel est le véhicule qui peut passer immédiatement ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Le véhicule jaune",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule vert qui a sa droite libre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Aucun véhicule",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Les véhicules vert et jaune",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 59,
+    "contextImages": [
+      "/images_extraites/page_49_image_3.jpeg"
     ]
   },
   {
@@ -6353,9 +7455,7 @@
       "c"
     ],
     "page": 50,
-    "contextImages": [
-      "/images_extraites/page_50_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 259,
@@ -6388,9 +7488,7 @@
       "e"
     ],
     "page": 50,
-    "contextImages": [
-      "/images_extraites/page_50_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 260,
@@ -6416,9 +7514,7 @@
       "b"
     ],
     "page": 50,
-    "contextImages": [
-      "/images_extraites/page_50_image_3.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 261,
@@ -6530,9 +7626,7 @@
       "b"
     ],
     "page": 51,
-    "contextImages": [
-      "/images_extraites/page_51_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 265,
@@ -6558,9 +7652,7 @@
       "a"
     ],
     "page": 51,
-    "contextImages": [
-      "/images_extraites/page_51_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 266,
@@ -6716,9 +7808,7 @@
       "c"
     ],
     "page": 52,
-    "contextImages": [
-      "/images_extraites/page_52_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 272,
@@ -6780,7 +7870,7 @@
     ],
     "page": 52,
     "contextImages": [
-      "/images_extraites/page_52_image_2.jpeg"
+      "/images_extraites/page_52_image_1.png"
     ]
   },
   {
@@ -6819,9 +7909,7 @@
       "d"
     ],
     "page": 52,
-    "contextImages": [
-      "/images_extraites/page_52_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 275,
@@ -6886,6 +7974,32 @@
     "page": 52
   },
   {
+    "id": 277,
+    "question": "Pour effectuer un dépassement :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "J'avertis, je contrôle, puis je déboîte",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je contrôle, j'avertis et je déboîte",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je déboîte, j'avertis, je contrôle",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 62,
+    "contextImages": []
+  },
+  {
     "id": 278,
     "question": "Lors du dépassement d’un véhicule la nuit, je mets les feux de route,",
     "choices": [
@@ -6909,9 +8023,7 @@
       "b"
     ],
     "page": 53,
-    "contextImages": [
-      "/images_extraites/page_53_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 279,
@@ -6937,9 +8049,7 @@
       "a"
     ],
     "page": 53,
-    "contextImages": [
-      "/images_extraites/page_53_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 280,
@@ -7096,9 +8206,7 @@
       "b"
     ],
     "page": 54,
-    "contextImages": [
-      "/images_extraites/page_54_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 286,
@@ -7129,9 +8237,7 @@
       "d"
     ],
     "page": 54,
-    "contextImages": [
-      "/images_extraites/page_54_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 287,
@@ -7164,7 +8270,7 @@
     ],
     "page": 54,
     "contextImages": [
-      "/images_extraites/page_54_image_3.jpeg"
+      "/images_extraites/page_54_image_1.jpeg"
     ]
   },
   {
@@ -7196,7 +8302,44 @@
       "a",
       "d"
     ],
-    "page": 54
+    "page": 54,
+    "contextImages": [
+      "/images_extraites/page_54_image_2.jpeg"
+    ]
+  },
+  {
+    "id": 289,
+    "question": "Sur cette image D11",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Le véhicule jaune effectue une bonne manoeuvre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule jaune n'est pas en infraction",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule jaune effectue une mauvaise manoeuvre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule jaune est en infraction",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 64,
+    "contextImages": [
+      "/images_extraites/page_55_image_1.jpeg"
+    ]
   },
   {
     "id": 290,
@@ -7229,7 +8372,41 @@
     ],
     "page": 55,
     "contextImages": [
-      "/images_extraites/page_55_image_1.jpeg"
+      "/images_extraites/page_55_image_2.jpeg"
+    ]
+  },
+  {
+    "id": 291,
+    "question": "Sur cette chaussée D13 à quatre voies et à double sens de circulation,",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Le véhicule vert n'est pas en infraction",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule vert effectue une bonne manoeuvre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule vert effectue une mauvaise manoeuvre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le véhicule vert est en infraction",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c",
+      "d"
+    ],
+    "page": 65,
+    "contextImages": [
+      "/images_extraites/page_56_image_2.jpeg"
     ]
   },
   {
@@ -7263,7 +8440,7 @@
     ],
     "page": 56,
     "contextImages": [
-      "/images_extraites/page_56_image_1.jpeg"
+      "/images_extraites/page_56_image_3.jpeg"
     ]
   },
   {
@@ -7297,7 +8474,7 @@
     ],
     "page": 56,
     "contextImages": [
-      "/images_extraites/page_56_image_2.jpeg"
+      "/images_extraites/page_56_image_1.jpeg"
     ]
   },
   {
@@ -7394,6 +8571,32 @@
     "page": 57
   },
   {
+    "id": 297,
+    "question": "Sur une chaussée à deux voies et à double sens, je peux circuler :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Sur la voie de gauche pour effectuer un dépassement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur la voie de gauche de façon continue",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur la voie de droite seulement",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 67,
+    "contextImages": []
+  },
+  {
     "id": 298,
     "question": "Le franchissement ou le chevauchement de la ligne continue est autorisé :",
     "choices": [
@@ -7422,9 +8625,7 @@
       "b"
     ],
     "page": 58,
-    "contextImages": [
-      "/images_extraites/page_58_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 299,
@@ -7450,9 +8651,7 @@
       "c"
     ],
     "page": 58,
-    "contextImages": [
-      "/images_extraites/page_58_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 300,
@@ -7479,9 +8678,7 @@
       "c"
     ],
     "page": 58,
-    "contextImages": [
-      "/images_extraites/page_58_image_3.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 301,
@@ -7976,9 +9173,7 @@
       "a"
     ],
     "page": 61,
-    "contextImages": [
-      "/images_extraites/page_61_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 318,
@@ -8006,9 +9201,7 @@
       "c"
     ],
     "page": 61,
-    "contextImages": [
-      "/images_extraites/page_61_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 319,
@@ -8035,7 +9228,7 @@
     ],
     "page": 61,
     "contextImages": [
-      "/images_extraites/page_61_image_2.jpeg"
+      "/images_extraites/page_61_image_1.jpeg"
     ]
   },
   {
@@ -8063,7 +9256,7 @@
     ],
     "page": 61,
     "contextImages": [
-      "/images_extraites/page_61_image_2.png"
+      "/images_extraites/page_61_image_2.jpeg"
     ]
   },
   {
@@ -8174,9 +9367,34 @@
       "c"
     ],
     "page": 63,
-    "contextImages": [
-      "/images_extraites/page_63_image_1.jpeg"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 325,
+    "question": "La force centrifuge augmente proportionnellement :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Avec la vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Avec le rayon de la courbe",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Avec la charge du véhicule",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 72,
+    "contextImages": []
   },
   {
     "id": 326,
@@ -8203,9 +9421,7 @@
       "c"
     ],
     "page": 63,
-    "contextImages": [
-      "/images_extraites/page_63_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 327,
@@ -8362,8 +9578,29 @@
       "b"
     ],
     "page": 64,
+    "contextImages": []
+  },
+  {
+    "id": 333,
+    "question": "Sur cette image Im 3 quel est l'ordre de passage des voitures",
+    "choices": [
+      {
+        "type": "text",
+        "content": "rouge d'abord, bleue ensuite et enfin vert",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "bleue d'abord puis vert et rouge simultanément, vert d'abord, bleue ensuite et rouge en fin",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 75,
     "contextImages": [
-      "/images_extraites/page_64_image_1.jpeg"
+      "/images_extraites/page_64_image_2.jpeg"
     ]
   },
   {
@@ -8402,7 +9639,7 @@
     ],
     "page": 64,
     "contextImages": [
-      "/images_extraites/page_64_image_2.jpeg"
+      "/images_extraites/page_64_image_1.jpeg"
     ]
   },
   {
@@ -8645,6 +9882,312 @@
     ]
   },
   {
+    "id": 341,
+    "question": "Sur cette image Im1 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_67_image_3.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_67_image_4.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_67_image_5.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_67_image_6.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_67_image_7.png"
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 78,
+    "contextImages": [
+      "/images_extraites/page_67_image_2.jpeg"
+    ]
+  },
+  {
+    "id": 342,
+    "question": "Sur cette image Im2 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_13.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_14.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_2.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_19.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_21.png"
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 78,
+    "contextImages": [
+      "/images_extraites/page_68_image_12.jpeg"
+    ]
+  },
+  {
+    "id": 343,
+    "question": "Sur cette image Im3 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_17.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_18.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_14.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_2.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_19.png"
+      }
+    ],
+    "answer": [
+      "b",
+      "e"
+    ],
+    "page": 78,
+    "contextImages": [
+      "/images_extraites/page_68_image_16.jpeg"
+    ]
+  },
+  {
+    "id": 344,
+    "question": "Sur cette image, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_17.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_13.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_2.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_19.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_68_image_21.png"
+      }
+    ],
+    "answer": [
+      "e"
+    ],
+    "page": 78,
+    "contextImages": [
+      "/images_extraites/page_68_image_20.jpeg"
+    ]
+  },
+  {
+    "id": 345,
+    "question": "Sur cette image Im5 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_12.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_13.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_5.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_6.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png"
+      }
+    ],
+    "answer": [
+      "e"
+    ],
+    "page": 79,
+    "contextImages": [
+      "/images_extraites/page_69_image_11.jpeg"
+    ]
+  },
+  {
+    "id": 346,
+    "question": "Sur cette image Im6 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_12.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_13.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_15.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_16.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_1.png"
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 79,
+    "contextImages": [
+      "/images_extraites/page_69_image_14.jpeg"
+    ]
+  },
+  {
+    "id": 347,
+    "question": "Sur cette image Im7 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_18.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_1.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_20.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_3.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_21.png"
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 79,
+    "contextImages": [
+      "/images_extraites/page_69_image_17.jpeg"
+    ]
+  },
+  {
+    "id": 348,
+    "question": "Sur cette image Im8 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_4.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_9.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_3.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_21.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_70_image_19.png"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 79,
+    "contextImages": [
+      "/images_extraites/page_70_image_22.jpeg"
+    ]
+  },
+  {
     "id": 349,
     "question": "Sur cette image Im N°1 P60:",
     "choices": [
@@ -8676,7 +10219,40 @@
     ],
     "page": 70,
     "contextImages": [
-      "/images_extraites/page_70_image_1.jpeg"
+      "/images_extraites/page_70_image_23.jpeg"
+    ]
+  },
+  {
+    "id": 350,
+    "question": "Sur cette image (Im 1 p57), quelle est la position de l'agent qui vous autorise le passage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 80,
+    "contextImages": [
+      "/images_extraites/page_71_image_1.jpeg"
     ]
   },
   {
@@ -8704,7 +10280,7 @@
     ],
     "page": 71,
     "contextImages": [
-      "/images_extraites/page_71_image_1.jpeg"
+      "/images_extraites/page_71_image_2.jpeg"
     ]
   },
   {
@@ -8732,7 +10308,175 @@
     ],
     "page": 71,
     "contextImages": [
-      "/images_extraites/page_71_image_2.jpeg"
+      "/images_extraites/page_71_image_3.jpeg"
+    ]
+  },
+  {
+    "id": 353,
+    "question": "Sur cette image (Im5) que signifie le geste de l'agent N°1 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer rapidement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'arrêter",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/image.png"
+    ]
+  },
+  {
+    "id": 354,
+    "question": "Sur cette image Im 5 que signifie le geste de l'agent N°2 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer rapidement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'arrêter",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/image.png"
+    ]
+  },
+  {
+    "id": 355,
+    "question": "Sur cette image Im 5 que signifie la position de l'agent N°3 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer rapidement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'arrêter",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png"
+    ]
+  },
+  {
+    "id": 356,
+    "question": "A cette intersection Im 6 quel sera l'ordre de passage des véhicules ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "jaune-rouge-bleu",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "bleu et jaune simultanément puis rouge dès que la chaussée abordée par lui sera libre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "vert, jaune et rouge, bleu sur l'ordre de l'agent",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png"
+    ]
+  },
+  {
+    "id": 357,
+    "question": "A cette image Im 7 quel sera l'ordre de passage des véhicules ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "vert et jaune, puis rouge et bleu",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "rouge et bleu puis le jaune et vert",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "vert et jaune, puis rouge et bleu sur ordre de l'agent",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 83,
+    "contextImages": [
+      "/images_extraites/page_74_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 358,
+    "question": "Sur cette image Im 1 quel est l'ordre de passage des voitures :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "rouge et jaune simultanément puis bleue au feu vert",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "bleue puis rouge et jaune simultanément",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "jaune d'abord, bleue ensuite et enfin rouge",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 83,
+    "contextImages": [
+      "/images_extraites/page_74_image_2.jpeg"
     ]
   },
   {
@@ -8759,9 +10503,7 @@
       "a"
     ],
     "page": 74,
-    "contextImages": [
-      "/images_extraites/page_74_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 360,
@@ -8787,9 +10529,7 @@
       "a"
     ],
     "page": 75,
-    "contextImages": [
-      "/images_extraites/page_75_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 361,
@@ -8820,9 +10560,7 @@
       "b"
     ],
     "page": 75,
-    "contextImages": [
-      "/images_extraites/page_75_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 362,
@@ -8961,9 +10699,7 @@
       "b"
     ],
     "page": 76,
-    "contextImages": [
-      "/images_extraites/page_76_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 369,
@@ -8994,9 +10730,7 @@
       "b"
     ],
     "page": 76,
-    "contextImages": [
-      "/images_extraites/page_76_image_10.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 370,
@@ -9029,9 +10763,7 @@
       "c"
     ],
     "page": 76,
-    "contextImages": [
-      "/images_extraites/page_76_image_11.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 371,
@@ -9058,9 +10790,7 @@
       "b"
     ],
     "page": 76,
-    "contextImages": [
-      "/images_extraites/page_76_image_12.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 372,
@@ -9087,9 +10817,7 @@
       "c"
     ],
     "page": 76,
-    "contextImages": [
-      "/images_extraites/page_76_image_13.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 373,
@@ -9126,9 +10854,7 @@
       "b"
     ],
     "page": 76,
-    "contextImages": [
-      "/images_extraites/page_76_image_14.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 374,
@@ -9155,9 +10881,7 @@
       "b"
     ],
     "page": 77,
-    "contextImages": [
-      "/images_extraites/page_77_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 375,
@@ -9184,9 +10908,7 @@
       "c"
     ],
     "page": 77,
-    "contextImages": [
-      "/images_extraites/page_77_image_10.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 376,
@@ -9226,9 +10948,7 @@
       "e"
     ],
     "page": 77,
-    "contextImages": [
-      "/images_extraites/page_77_image_11.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 377,
@@ -9268,9 +10988,7 @@
       "e"
     ],
     "page": 77,
-    "contextImages": [
-      "/images_extraites/page_77_image_12.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 378,
@@ -9302,9 +11020,7 @@
       "c"
     ],
     "page": 77,
-    "contextImages": [
-      "/images_extraites/page_77_image_13.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 381,
@@ -9330,9 +11046,7 @@
       "b"
     ],
     "page": 78,
-    "contextImages": [
-      "/images_extraites/page_78_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 382,
@@ -9364,9 +11078,7 @@
       "c"
     ],
     "page": 78,
-    "contextImages": [
-      "/images_extraites/page_78_image_10.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 383,
@@ -9392,9 +11104,7 @@
       "a"
     ],
     "page": 78,
-    "contextImages": [
-      "/images_extraites/page_78_image_11.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 384,
@@ -9426,9 +11136,7 @@
       "c"
     ],
     "page": 78,
-    "contextImages": [
-      "/images_extraites/page_78_image_12.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 385,
@@ -9455,9 +11163,7 @@
       "c"
     ],
     "page": 78,
-    "contextImages": [
-      "/images_extraites/page_78_image_13.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 386,
@@ -9489,9 +11195,7 @@
       "b"
     ],
     "page": 78,
-    "contextImages": [
-      "/images_extraites/page_78_image_14.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 388,
@@ -9518,9 +11222,7 @@
       "b"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 389,
@@ -9546,9 +11248,7 @@
       "a"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_10.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 390,
@@ -9574,9 +11274,7 @@
       "b"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_11.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 391,
@@ -9603,9 +11301,7 @@
       "c"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_12.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 392,
@@ -9631,9 +11327,7 @@
       "c"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_13.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 393,
@@ -9655,9 +11349,7 @@
       "b"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_14.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 394,
@@ -9685,9 +11377,7 @@
       "c"
     ],
     "page": 79,
-    "contextImages": [
-      "/images_extraites/page_79_image_15.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 396,
@@ -9708,9 +11398,7 @@
       "b"
     ],
     "page": 80,
-    "contextImages": [
-      "/images_extraites/page_80_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 397,
@@ -9731,9 +11419,7 @@
       "b"
     ],
     "page": 80,
-    "contextImages": [
-      "/images_extraites/page_80_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 398,
@@ -9759,9 +11445,7 @@
       "b"
     ],
     "page": 80,
-    "contextImages": [
-      "/images_extraites/page_80_image_3.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 399,
@@ -9787,9 +11471,7 @@
       "c"
     ],
     "page": 80,
-    "contextImages": [
-      "/images_extraites/page_80_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 400,
@@ -9815,9 +11497,7 @@
       "c"
     ],
     "page": 80,
-    "contextImages": [
-      "/images_extraites/page_80_image_5.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 403,
@@ -9864,6 +11544,32 @@
       "c"
     ],
     "page": 81
+  },
+  {
+    "id": 405,
+    "question": "A bord d'un véhicule de tourisme, pour tourner à droite, je dois :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Serrer ma droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Serrer ma gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Me déporter au milieu de la chaussée",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 90,
+    "contextImages": []
   },
   {
     "id": 406,
@@ -10000,6 +11706,37 @@
     "page": 82
   },
   {
+    "id": 412,
+    "question": "Après combien de jours le stationnement devient-il abusif ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "10 jours",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "7 jours",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "4 jours",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rien de tout ce qui précède",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 94,
+    "contextImages": []
+  },
+  {
     "id": 413,
     "question": "Le panneau B7b :",
     "choices": [
@@ -10024,7 +11761,7 @@
     ],
     "page": 83,
     "contextImages": [
-      "/images_extraites/page_83_image_1.jpeg"
+      "/images_extraites/page_83_image_4.png"
     ]
   },
   {
@@ -10053,7 +11790,7 @@
     ],
     "page": 83,
     "contextImages": [
-      "/images_extraites/page_83_image_1.png"
+      "/images_extraites/page_83_image_3.png"
     ]
   },
   {
@@ -10087,9 +11824,7 @@
       "d"
     ],
     "page": 83,
-    "contextImages": [
-      "/images_extraites/page_83_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 416,
@@ -10115,6 +11850,47 @@
       "c"
     ],
     "page": 83,
+    "contextImages": [
+      "/images_extraites/page_83_image_1.png"
+    ]
+  },
+  {
+    "id": 427,
+    "question": "A quelle vitesse peut-on rouler à la vue du panneau B43 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "A 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A plus de 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A la vitesse réglementaire",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A moins de 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rien de tout ce qui précède",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "page": 96,
     "contextImages": [
       "/images_extraites/page_83_image_2.png"
     ]
@@ -10144,13 +11920,69 @@
       "c"
     ],
     "page": 83,
-    "contextImages": [
-      "/images_extraites/page_83_image_3.png"
-    ]
+    "contextImages": []
+  },
+  {
+    "id": 429,
+    "question": "Sur une route hors agglomération, les véhicules peuvent stationner :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Sur le côté droit seulement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur le côté droit ou sur le côté gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur les accotements",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur le côté gauche seulement",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "c"
+    ],
+    "page": 96,
+    "contextImages": []
+  },
+  {
+    "id": 430,
+    "question": "Dans une rue à sens unique, les véhicules peuvent stationner :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Sur le côté droit seulement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur le côté droit ou sur le côté gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur le côté gauche seulement",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 96,
+    "contextImages": []
   },
   {
     "id": 431,
-    "question": "A l’approche d’un virage à courbure très prononcée et bordé d’arbres, je dois tenir compte de :",
+    "question": "A l'approche d'un virage à courbure très prononcée et bordé d'arbres, je dois tenir compte de :",
     "choices": [
       {
         "type": "text",
@@ -10159,7 +11991,7 @@
       },
       {
         "type": "text",
-        "content": "L’adhérence",
+        "content": "L'adhérence",
         "image": null
       },
       {
@@ -10173,7 +12005,166 @@
       "b",
       "c"
     ],
-    "page": 84
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 432,
+    "question": "Dans un virage pour une bonne adhérence des pneus, je dois rouler :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "En deuxième vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "En troisième vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "En quatrième vitesse",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 433,
+    "question": "La ligne jaune continue sur la bordure du trottoir :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Interdit le stationnement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Autorise l'arrêt",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Indique une zone d'arrêt de bus",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 434,
+    "question": "La ligne jaune discontinue sur la bordure du trottoir :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Interdit le stationnement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Autorise l'arrêt",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Indique une zone d'arrêt de bus",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 435,
+    "question": "Quels sont les risques auxquels je m'expose en abordant un virage à vive allure ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je risque de déraper et de me retrouver hors de la chaussée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je risque de déraper et de heurter l'usager venant en sens inverse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je risque de casser le pare-brise à cause du vent latéral",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 436,
+    "question": "Quelles précautions prendre pour aborder un virage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je passe rapidement en tenant fortement mon volant",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je maintiens ma vive allure en serrant fortement mon volant",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je réduis ma vive allure en maintenant ma droite",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 96,
+    "contextImages": []
+  },
+  {
+    "id": 437,
+    "question": "La ligne jaune brisée en bordure de la chaussée :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Interdit le dépassement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Autorise le dépassement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Indique une zone d'arrêt de bus",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 97,
+    "contextImages": []
   },
   {
     "id": 438,
@@ -10198,7 +12189,1024 @@
     "answer": [
       "b"
     ],
-    "page": 85
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 439,
+    "question": "Pour prendre un usager de la route, je m'arrête :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Sur la chaussée avec clignotant",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur l'accotement avec les feux de détresse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Avec mon clignotant droit en me positionnant sur l'accotement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Avec mon clignotant droit en serrant ma droite",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c",
+      "d"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 440,
+    "question": "Quelle est la toute première opération à effectuer par le conducteur pour immobiliser son véhicule roulant en prise directe",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Débrayer",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Freiner",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Mettre le levier au point mort",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 441,
+    "question": "A la vue d'un obstacle inopiné à vive allure :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je débraie et je freine",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je freine en bloquant les roues",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je freine franchement et je débraie au dernier moment",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 442,
+    "question": "Où peut-on faire un demi-tour ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Sur un pont",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur une chaussée à sens unique",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Dans un virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur une chaussée à double sens de circulation",
+        "image": null
+      }
+    ],
+    "answer": [
+      "d"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 443,
+    "question": "Où peut-on faire la marche arrière ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Sur un pont",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur une chaussée à sens unique",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur l'accotement ou sur le trottoir",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 444,
+    "question": "En marche arrière, peut-on rentrer dans un sens interdit ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Oui",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Non",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 97,
+    "contextImages": []
+  },
+  {
+    "id": 445,
+    "question": "La peinture jaune continue sur la bordure du trottoir signifie que :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "L'arrêt et le stationnement sont interdits jusqu'à la prochaine intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "L'arrêt et le stationnement sont interdits à la hauteur de ce trottoir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Seul l'arrêt est autorisé",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 446,
+    "question": "Après avoir heurté un cycliste, je freine et m'arrête après 81 mètres. Je roulais donc à quelle vitesse ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "60 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "90 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "70 km/h",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 447,
+    "question": "La distance de freinage dépend :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Du type de revêtement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Du temps de réaction",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "De la vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "De l'état des pneumatiques",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "De l'état des amortisseurs",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 448,
+    "question": "Quels sont les facteurs qui augmentent le temps de réaction ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "La fatigue",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "L'état d'ivresse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le manque de visibilité",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "L'état des pneumatiques",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 449,
+    "question": "Par temps de pluie, pour m'arrêter j'appuie sur la pédale de frein :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Aussi fort que quand la chaussée est sèche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Moins fort que quand la chaussée est sèche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Plus fort que quand la chaussée est sèche",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 450,
+    "question": "Les zébras sont réservés pour :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Le stationnement d'urgence",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "L'arrêt d'urgence",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Tourner et changer de direction",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rien de tout ce qui précède",
+        "image": null
+      }
+    ],
+    "answer": [
+      "d"
+    ],
+    "page": 98,
+    "contextImages": []
+  },
+  {
+    "id": 451,
+    "question": "Je dois réduire ma vitesse :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "A la vue d'un panneau de limitation de vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Pendant le dépassement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "En passant d'une zone éclairée à une zone d'ombre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A la sortie d'une agglomération",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A l'approche d'une intersection",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "page": 99,
+    "contextImages": []
+  },
+  {
+    "id": 452,
+    "question": "A la vue du panneau B43 :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je respecte une vitesse de 30 km/h obligatoirement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux faire plus de 30 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux faire moins de 30 km/h",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "c"
+    ],
+    "page": 99,
+    "contextImages": [
+      "/images_extraites/page_87_image_3.png"
+    ]
+  },
+  {
+    "id": 453,
+    "question": "Quelles sont les précautions à prendre pour aborder un virage ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Garder la même vitesse pour vite aborder le virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Ralentir avant d'aborder le virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rouler au milieu de la chaussée avant d'atteindre le virage",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Bien serrer la droite avant d'aborder le virage",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "page": 99,
+    "contextImages": []
+  },
+  {
+    "id": 454,
+    "question": "Que signifie le panneau B2c ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Interdit de tourner à gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdit de faire marche arrière",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdit de faire demi-tour jusqu'à la prochaine intersection incluse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Interdit de faire marche arrière jusqu'à la prochaine intersection incluse",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 99,
+    "contextImages": [
+      "/images_extraites/page_87_image_1.png"
+    ]
+  },
+  {
+    "id": 455,
+    "question": "A la vue du panneau B6a1 :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je peux stationner avant ou après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux stationner après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux stationner avant le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je ne peux stationner ni avant ni après le panneau",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 99,
+    "contextImages": [
+      "/images_extraites/page_87_image_2.png"
+    ]
+  },
+  {
+    "id": 456,
+    "question": "A la vue du panneau B21b :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je peux tourner à droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux tourner à gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je peux faire demi-tour",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je vais tout droit à la prochaine intersection",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c",
+      "d"
+    ],
+    "page": 99,
+    "contextImages": [
+      "/images_extraites/page_87_image_4.png"
+    ]
+  },
+  {
+    "id": 457,
+    "question": "Que signifie le panneau B43",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Stationnement interdit à 30m devant le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Stationnement interdit à 30m après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Fin de vitesse minimale obligatoire",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 99,
+    "contextImages": [
+      "/images_extraites/page_88_image_1.png"
+    ]
+  },
+  {
+    "id": 458,
+    "question": "La voie de stockage permet aux conducteurs de tourner :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "A gauche sans gêner les véhicules venant en sens inverse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A droite sans gêner les véhicules venant en sens inverse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Au milieu sans gêner les véhicules venant en sens inverse",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 459,
+    "question": "Sur les bandes et les pistes cyclables :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Les automobilistes peuvent s'arrêter pour prendre un passager",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Les piétons peuvent circuler",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Les autos peuvent stationner en cas de panne",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Rien de tout ce qui précède",
+        "image": null
+      }
+    ],
+    "answer": [
+      "d"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 460,
+    "question": "Pour suivre un véhicule qui roule à 90 km/h l'intervalle minimal de sécurité à conserver derrière ce véhicule est de :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "10m environ",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "15m environ",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "25m environ",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 461,
+    "question": "Il commence à pleuvoir, l'adhérence de mes pneumatiques sur la chaussée est :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Aussi bonne que s'il avait plu toute la journée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Moins bonne que s'il avait plu toute la journée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Meilleure que s'il avait plu toute la journée",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 462,
+    "question": "La bifurcation, c'est la division d'une autoroute en :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Quatre autoroutes",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Deux autoroutes",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Cinq autoroutes",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Trois autoroutes",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 463,
+    "question": "Le contrôle de la durée d'un stationnement à une durée limitée peut se faire :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Par horodateur",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Par disque de stationnement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Par parcmètre",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 464,
+    "question": "La rétrogradation permet de :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Ralentir le véhicule dans une descente",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Repartir après un ralentissement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Arrêter le véhicule en circulation",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 100,
+    "contextImages": []
+  },
+  {
+    "id": 465,
+    "question": "En marche normale :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je dois rouler au milieu de la chaussée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je dois rouler à gauche de la chaussée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je dois rouler près du bord droit de la chaussée autant que la permettent son profil et son état",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je dois rouler sur le trottoir",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 101,
+    "contextImages": []
+  },
+  {
+    "id": 466,
+    "question": "En cas d'éclatement d'un pneumatique :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je freine fortement pour m'arrêter",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je décélère progressivement en maintenant la trajectoire",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je contre braque rapidement pour éviter une tête à queue",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 101,
+    "contextImages": []
+  },
+  {
+    "id": 467,
+    "question": "Le conducteur d'un véhicule qui dérape sur une chaussée glissante doit :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Freiner fort pour stopper le véhicule",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Braquer calmement pour ramener le véhicule dans sa trajectoire",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Accélérer franchement pour redonner de l'adhérence aux roues arrière",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 101,
+    "contextImages": []
+  },
+  {
+    "id": 468,
+    "question": "Que signifie le panneau C12 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Obligation d'aller tout droit après le panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Obligation d'aller tout droit jusqu'à la prochaine intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Circulation à sens unique",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 101,
+    "contextImages": [
+      "/images_extraites/page_89_image_1.jpeg"
+    ]
+  },
+  {
+    "id": 469,
+    "question": "Le stationnement est dangereux :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Derrière les véhicules en stationnement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A proximité d'une intersection",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Sur les accotements",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Au sommet de côte",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Dans les virages",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "page": 101,
+    "contextImages": []
+  },
+  {
+    "id": 470,
+    "question": "A bord d'un véhicule de tourisme pour tourner à gauche sur une chaussée à double sens, je dois :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Mettre le clignotant à gauche et céder le passage à droite",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Ralentir et serrer la gauche",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Tourner sans respecter la priorité à droite",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 101,
+    "contextImages": []
+  },
+  {
+    "id": 471,
+    "question": "Comment accéder à l'autoroute ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Par voie d'accès",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Par voie de décélération",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Par voie d'accélération",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 101,
+    "contextImages": []
+  },
+  {
+    "id": 472,
+    "question": "La route à grande circulation perd sa priorité :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "En agglomération",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "A l'entrée d'une ville",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "En dehors de l'agglomération",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "page": 102,
+    "contextImages": []
+  },
+  {
+    "id": 473,
+    "question": "Quelle est la vitesse maximale sur une route à grande circulation pour un candidat dont le permis a moins d'un an d'âge",
+    "choices": [
+      {
+        "type": "text",
+        "content": "60 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "90 km/h",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "120 km/h",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 102,
+    "contextImages": []
   },
   {
     "id": 474,
@@ -10224,6 +13232,59 @@
       "a"
     ],
     "page": 90
+  },
+  {
+    "id": 475,
+    "question": "Que signifie l'arrêt d'urgence ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Immobilisation forcée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Arrêt pour faire descendre un passager",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Arrêt d'autobus",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 103,
+    "contextImages": []
+  },
+  {
+    "id": 476,
+    "question": "La bande d'arrêt d'urgence est utilisée :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Pour s'arrêter en cas de panne",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Pour s'arrêter et prendre un passager",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Pour s'arrêter en cas de malaise",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 103,
+    "contextImages": []
   },
   {
     "id": 477,
@@ -10856,9 +13917,7 @@
       "b"
     ],
     "page": 94,
-    "contextImages": [
-      "/images_extraites/page_94_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 499,
@@ -10884,9 +13943,7 @@
       "b"
     ],
     "page": 94,
-    "contextImages": [
-      "/images_extraites/page_94_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 500,
@@ -10917,9 +13974,7 @@
       "d"
     ],
     "page": 94,
-    "contextImages": [
-      "/images_extraites/page_94_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 501,
@@ -10950,9 +14005,7 @@
       "b"
     ],
     "page": 94,
-    "contextImages": [
-      "/images_extraites/page_94_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 502,
@@ -11058,6 +14111,58 @@
       "a"
     ],
     "page": 95
+  },
+  {
+    "id": 506,
+    "question": "En descendant une pente, on doit utiliser :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Le frein à pied seulement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le frein à pied et le frein moteur",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Le frein à pied et le frein à main",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 107,
+    "contextImages": []
+  },
+  {
+    "id": 507,
+    "question": "Dans une descente, le frein à moteur sera puissant si :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "Je reste en quatrième vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je passe en cinquième vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Je passe en deuxième",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 107,
+    "contextImages": []
   },
   {
     "id": 508,
@@ -11428,9 +14533,7 @@
       "c"
     ],
     "page": 98,
-    "contextImages": [
-      "/images_extraites/page_98_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 523,
@@ -11456,9 +14559,7 @@
       "c"
     ],
     "page": 98,
-    "contextImages": [
-      "/images_extraites/page_98_image_2.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 524,
@@ -11484,9 +14585,7 @@
       "b"
     ],
     "page": 98,
-    "contextImages": [
-      "/images_extraites/page_98_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 525,
@@ -11512,9 +14611,7 @@
       "a"
     ],
     "page": 98,
-    "contextImages": [
-      "/images_extraites/page_98_image_4.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 526,
@@ -11627,9 +14724,7 @@
       "d"
     ],
     "page": 99,
-    "contextImages": [
-      "/images_extraites/page_99_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 530,
@@ -11829,9 +14924,7 @@
       "b"
     ],
     "page": 100,
-    "contextImages": [
-      "/images_extraites/page_100_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 537,
@@ -14021,6 +17114,34 @@
     "page": 111
   },
   {
+    "id": 618,
+    "question": "Il est indispensable de regarder dans ses rétroviseurs avant de :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "modifier sa trajectoire",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "activer ses clignotants",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "modifier son allure",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "page": 124,
+    "contextImages": []
+  },
+  {
     "id": 619,
     "question": "Les appels lumineux servent à signaler :",
     "choices": [
@@ -14194,6 +17315,40 @@
     "page": 112
   },
   {
+    "id": 626,
+    "question": "Les mains sur le volant sont placées correctement sur le dessin :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "page": 125,
+    "contextImages": [
+      "/images_extraites/page_113_image_1.jpeg"
+    ]
+  },
+  {
     "id": 627,
     "question": "La rétrogradation permet :",
     "choices": [
@@ -14217,9 +17372,7 @@
       "b"
     ],
     "page": 113,
-    "contextImages": [
-      "/images_extraites/page_113_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 628,
@@ -14322,6 +17475,63 @@
       "c"
     ],
     "page": 113
+  },
+  {
+    "id": 632,
+    "question": "Pendant l'arrêt au feu rouge :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "je peux rapidement prendre un appel téléphonique",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "je peux rapidement passer un appel téléphonique avant le feu vert",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "je ne dois toucher au téléphone",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 126,
+    "contextImages": []
+  },
+  {
+    "id": 633,
+    "question": "Au volant de mon véhicule, je peux utiliser mon téléphone portable",
+    "choices": [
+      {
+        "type": "text",
+        "content": "lorsque je me retrouve seul sur la chaussée",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "lorsque je ne suis pas sur une route à grande circulation",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "lorsque je suis équipé d'un kit oreillette en cas d'urgence",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "lorsqu'il y a urgence",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 126,
+    "contextImages": []
   },
   {
     "id": 634,
@@ -14686,9 +17896,7 @@
       "c"
     ],
     "page": 117,
-    "contextImages": [
-      "/images_extraites/page_117_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 680,
@@ -14780,7 +17988,10 @@
       "c",
       "e"
     ],
-    "page": 117
+    "page": 117,
+    "contextImages": [
+      "/images_extraites/page_117_image_1.png"
+    ]
   },
   {
     "id": 683,
@@ -14892,9 +18103,7 @@
       "c"
     ],
     "page": 118,
-    "contextImages": [
-      "/images_extraites/page_118_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 687,
@@ -14925,7 +18134,10 @@
       "b",
       "c"
     ],
-    "page": 118
+    "page": 118,
+    "contextImages": [
+      "/images_extraites/page_118_image_1.png"
+    ]
   },
   {
     "id": 688,
@@ -16080,9 +19292,7 @@
       "d"
     ],
     "page": 125,
-    "contextImages": [
-      "/images_extraites/page_125_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 841,
@@ -16505,8 +19715,8 @@
     "question": "Un véhicule automobile est équipé de combien de rétroviseurs obligatoires ?",
     "choices": [
       {
-        "type": "image",
-        "content": "",
+        "type": "text",
+        "content": "Un",
         "image": null
       },
       {
@@ -17608,9 +20818,7 @@
       "b"
     ],
     "page": 133,
-    "contextImages": [
-      "/images_extraites/page_133_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 895,
@@ -17637,9 +20845,7 @@
       "c"
     ],
     "page": 133,
-    "contextImages": [
-      "/images_extraites/page_133_image_2.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 896,
@@ -17671,9 +20877,7 @@
       "c"
     ],
     "page": 133,
-    "contextImages": [
-      "/images_extraites/page_133_image_3.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 897,
@@ -18007,9 +21211,7 @@
       "b"
     ],
     "page": 135,
-    "contextImages": [
-      "/images_extraites/page_135_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 909,
@@ -18035,6 +21237,86 @@
       "a"
     ],
     "page": 135
+  },
+  {
+    "id": 910,
+    "question": "Pour que le moteur entraine les roues alors qu'une vitesse est enclenchée, il faut :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "embrayer",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "débrayer",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 138,
+    "contextImages": []
+  },
+  {
+    "id": 911,
+    "question": "En marche normale, l'embrayage sert à :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer les vitesses",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "démarrer le véhicule",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir le véhicule",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "exécuter une manoeuvre",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a"
+    ],
+    "page": 138,
+    "contextImages": []
+  },
+  {
+    "id": 912,
+    "question": "La liaison entre le moteur et les roues est établie sur le schéma :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 138,
+    "contextImages": [
+      "/images_extraites/page_135_image_1.jpeg"
+    ]
   },
   {
     "id": 913,
@@ -18117,9 +21399,7 @@
       "d"
     ],
     "page": 136,
-    "contextImages": [
-      "/images_extraites/page_136_image_1.jpeg"
-    ]
+    "contextImages": []
   },
   {
     "id": 916,
@@ -18145,27 +21425,25 @@
       "c"
     ],
     "page": 136,
-    "contextImages": [
-      "/images_extraites/page_136_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 917,
     "question": "L’importance de \"l’angle mort\" varie selon :",
     "choices": [
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_136_image_1.jpeg"
+        "type": "text",
+        "content": "le type de véhicule",
+        "image": null
       },
       {
-        "type": "image",
-        "content": "",
-        "image": "/images_extraites/page_136_image_1.png"
+        "type": "text",
+        "content": "le nombre de vitres latérales",
+        "image": null
       },
       {
-        "type": "image",
-        "content": "",
+        "type": "text",
+        "content": "le réglage des rétroviseurs",
         "image": null
       }
     ],
@@ -18213,7 +21491,10 @@
     "answer": [
       "a"
     ],
-    "page": 136
+    "page": 136,
+    "contextImages": [
+      "/images_extraites/page_136_image_1.jpeg"
+    ]
   },
   {
     "id": 920,
@@ -18240,9 +21521,7 @@
       "b"
     ],
     "page": 137,
-    "contextImages": [
-      "/images_extraites/page_137_image_1.png"
-    ]
+    "contextImages": []
   },
   {
     "id": 921,
@@ -18342,8 +21621,13 @@
   },
   {
     "id": 924,
-    "question": "La pré-signalisation doit être indiquée par : a– les plaques d’immatriculation",
+    "question": "La pré-signalisation doit être indiquée par :",
     "choices": [
+      {
+        "type": "text",
+        "content": "les plaques d'immatriculation",
+        "image": null
+      },
       {
         "type": "text",
         "content": "les feux de croisement",
@@ -18364,7 +21648,10 @@
       "c",
       "d"
     ],
-    "page": 137
+    "page": 137,
+    "contextImages": [
+      "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png"
+    ]
   },
   {
     "id": 925,
@@ -18382,7 +21669,7 @@
       },
       {
         "type": "text",
-        "content": "deux feux de route – deux indicateurs de changement de direction – deux feux de croisement – deux feux de position Répons c",
+        "content": "deux feux de route – deux indicateurs de changement de direction – deux feux de croisement – deux feux de position",
         "image": null
       }
     ],
