@@ -70,7 +70,18 @@ const serwist = new Serwist({
       }),
     },
     {
-      // 3. Requêtes du même domaine autres que les navigations (données de
+      // 3. Audios des questions : CacheFirst (gros volumes ; hors ligne après
+      // la première écoute, pas de précache).
+      matcher: ({ url }) =>
+        url.origin === self.location.origin &&
+        url.pathname.startsWith("/audios/"),
+      handler: new CacheFirst({
+        cacheName: "audios",
+        plugins: [new ExpirationPlugin({ maxEntries: 800, maxAgeSeconds: ONE_YEAR })],
+      }),
+    },
+    {
+      // 4. Requêtes du même domaine autres que les navigations (données de
       // navigation de Next.js, etc.) : réseau d'abord, cache en secours.
       matcher: ({ url, request }) =>
         url.origin === self.location.origin &&
@@ -86,7 +97,7 @@ const serwist = new Serwist({
   ],
 });
 
-// 4. Les navigations (pages HTML) sont gérées par une route explicite : réseau
+// 5. Les navigations (pages HTML) sont gérées par une route explicite : réseau
 // d'abord ; hors ligne, on sert la version enregistrée du même chemin, sinon
 // la page /offline.
 serwist.registerRoute(
