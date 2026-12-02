@@ -83,7 +83,12 @@ async def run(questions, voice, rate, concurrency):
                     await synth_one(edge_tts, q, voice, rate)
                     return
                 except Exception as exc:
-                    dest_for(qid).unlink(missing_ok=True)
+                    try:
+                        dest_for(qid).unlink(missing_ok=True)
+                    except OSError:
+                        # Fichier verrouillé par un autre processus (ex. instance
+                        # précédente toujours vivante) : réessayé à la relance.
+                        pass
                     if attempt == RETRIES:
                         failures.append((qid, str(exc)))
                     else:
