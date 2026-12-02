@@ -4,6 +4,7 @@ import {
   CacheFirst,
   ExpirationPlugin,
   NetworkFirst,
+  Route,
   Serwist,
 } from "serwist";
 
@@ -13,14 +14,14 @@ declare global {
   }
 }
 
-// La lib « dom » de TypeScript ne décrit pas `location` ni les événements du
-// cycle de vie sur WorkerGlobalScope : ils existent en exécution dans tout
-// service worker.
+// La lib « dom » de TypeScript ne décrit pas `location` sur WorkerGlobalScope :
+// elle existe en exécution dans tout service worker.
 declare const self: WorkerGlobalScope & {
+  navigator: { onLine: boolean };
   location: Location;
   addEventListener(
-    type: "activate",
-    listener: (event: { waitUntil(promise: Promise<void>): void }) => void
+    type: "fetch",
+    listener: (event: Event & { request: Request; respondWith(p: Promise<Response>): void }) => void
   ): void;
 };
 
@@ -31,23 +32,19 @@ const ONE_YEAR = 365 * 24 * 60 * 60;
  * du même chemin (hors ligne, /revision?question=130 s'affiche ainsi avec le
  * HTML enregistré de /revision), sinon la page /offline.
  */
-const handleDocumentOffline = async (request: Request) => {
+const handleDocumentOffline = async (request: Request): Promise<Response> => {
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return undefined;
-
   const cache = await caches.open(cacheNames.precache);
   const page = await cache.match(url.pathname, { ignoreSearch: true });
   if (page) return page;
-
-  return cache.match("/offline");
+  const offline = await cache.match("/offline");
+  if (offline) return offline;
+  return Response.error();
 };
 
 const serwist = new Serwist({
   precacheEntries: self.__SW_MANIFEST,
   precacheOptions: { cleanupOutdatedCaches: true },
-  // Conserve le préfixe des caches de la version next-pwa : le nouveau precache
-  // réutilise et met à jour le cache existant au lieu d'en créer un parallèle.
-  cacheId: "permix-v2",
   skipWaiting: true,
   clientsClaim: true,
   navigationPreload: false,
@@ -73,39 +70,50 @@ const serwist = new Serwist({
       }),
     },
     {
-      // 3. Tout le reste du domaine (pages HTML, données de navigation de Next.js) :
-      // réseau d'abord pour avoir la dernière version, cache en secours hors ligne.
-      // La requête est comparée entière (paramètres et en-têtes Vary) : une page HTML
-      // et une donnée de navigation ne peuvent plus se confondre dans le cache.
-      matcher: ({ url }) => url.origin === self.location.origin,
+      // 3. Requêtes du même domaine autres que les navigations (données de
+      // navigation de Next.js, etc.) : réseau d'abord, cache en secours.
+      matcher: ({ url, request }) =>
+        url.origin === self.location.origin &&
+        request.mode !== "navigate",
       handler: new NetworkFirst({
         cacheName: "pages",
         networkTimeoutSeconds: 3,
         plugins: [
           new ExpirationPlugin({ maxEntries: 60, maxAgeSeconds: 90 * 24 * 60 * 60 }),
-          { handlerDidError: ({ request }) => handleDocumentOffline(request) },
         ],
       }),
     },
   ],
 });
 
-serwist.addEventListeners();
-
-// Caches de l'ancienne stratégie (next-pwa) sans équivalent dans les noms Serwist :
-// supprimés à l'activation du nouveau worker.
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    (async () => {
-      for (const name of await caches.keys()) {
-        if (
-          name === "pages-cache" ||
-          name === "questions-data" ||
-          name === "static-resources"
-        ) {
-          await caches.delete(name);
-        }
+// 4. Les navigations (pages HTML) sont gérées par une route explicite : réseau
+// d'abord ; hors ligne, on sert la version enregistrée du même chemin, sinon
+// la page /offline.
+serwist.registerRoute(
+  new Route(
+    ({ request, url }) =>
+      url.origin === self.location.origin && request.mode === "navigate",
+    async ({ request }) => {
+      // Hors ligne : pas la peine d'aller au réseau (le fetch d'une navigation
+      // hors ligne peut rester en suspens longtemps et le navigateur abandonne
+      // la navigation avant le repli).
+      if (!self.navigator.onLine) {
+        return handleDocumentOffline(request);
       }
-    })()
-  );
-});
+      // En ligne : réseau d'abord, avec un délai court pour ne pas bloquer la
+      // navigation ; au-delà, on sert la version enregistrée.
+      const abort = new AbortController();
+      const timer = setTimeout(() => abort.abort(), 3000);
+      try {
+        return await fetch(request, { signal: abort.signal });
+      } catch {
+        return handleDocumentOffline(request);
+      } finally {
+        clearTimeout(timer);
+      }
+    },
+    "GET"
+  )
+);
+
+serwist.addEventListeners();
