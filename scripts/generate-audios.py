@@ -33,16 +33,22 @@ def load_questions():
     return data if isinstance(data, list) else data.get("questions", [])
 
 def build_text(q):
-    """« Question. ... Réponse A : ... Réponse B : ... » (la bonne réponse n'est pas révélée)."""
-    parts = ["Question. " + (q.get("question") or "").strip()]
-    for i, c in enumerate(q.get("choices") or []):
-        label = chr(ord("A") + i)
-        content = (c.get("content") or "").strip() if isinstance(c, dict) else str(c).strip()
-        if content:
-            parts.append("Réponse " + label + " : " + content + ".")
-        else:
-            # Choix représenté par une image à l'écran : on renvoie à l'écran.
-            parts.append("Réponse " + label + " : voir l'écran.")
+    """« Question. ... Réponse A : ... Réponse B : ... » (la bonne réponse n'est pas révélée).
+
+    Exercice visuel (au moins un choix sans texte, ex. 123) : lecture de
+    l'énoncé seul — les choix sont des images à regarder à l'écran.
+    """
+    question = "Question. " + (q.get("question") or "").strip()
+    choices = q.get("choices") or []
+    texts = [
+        (c.get("content") or "").strip() if isinstance(c, dict) else str(c).strip()
+        for c in choices
+    ]
+    if texts and any(not t for t in texts):
+        return question
+    parts = [question]
+    for i, t in enumerate(texts):
+        parts.append("Réponse " + chr(ord("A") + i) + " : " + t + ".")
     return " ".join(parts)
 
 def dest_for(qid):

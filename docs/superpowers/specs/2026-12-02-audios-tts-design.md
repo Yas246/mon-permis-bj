@@ -12,7 +12,7 @@ commité et servi statiquement (Vercel + cache PWA).
 
 - **Voix** : `fr-FR-VivienneMultilingualNeural` (edge-tts ≥ 7.4.2 ; la 7.2.8 reçoit un 403 — Microsoft a durci l'endpoint gratuit).
 - **Contenu audio** : « Question. … Réponse A : … Réponse B : … » — la bonne réponse n'est **pas** révélée.
-- **Choix vides** (48 au total, ex. question 123) : annoncés simplement « Réponse B : voir l'écran. » (l'image porte la réponse).
+- **Exercices visuels** (10 questions aux choix en images : 123, 165, 341–348) : l'audio lit **l'énoncé seul**, sans annoncer les choix (choix validé par l'utilisateur après écoute).
 - **Périmètre app** : bouton 🔊 en **révision uniquement** (pas en examen).
 - **Hors ligne PWA** : route runtime `/audios/` en **CacheFirst** (cache « audios », 800 entrées, 1 an) — **pas de précache** (≈ 75 Mo) ; l'audio devient hors ligne après la première écoute.
 - **Stockage** : `public/audios/q{id}.mp3`, committés (~759 fichiers ≈ 75 Mo) pour être servis en production. Régénération seulement si le JSON change.
@@ -47,4 +47,4 @@ commité et servi statiquement (Vercel + cache PWA).
 
 - « Dessin a », unités (« km/h »), chiffres : vérifiés sur le lot de test avant la génération complète.
 - L'endpoint gratuit de Microsoft peut re-durcir : le paquet `edge-tts` devra alors être monté de version (le script échoue visiblement, il ne corrompt rien).
-- Les questions à images restent visuelles : l'audio renvoie à l'écran (« voir l'écran »).
+- Les 10 questions à images restent visuelles : l'audio lit leur énoncé seul.
