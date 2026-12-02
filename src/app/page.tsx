@@ -11,7 +11,7 @@ const FEATURES = [
 export default function Home() {
   return (
     <div className="mx-auto max-w-4xl my-auto">
-      <h1 className="page-title font-manuel text-3xl md:text-4xl lg:text-5xl text-center">
+      <h1 className="page-title font-title text-3xl md:text-4xl lg:text-5xl text-center">
         Bienvenue sur PermiX
       </h1>
 

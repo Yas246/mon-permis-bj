@@ -1,15 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Source_Serif_4 } from "next/font/google";
+import { Archivo, Bricolage_Grotesque } from "next/font/google";
 import ClientLayout from "../components/ClientLayout";
 import "../styles/globals.css";
 
 // Fontes auto-hébergées à la build par next/font : disponibles hors ligne,
 // aucune requête vers fonts.googleapis.com à l'exécution.
 const uiFont = Archivo({ subsets: ["latin"], variable: "--font-ui" });
-const manuelFont = Source_Serif_4({
-  subsets: ["latin"],
-  variable: "--font-manuel",
-});
+const titleFont = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-title" });
 
 // Pose la classe du thème avant le premier affichage : sans ce script, la page
 // s'affiche d'abord en clair, puis passe au sombre (flash) pour qui a choisi le thème sombre.
@@ -50,7 +47,7 @@ export default function RootLayout({
   return (
     // Le script ci-dessus peut modifier la classe de <html> : la différence
     // avec le rendu serveur est normale.
-    <html lang="fr" suppressHydrationWarning className={`${uiFont.variable} ${manuelFont.variable}`}>
+    <html lang="fr" suppressHydrationWarning className={`${uiFont.variable} ${titleFont.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

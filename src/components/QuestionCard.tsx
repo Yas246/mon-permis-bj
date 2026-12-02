@@ -102,7 +102,7 @@ export default function QuestionCard({
       )}
 
       <div className="mb-4 flex items-start justify-between gap-3 px-4 sm:px-6 sm:mb-6">
-        <h2 className="font-manuel text-lg sm:text-xl font-semibold leading-snug" style={{ color: "var(--ink)" }}>
+        <h2 className="font-title text-lg sm:text-xl font-semibold leading-snug" style={{ color: "var(--ink)" }}>
           {question.question}
         </h2>
         {audioSrc && <AudioPlayer src={audioSrc} autoPlay={autoPlay} />}

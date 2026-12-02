@@ -75,8 +75,8 @@ body {
 }
 
 /* La voix du manuel : les énoncés et les titres. */
-.font-manuel {
-  font-family: var(--font-manuel), Georgia, "Times New Roman", serif;
+.font-title {
+  font-family: var(--font-title), var(--font-ui), system-ui, sans-serif;
 }
 
 @layer components {
@@ -128,7 +128,7 @@ body {
 
   .page-title {
     @apply mb-6 text-2xl font-bold;
-    font-family: var(--font-manuel), Georgia, serif;
+    font-family: var(--font-title), var(--font-ui), system-ui, sans-serif;
     color: var(--ink);
   }
 

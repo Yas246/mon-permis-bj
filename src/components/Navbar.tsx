@@ -48,7 +48,7 @@ export default function Navbar() {
       <header className="sticky top-0 z-50" style={{ background: "var(--ground)" }}>
         <div className="mx-auto w-full max-w-4xl px-4 sm:px-6">
           <div className="flex justify-between items-center h-14">
-            <Link href="/" className="font-manuel text-xl font-bold tracking-tight" style={{ color: "var(--ink)" }}>
+            <Link href="/" className="font-title text-xl font-bold tracking-tight" style={{ color: "var(--ink)" }}>
               PermiX
             </Link>
             <div className="hidden items-end gap-1 md:flex">
