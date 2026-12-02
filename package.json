@@ -10,7 +10,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate": "node scripts/validate-questions.mjs",
-    "prebuild": "npm run validate",
+    "prebuild": "npm run validate && node scripts/generate-audio-manifest.mjs",
     "generate-icons": "node scripts/generate-icons.mjs",
     "generate:audios": "python scripts/generate-audios.py",
     "optimize:images": "node scripts/optimize-images.mjs"

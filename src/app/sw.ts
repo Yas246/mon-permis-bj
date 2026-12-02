@@ -7,6 +7,7 @@ import {
   Route,
   Serwist,
 } from "serwist";
+import { AUDIO_MANIFEST } from "../generated/audio-manifest";
 
 declare global {
   interface WorkerGlobalScope extends SerwistGlobalConfig {
@@ -22,6 +23,10 @@ declare const self: WorkerGlobalScope & {
   addEventListener(
     type: "fetch",
     listener: (event: Event & { request: Request; respondWith(p: Promise<Response>): void }) => void
+  ): void;
+  addEventListener(
+    type: "activate",
+    listener: (event: { waitUntil(p: Promise<unknown>): void }) => void
   ): void;
 };
 
@@ -128,3 +133,39 @@ serwist.registerRoute(
 );
 
 serwist.addEventListeners();
+
+/**
+ * Réchauffement du cache « audios » en tâche de fond : après l'activation, le
+ * worker télécharge les audios manquants par petits lots, sans bloquer
+ * l'installation ni l'utilisation (les 759 MP3 représentent ~77 Mo — bien trop
+ * lourds pour le precache). Interrompu si l'appareil repasse hors ligne ;
+ * repris à la prochaine activation.
+ */
+async function warmAudioCache() {
+  const urls = AUDIO_MANIFEST;
+  if (urls.length === 0 || !self.navigator.onLine) return;
+
+  const cache = await caches.open("audios");
+  const BATCH = 3;
+  for (let start = 0; start < urls.length; start += BATCH) {
+    if (!self.navigator.onLine) return;
+    const batch = urls.slice(start, start + BATCH);
+    await Promise.all(
+      batch.map(async (url) => {
+        const existing = await cache.match(url);
+        if (existing) return;
+        try {
+          const response = await fetch(url, { cache: "no-cache" });
+          if (response && response.ok) await cache.put(url, response.clone());
+        } catch {
+          // Réseau indisponible ou fichier absent : réessayé à la prochaine activation.
+        }
+      })
+    );
+    await new Promise((resolve) => setTimeout(resolve, 50));
+  }
+}
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(warmAudioCache());
+});

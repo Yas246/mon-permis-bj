@@ -8,7 +8,7 @@ import withSerwist from "@serwist/next";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 
 /** Pages statiques disponibles hors ligne même si elles n'ont jamais été ouvertes. */
-const PAGE_ROUTES = ["/revision", "/examen", "/historique", "/sommaire", "/offline"];
+const PAGE_ROUTES = ["/", "/revision", "/examen", "/historique", "/sommaire", "/offline"];
 
 /** Chemins des images référencées par le JSON de questions, sans doublon. */
 function getQuestionImages() {
@@ -57,6 +57,7 @@ function staticManifestEntries() {
     return { url, revision };
   });
 }
+
 
 const withSerwistCustom = withSerwist({
   swSrc: "src/app/sw.ts",
