@@ -1,126 +1,78 @@
 import Image from "next/image";
-import { gsap } from "gsap";
-import { useEffect, useRef, useState } from "react";
 import { Question } from "../types/Question";
+import { getLetter } from "../utils/answers";
 
 interface QuestionCardProps {
   question: Question;
+  /** Réponses cochées par l'utilisateur. */
   userAnswer?: string[];
-  onAnswer: (answer: string[]) => void;
+  /** Appelée à chaque clic sur un choix. Absente : carte en lecture seule. */
+  onAnswer?: (answer: string[]) => void;
+  /** Montre les bonnes réponses et les erreurs (le choix est alors verrouillé). */
   showResult?: boolean;
-  isExamMode?: boolean;
-  timeLeft?: number;
-  onNextQuestion?: () => void;
-  isTrainingMode?: boolean;
+  /** Chronomètre de la question (mode examen). */
+  timer?: { timeLeft: number; timeTotal: number };
 }
+
+/** Seuils d'affichage : le chronomètre passe en rouge. */
+const URGENCY_SECONDS = 5;
 
 export default function QuestionCard({
   question,
   userAnswer = [],
   onAnswer,
   showResult = false,
-  isExamMode = false,
-  timeLeft,
-  onNextQuestion,
-  isTrainingMode = false,
+  timer,
 }: QuestionCardProps) {
-  const cardRef = useRef<HTMLDivElement>(null);
-  const [previousShowResult, setPreviousShowResult] = useState(showResult);
-  const [previousQuestionId, setPreviousQuestionId] = useState(question.id);
-  const timerRef = useRef<NodeJS.Timeout>();
+  const isInteractive = Boolean(onAnswer) && !showResult;
+  const isUrgent = timer !== undefined && timer.timeLeft <= URGENCY_SECONDS;
 
-  useEffect(() => {
-    if (cardRef.current) {
-      gsap.from(cardRef.current, {
-        opacity: 0,
-        y: 10,
-        duration: 0.3,
-        clearProps: "all",
-      });
-    }
-  }, [question.id]);
+  const handleChoiceClick = (letter: string) => {
+    if (!onAnswer || showResult) return;
 
-  useEffect(() => {
-    if (
-      showResult &&
-      !previousShowResult &&
-      question.id === previousQuestionId &&
-      cardRef.current
-    ) {
-      const isCorrect =
-        JSON.stringify(userAnswer.sort()) ===
-        JSON.stringify(question.answer.sort());
-
-      gsap.to(cardRef.current, {
-        backgroundColor: isCorrect
-          ? "rgba(34, 197, 94, 0.1)"
-          : "rgba(239, 68, 68, 0.1)",
-        duration: 0.3,
-        yoyo: true,
-        repeat: 1,
-        onComplete: () => {
-          gsap.set(cardRef.current, { clearProps: "backgroundColor" });
-        },
-      });
-
-      if (isCorrect && isTrainingMode && onNextQuestion) {
-        timerRef.current = setTimeout(() => {
-          onNextQuestion();
-        }, 2000);
-      }
-    }
-    setPreviousShowResult(showResult);
-    setPreviousQuestionId(question.id);
-
-    return () => {
-      if (timerRef.current) {
-        clearTimeout(timerRef.current);
-      }
-    };
-  }, [
-    showResult,
-    userAnswer,
-    question.id,
-    question.answer,
-    previousShowResult,
-    previousQuestionId,
-    isTrainingMode,
-    onNextQuestion,
-  ]);
-
-  const handleChoiceClick = (index: string) => {
-    const newAnswer = userAnswer.includes(index)
-      ? userAnswer.filter((a) => a !== index)
-      : [...userAnswer, index];
-    onAnswer(newAnswer);
+    onAnswer(
+      userAnswer.includes(letter)
+        ? userAnswer.filter((answer) => answer !== letter)
+        : [...userAnswer, letter]
+    );
   };
 
   return (
-    <div
-      ref={cardRef}
-      className="p-4 sm:p-6 bg-white rounded-lg shadow-lg dark:bg-gray-800"
-    >
-      {isExamMode && timeLeft !== undefined && (
-        <div className="mb-4 text-right">
-          <span className="text-lg sm:text-xl font-bold text-gray-800 dark:text-white">
-            {timeLeft}s
-          </span>
+    <article className="card animate-fade-up">
+      {timer && (
+        <div className="mb-4">
+          <div className="flex justify-between items-center mb-1 text-sm text-gray-600 dark:text-gray-300">
+            <span>Temps restant</span>
+            <span
+              role="timer"
+              aria-live="off"
+              className={isUrgent ? "font-bold text-red-600 dark:text-red-400" : "font-semibold"}
+            >
+              {timer.timeLeft}s
+            </span>
+          </div>
+          <div className="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700" aria-hidden="true">
+            <div
+              className={`h-full rounded-full transition-[width] duration-200 ease-linear ${
+                isUrgent ? "bg-red-500" : "bg-blue-500"
+              }`}
+              style={{ width: `${(timer.timeLeft / timer.timeTotal) * 100}%` }}
+            />
+          </div>
         </div>
       )}
 
       {question.contextImages && question.contextImages.length > 0 && (
-        <div className="mb-4 flex justify-center gap-3 flex-wrap">
-          {question.contextImages.map((img, idx) => (
-            <div key={idx} className="relative">
-              <Image
-                src={img}
-                alt={`Image pour la question ${question.id}`}
-                width={250}
-                height={250}
-                className="rounded-lg shadow-md object-contain bg-white"
-                style={{ maxHeight: '250px' }}
-              />
-            </div>
+        <div className="mb-4 flex flex-wrap justify-center gap-3">
+          {question.contextImages.map((image, index) => (
+            <Image
+              key={index}
+              src={image}
+              alt={`Illustration de la question ${question.id}`}
+              width={250}
+              height={250}
+              className="h-auto max-h-64 w-auto max-w-full rounded-lg bg-white object-contain shadow-md"
+            />
           ))}
         </div>
       )}
@@ -129,50 +81,77 @@ export default function QuestionCard({
         {question.question}
       </h2>
 
-      <div className="space-y-3 sm:space-y-4">
+      <ul className="space-y-3 sm:space-y-4">
         {question.choices.map((choice, index) => {
-          const letterIndex = String.fromCharCode(97 + index);
-          const isSelected = userAnswer.includes(letterIndex);
-          const isCorrect = showResult && question.answer.includes(letterIndex);
-          const isWrong = showResult && isSelected && !isCorrect;
+          const letter = getLetter(index);
+          const isSelected = userAnswer.includes(letter);
+          const isCorrect = showResult && question.answer.includes(letter);
+          const isMissed = showResult && isSelected && !isCorrect;
+
+          const stateClass = isCorrect
+            ? "border-green-500 bg-green-50 dark:border-green-400 dark:bg-green-900/40"
+            : isMissed
+              ? "border-red-500 bg-red-50 dark:border-red-400 dark:bg-red-900/40"
+              : isSelected
+                ? "border-blue-500 bg-blue-50 dark:border-blue-400 dark:bg-blue-900/40"
+                : "border-transparent bg-gray-100 dark:bg-gray-700";
+
+          const badgeClass = isCorrect
+            ? "bg-green-500 text-white"
+            : isMissed
+              ? "bg-red-500 text-white"
+              : isSelected
+                ? "bg-blue-600 text-white"
+                : "bg-gray-200 text-gray-800 dark:bg-gray-600 dark:text-white";
 
           return (
-            <button
-              key={index}
-              onClick={() => handleChoiceClick(letterIndex)}
-              className={`
-                w-full text-left p-3 sm:p-4 rounded-lg transition-all duration-200
-                ${
-                  isSelected
-                    ? "bg-blue-500 text-white dark:bg-blue-600"
-                    : "bg-gray-100 hover:bg-gray-200 dark:bg-gray-700 dark:hover:bg-gray-600 text-gray-800 dark:text-white"
-                }
-                ${isCorrect ? "border-2 border-green-500" : ""}
-                ${isWrong ? "border-2 border-red-500" : ""}
-              `}
-            >
-              <div className="flex items-center gap-3">
-                <span className="flex items-center justify-center w-6 h-6 text-sm font-semibold rounded-full bg-gray-200 dark:bg-gray-600 shrink-0">
-                  {letterIndex.toUpperCase()}
+            <li key={index}>
+              <button
+                type="button"
+                onClick={() => handleChoiceClick(letter)}
+                disabled={!isInteractive}
+                aria-pressed={isInteractive ? isSelected : undefined}
+                className={`flex w-full items-center gap-3 rounded-lg border-2 p-3 text-left transition-colors sm:p-4 ${
+                  isInteractive && !isSelected
+                    ? "hover:bg-gray-200 dark:hover:bg-gray-600"
+                    : ""
+                } ${stateClass}`}
+              >
+                <span
+                  className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-sm font-semibold ${badgeClass}`}
+                >
+                  {letter.toUpperCase()}
                 </span>
-                {choice.type === 'image' && choice.image ? (
-                  <div className="flex-1 flex justify-center">
+                {choice.type === "image" && choice.image ? (
+                  <span className="flex flex-1 justify-center">
                     <Image
                       src={choice.image}
-                      alt={`Choix ${letterIndex.toUpperCase()}`}
+                      alt={`Illustration du choix ${letter.toUpperCase()}`}
                       width={300}
                       height={200}
-                      className="rounded-lg object-contain max-h-32"
+                      className="h-auto max-h-32 w-auto max-w-full rounded-lg object-contain"
                     />
-                  </div>
+                  </span>
                 ) : (
-                  <span className="text-sm sm:text-base flex-1">{choice.content}</span>
+                  <span className="flex-1 text-sm sm:text-base">
+                    {choice.content}
+                  </span>
                 )}
-              </div>
-            </button>
+                {isCorrect && (
+                  <span className="ml-auto shrink-0 text-xs font-semibold text-green-700 dark:text-green-300">
+                    Bonne réponse
+                  </span>
+                )}
+                {isMissed && (
+                  <span className="ml-auto shrink-0 text-xs font-semibold text-red-700 dark:text-red-300">
+                    Votre réponse
+                  </span>
+                )}
+              </button>
+            </li>
           );
         })}
-      </div>
-    </div>
+      </ul>
+    </article>
   );
 }
