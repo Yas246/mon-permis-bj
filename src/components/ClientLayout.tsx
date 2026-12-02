@@ -2,7 +2,6 @@
 
 import { ThemeProvider } from "../context/ThemeContext";
 import Navbar from "./Navbar";
-import PWAUpdater from "./PWAUpdater";
 import ServiceWorkerRegistration from "./ServiceWorkerRegistration";
 
 export default function ClientLayout({
@@ -15,7 +14,6 @@ export default function ClientLayout({
       <div className="min-h-screen bg-white dark:bg-gray-900">
         <Navbar />
         <main className="container px-4 py-8 mx-auto">{children}</main>
-        <PWAUpdater />
         <ServiceWorkerRegistration />
       </div>
     </ThemeProvider>
