@@ -1,4 +1,5 @@
 import Image from "next/image";
+import AudioPlayer from "./AudioPlayer";
 import { Question } from "../types/Question";
 import { getLetter } from "../utils/answers";
 
@@ -12,6 +13,8 @@ interface QuestionCardProps {
   showResult?: boolean;
   /** Chronomètre de la question (mode examen). */
   timer?: { timeLeft: number; timeTotal: number };
+  /** Audio de la question (révision) : bouton lecture affiché s'il est fourni. */
+  audioSrc?: string;
 }
 
 /** Seuils d'affichage : le chronomètre passe en rouge. */
@@ -23,6 +26,7 @@ export default function QuestionCard({
   onAnswer,
   showResult = false,
   timer,
+  audioSrc,
 }: QuestionCardProps) {
   const isInteractive = Boolean(onAnswer) && !showResult;
   const isUrgent = timer !== undefined && timer.timeLeft <= URGENCY_SECONDS;
@@ -77,9 +81,12 @@ export default function QuestionCard({
         </div>
       )}
 
-      <h2 className="mb-4 sm:mb-6 text-lg sm:text-xl font-semibold text-gray-800 dark:text-white">
-        {question.question}
-      </h2>
+      <div className="mb-4 flex items-start justify-between gap-3 sm:mb-6">
+        <h2 className="text-lg sm:text-xl font-semibold text-gray-800 dark:text-white">
+          {question.question}
+        </h2>
+        {audioSrc && <AudioPlayer src={audioSrc} />}
+      </div>
 
       <ul className="space-y-3 sm:space-y-4">
         {question.choices.map((choice, index) => {

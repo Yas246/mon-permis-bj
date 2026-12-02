@@ -233,6 +233,7 @@ function RevisionContent() {
         userAnswer={currentUserAnswer}
         onAnswer={handleAnswer}
         showResult={showResult}
+        audioSrc={`/audios/q${currentQuestion.id}.mp3`}
       />
 
       <div className="flex flex-col gap-3 mt-6 sm:flex-row sm:justify-between">
