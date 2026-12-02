@@ -180,7 +180,7 @@ function RevisionContent() {
         <div className="flex flex-col gap-3 items-start sm:flex-row sm:items-center sm:gap-6">
           <h1 className="page-title mb-0">Mode Révision</h1>
 
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-start sm:items-center">
+          <div className="flex flex-row flex-wrap gap-x-4 gap-y-2 items-center">
             <label className="flex items-center gap-2.5 cursor-pointer">
               <span
                 id="training-mode-label"

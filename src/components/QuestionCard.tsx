@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import AudioPlayer from "./AudioPlayer";
 import { Question } from "../types/Question";
 import { getLetter } from "../utils/answers";
+import { categoryOf } from "../utils/categories";
 
 interface QuestionCardProps {
   question: Question;
@@ -31,8 +32,6 @@ function tint(ink: string): CSSProperties {
   };
 }
 
-/** Les encres des intercalaires, dans l'ordre du cycle par tranche de pages. */
-const TAB_INKS = ["--outremer", "--foret", "--grenat", "--brule"];
 
 export default function QuestionCard({
   question,
@@ -45,10 +44,6 @@ export default function QuestionCard({
 }: QuestionCardProps) {
   const isInteractive = Boolean(onAnswer) && !showResult;
   const isUrgent = timer !== undefined && timer.timeLeft <= URGENCY_SECONDS;
-  // L'encre de l'intercalaire : cyclée par tranche de 10 pages du manuel.
-  const pageIndex = Math.floor(((question.page ?? 1) - 1) / 10) % 4;
-  const tabInk = TAB_INKS[pageIndex];
-  const tabInkStyle: CSSProperties = { background: `var(${tabInk})` };
 
   const handleChoiceClick = (letter: string) => {
     if (!onAnswer || showResult) return;
@@ -61,13 +56,13 @@ export default function QuestionCard({
 
   return (
     <article className="leaf animate-fade-up relative pt-8 sm:pt-9">
-      {/* L'intercalaire : la vraie page du manuel officiel. */}
+      {/* L'intercalaire : la catégorie thématique de la question. */}
       <span
         aria-hidden="true"
         className="absolute top-0 right-5 sm:right-7 h-7 px-3 flex items-center text-[11px] font-bold tracking-wide text-white rounded-b-md"
-        style={tabInkStyle}
+        style={{ background: `var(${categoryOf(question).ink})` }}
       >
-        Manuel · p. {question.page}
+        {categoryOf(question).short}
       </span>
       {timer && (
         <div className="mb-4 px-4 sm:px-6">

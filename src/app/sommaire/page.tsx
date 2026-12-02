@@ -3,42 +3,29 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import questions from "../../../questions_reponses.json";
+import { categoryOf, CATEGORIES } from "../../utils/categories";
+import { Question } from "../../types/Question";
 
-/** Nombre de pages du manuel regroupées derrière un même intercalaire. */
-const PAGES_PER_TAB = 10;
-
-/** Les encres des intercalaires, dans l'ordre du cycle. */
-const INKS = ["--outremer", "--foret", "--grenat", "--brule"];
-
-interface PageRange {
-  label: string;
-  from: number;
-  to: number;
-}
+const typedQuestions = questions as Question[];
 
 export default function Sommaire() {
   const [search, setSearch] = useState("");
-  const [rangeIndex, setRangeIndex] = useState<number | null>(null);
+  const [categoryIndex, setCategoryIndex] = useState<number | null>(null);
 
-  // Les tranches de pages existent réellement dans les données (question.page).
-  const ranges: PageRange[] = useMemo(() => {
-    const pages = questions.map((q) => q.page ?? 0);
-    const maxPage = Math.max(...pages, 1);
-    const tabs: PageRange[] = [];
-    for (let from = 1; from <= maxPage; from += PAGES_PER_TAB) {
-      const to = Math.min(from + PAGES_PER_TAB - 1, maxPage);
-      const count = pages.filter((p) => p >= from && p <= to).length;
-      if (count > 0) tabs.push({ label: `p. ${from}–${to}`, from, to });
+  const counts = useMemo(() => {
+    const result = new Map<string, number>();
+    for (const question of typedQuestions) {
+      const category = categoryOf(question);
+      result.set(category.name, (result.get(category.name) ?? 0) + 1);
     }
-    return tabs;
+    return result;
   }, []);
 
   const filtered = useMemo(() => {
     const normalized = search.trim().toLowerCase();
-    return questions.filter((question) => {
-      if (rangeIndex !== null) {
-        const range = ranges[rangeIndex];
-        if ((question.page ?? 0) < range.from || (question.page ?? 0) > range.to) return false;
+    return typedQuestions.filter((question) => {
+      if (categoryIndex !== null && categoryOf(question).name !== CATEGORIES[categoryIndex].name) {
+        return false;
       }
       if (!normalized) return true;
       return (
@@ -49,48 +36,49 @@ export default function Sommaire() {
         )
       );
     });
-  }, [search, rangeIndex, ranges]);
+  }, [search, categoryIndex]);
 
   return (
     <div className="mx-auto max-w-4xl">
       <h1 className="page-title">Sommaire des questions</h1>
 
-      {/* La table des matières : un intercalaire par tranche de pages du manuel. */}
-      <div className="mb-5 flex flex-wrap gap-1.5" role="tablist" aria-label="Sections du manuel">
+      {/* La table des matières : un intercalaire par catégorie de questions. */}
+      <div className="mb-5 flex flex-wrap gap-1.5" role="tablist" aria-label="Catégories de questions">
         <button
           type="button"
           role="tab"
-          aria-selected={rangeIndex === null}
-          onClick={() => setRangeIndex(null)}
+          aria-selected={categoryIndex === null}
+          onClick={() => setCategoryIndex(null)}
           className="tab"
           style={{
-            background: rangeIndex === null ? "var(--outremer)" : "transparent",
-            color: rangeIndex === null ? "#ffffff" : "var(--ink-soft)",
-            boxShadow: rangeIndex === null ? "none" : "inset 0 0 0 1px var(--leaf-edge)",
+            background: categoryIndex === null ? "var(--outremer)" : "transparent",
+            color: categoryIndex === null ? "#ffffff" : "var(--ink-soft)",
+            boxShadow: categoryIndex === null ? "none" : "inset 0 0 0 1px var(--leaf-edge)",
             borderRadius: "6px",
           }}
         >
           Tout
         </button>
-        {ranges.map((range, index) => (
+        {CATEGORIES.filter((category) => category.name !== "Divers").map((category) => (
           <button
-            key={range.label}
+            key={category.name}
             type="button"
             role="tab"
-            aria-selected={rangeIndex === index}
-            onClick={() => setRangeIndex(index)}
+            aria-selected={categoryIndex === CATEGORIES.indexOf(category)}
+            onClick={() => setCategoryIndex(CATEGORIES.indexOf(category))}
             className="tab"
             style={{
-              background: rangeIndex === index ? `var(${INKS[index % 4]})` : "transparent",
-              color: rangeIndex === index ? "#ffffff" : "var(--ink-soft)",
-              boxShadow: rangeIndex === index ? "none" : "inset 0 0 0 1px var(--leaf-edge)",
+              background: categoryIndex === CATEGORIES.indexOf(category) ? `var(${category.ink})` : "transparent",
+              color: categoryIndex === CATEGORIES.indexOf(category) ? "#ffffff" : "var(--ink-soft)",
+              boxShadow: categoryIndex === CATEGORIES.indexOf(category) ? "none" : "inset 0 0 0 1px var(--leaf-edge)",
               borderRadius: "6px",
             }}
           >
-            {range.label}
+            {category.short} ({counts.get(category.name) ?? 0})
           </button>
         ))}
       </div>
+
       {/* La recherche : une ligne du registre, posée sur une feuille. */}
       <input
         type="search"
@@ -107,7 +95,7 @@ export default function Sommaire() {
       />
 
       <p className="mb-4 text-sm" style={{ color: "var(--ink-soft)" }} aria-live="polite">
-        {filtered.length} question{filtered.length > 1 ? "s" : ""} sur {questions.length}
+        {filtered.length} question{filtered.length > 1 ? "s" : ""} sur {typedQuestions.length}
       </p>
 
       {filtered.length === 0 ? (
@@ -126,14 +114,17 @@ export default function Sommaire() {
                   borderBottom: index < filtered.length - 1 ? "1px solid var(--leaf-edge)" : "none",
                 }}
               >
-                <span className="tabular text-sm font-bold shrink-0" style={{ color: "var(--outremer)" }}>
+                <span className="tabular text-sm font-bold shrink-0" style={{ color: `var(${categoryOf(question).ink})` }}>
                   {question.id}.
                 </span>
                 <span className="flex-1 min-w-0 text-sm sm:text-base leading-snug" style={{ color: "var(--ink)" }}>
                   {question.question}
                 </span>
-                <span className="tabular text-xs shrink-0 self-center" style={{ color: "var(--ink-soft)" }}>
-                  p. {question.page}
+                <span
+                  className="shrink-0 self-center stamp"
+                  style={{ color: `var(${categoryOf(question).ink})`, boxShadow: `inset 0 0 0 1.5px var(${categoryOf(question).ink})` }}
+                >
+                  {categoryOf(question).short}
                 </span>
               </Link>
             </li>
