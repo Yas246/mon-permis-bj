@@ -369,7 +369,7 @@ Run: `npm test`
 
 Attendu : `Test Files 5 passed (5)`, `Tests 44 passed (44)`.
 
-- [ ] **Step 3: commit**
+- [x] **Step 3: commit**
 
 ```bash
 git add src/app/revision/page.tsx
@@ -389,7 +389,7 @@ Le choix du thème n'est enregistré qu'au clic : tant que l'utilisateur n'a pas
 **Interfaces:**
 - Produces: `ThemeToggle({ showLabel?: boolean })` ; `useTheme()` rendant `{ isDarkMode, toggleTheme }` (inchangé).
 
-- [ ] **Step 1: remplacer `src/context/ThemeContext.tsx`**
+- [x] **Step 1: remplacer `src/context/ThemeContext.tsx`**
 
 ```tsx file="src/context/ThemeContext.tsx"
 "use client";
@@ -470,7 +470,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 export const useTheme = () => useContext(ThemeContext);
 ```
 
-- [ ] **Step 2: créer `src/components/ThemeToggle.tsx`**
+- [x] **Step 2: créer `src/components/ThemeToggle.tsx`**
 
 ```tsx file="src/components/ThemeToggle.tsx"
 "use client";
@@ -530,7 +530,7 @@ export default function ThemeToggle({ showLabel = false }: { showLabel?: boolean
 }
 ```
 
-- [ ] **Step 3: commit**
+- [x] **Step 3: commit**
 
 ```bash
 git add src/context/ThemeContext.tsx src/components/ThemeToggle.tsx
@@ -548,7 +548,7 @@ git commit -m "feat: thème qui suit le système tant qu'on n'a pas choisi"
 - `aria-expanded`, `aria-controls`, et fermeture après un changement de page.
 - Les liens du menu laissent la page revenir en haut (plus de `scroll={false}`) et sont préchargés par Next (plus de `prefetch={false}`) : la navigation est immédiate, et fonctionne hors ligne dès la première visite.
 
-- [ ] **Step 1: remplacer `src/components/Navbar.tsx`**
+- [x] **Step 1: remplacer `src/components/Navbar.tsx`**
 
 ```tsx file="src/components/Navbar.tsx"
 "use client";
@@ -664,11 +664,11 @@ export default function Navbar() {
 }
 ```
 
-- [ ] **Step 2: vérifier**
+- [x] **Step 2: vérifier**
 
 Run: `npm run lint` — Attendu : `✔ No ESLint warnings or errors`.
 
-- [ ] **Step 3: commit**
+- [x] **Step 3: commit**
 
 ```bash
 git add src/components/Navbar.tsx
@@ -689,7 +689,7 @@ git commit -m "fix: menu mobile qui déborde, liens accessibles"
 - Un script inline pose la classe `dark` avant le premier affichage.
 - La couleur de la barre du navigateur suit le thème du système.
 
-- [ ] **Step 1: remplacer `src/app/layout.tsx`**
+- [x] **Step 1: remplacer `src/app/layout.tsx`**
 
 ```tsx file="src/app/layout.tsx"
 import type { Metadata, Viewport } from "next";
@@ -747,7 +747,7 @@ export default function RootLayout({
 }
 ```
 
-- [ ] **Step 2: remplacer `src/components/ClientLayout.tsx`**
+- [x] **Step 2: remplacer `src/components/ClientLayout.tsx`**
 
 ```tsx file="src/components/ClientLayout.tsx"
 "use client";
@@ -776,7 +776,7 @@ export default function ClientLayout({
 }
 ```
 
-- [ ] **Step 3: commit**
+- [x] **Step 3: commit**
 
 ```bash
 git add src/app/layout.tsx src/components/ClientLayout.tsx
@@ -796,7 +796,7 @@ git commit -m "fix: marges uniques, zoom autorisé, thème appliqué avant l'aff
 - L'accueil devient un composant serveur : plus de JavaScript à charger pour cette page.
 - Le sommaire recherche dans l'énoncé **et dans les choix** : beaucoup de questions portent sur une image et seuls leurs choix sont parlants (aucun énoncé ne contient « klaxon », 13 questions l'ont dans un choix).
 
-- [ ] **Step 1: remplacer `src/styles/globals.css`**
+- [x] **Step 1: remplacer `src/styles/globals.css`**
 
 ```css file="src/styles/globals.css"
 @tailwind base;
@@ -888,7 +888,7 @@ body {
 }
 ```
 
-- [ ] **Step 2: remplacer `src/app/page.tsx`**
+- [x] **Step 2: remplacer `src/app/page.tsx`**
 
 ```tsx file="src/app/page.tsx"
 import Link from "next/link";
@@ -952,7 +952,7 @@ export default function Home() {
 }
 ```
 
-- [ ] **Step 3: remplacer `src/app/sommaire/page.tsx`**
+- [x] **Step 3: remplacer `src/app/sommaire/page.tsx`**
 
 ```tsx file="src/app/sommaire/page.tsx"
 "use client";
@@ -1029,13 +1029,13 @@ export default function Sommaire() {
 }
 ```
 
-- [ ] **Step 4: vérifier**
+- [x] **Step 4: vérifier**
 
 Run: `npm run build`
 
 Attendu : build réussi ; `/` est à 178 B et 96.1 kB de `First Load JS`.
 
-- [ ] **Step 5: commit**
+- [x] **Step 5: commit**
 
 ```bash
 git add src/styles/globals.css src/app/page.tsx src/app/sommaire
@@ -1052,7 +1052,7 @@ git commit -m "feat: recherche dans le sommaire, animations CSS, styles globaux"
 
 `tailwind.config.ts` était ignoré (Tailwind lit `tailwind.config.js` en priorité) et sa configuration n'aurait pas activé le thème sombre. `global.d.ts` déclarait un type `Window.workbox` faux et inutilisé.
 
-- [ ] **Step 1: remplacer `public/manifest.json`**
+- [x] **Step 1: remplacer `public/manifest.json`**
 
 ```json file="public/manifest.json"
 {
@@ -1122,14 +1122,14 @@ git commit -m "feat: recherche dans le sommaire, animations CSS, styles globaux"
 }
 ```
 
-- [ ] **Step 2: supprimer les fichiers morts et GSAP**
+- [x] **Step 2: supprimer les fichiers morts et GSAP**
 
 ```bash
 git rm src/components/Layout.tsx src/components/NavLink.tsx src/components/Offline.tsx src/app/globals.css tailwind.config.ts src/types/global.d.ts
 npm uninstall gsap
 ```
 
-- [ ] **Step 3: remplacer `README.md`**
+- [x] **Step 3: remplacer `README.md`**
 
 ````markdown file="README.md"
 # PermiX
@@ -1251,7 +1251,7 @@ d'environnement n'est nécessaire.
 Créée pour aider les candidats au permis de conduire au Bénin.
 ````
 
-- [ ] **Step 4: vérifier**
+- [x] **Step 4: vérifier**
 
 Run: `npm test` — Attendu : `Test Files 5 passed (5)`, `Tests 44 passed (44)`.
 
@@ -1273,7 +1273,7 @@ Route (app)                              Size     First Load JS
 + First Load JS shared by all            87.3 kB
 ```
 
-- [ ] **Step 5: commit**
+- [x] **Step 5: commit**
 
 ```bash
 git add -u public/manifest.json README.md package.json package-lock.json
@@ -1287,13 +1287,13 @@ git commit -m "chore: manifeste, README, retrait de GSAP et des fichiers morts"
 
 Dans le navigateur, fenêtre de 390 px de large (mode responsive de DevTools), après `npm run dev` :
 
-- [ ] **Marges** : le contenu commence à 16 px du bord sur toutes les pages (Inspecter un titre : `left: 16px`).
-- [ ] **Menu mobile** : ouvert, ses 5 éléments tiennent dans la barre blanche ; « Historique » y apparaît comme actif depuis la page Historique.
-- [ ] **Thème sombre** : choisir « Mode sombre », recharger : la page s'affiche directement en sombre ; la console ne signale aucune erreur d'hydratation ; la barre de défilement et le curseur du nombre de questions sont sombres.
-- [ ] **Zoom** : pincer pour agrandir fonctionne sur un téléphone (ou : DevTools, l'onglet ne force plus l'échelle).
-- [ ] **Révision** : activer le mode entraînement, question 5, cocher C, « Vérifier », puis tout de suite « Question précédente » : la question 4 reste affichée après 3 secondes, et l'adresse se termine par `?question=4`.
-- [ ] **Révision** : cocher une réponse, changer de page, revenir : la réponse est toujours cochée.
-- [ ] **Sommaire** : taper « klaxon » → 13 questions ; taper « 130 » → la question 130 ; effacer → 759.
-- [ ] **Depuis le bas du sommaire** : faire défiler, cliquer sur « Révision » dans le menu : la page de révision s'affiche depuis son titre.
+- [x] **Marges** : le contenu commence à 16 px du bord sur toutes les pages (Inspecter un titre : `left: 16px`).
+- [x] **Menu mobile** : ouvert, ses 5 éléments tiennent dans la barre blanche ; « Historique » y apparaît comme actif depuis la page Historique.
+- [x] **Thème sombre** : choisir « Mode sombre », recharger : la page s'affiche directement en sombre ; la console ne signale aucune erreur d'hydratation ; la barre de défilement et le curseur du nombre de questions sont sombres.
+- [x] **Zoom** : pincer pour agrandir fonctionne sur un téléphone (ou : DevTools, l'onglet ne force plus l'échelle).
+- [x] **Révision** : activer le mode entraînement, question 5, cocher C, « Vérifier », puis tout de suite « Question précédente » : la question 4 reste affichée après 3 secondes, et l'adresse se termine par `?question=4`.
+- [x] **Révision** : cocher une réponse, changer de page, revenir : la réponse est toujours cochée.
+- [x] **Sommaire** : taper « klaxon » → 13 questions ; taper « 130 » → la question 130 ; effacer → 759.
+- [x] **Depuis le bas du sommaire** : faire défiler, cliquer sur « Révision » dans le menu : la page de révision s'affiche depuis son titre.
 
 Sur un build de production (`npm run build` puis `npm start`), refaire la recette du plan 01 : elle doit rester verte.
