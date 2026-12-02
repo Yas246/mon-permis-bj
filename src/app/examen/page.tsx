@@ -1,114 +1,125 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import questions from "../../../questions_reponses.json";
+import ConfirmDialog from "../../components/ConfirmDialog";
 import ExamConfig from "../../components/ExamConfig";
 import ExamSummary from "../../components/ExamSummary";
+import LoadingSpinner from "../../components/LoadingSpinner";
 import QuestionCard from "../../components/QuestionCard";
-import { ExamQuestionResult, ExamResult } from "../../types/ExamResult";
+import { useExamTimer } from "../../hooks/useExamTimer";
 import { Question } from "../../types/Question";
+import { isAnswerCorrect, pickRandomQuestions } from "../../utils/answers";
+import { ExamSettings, SECONDS_PER_QUESTION } from "../../utils/exam";
 import { saveExamResult } from "../../utils/storage";
+
+const typedQuestions = questions as Question[];
 
 export default function Exam() {
   const router = useRouter();
   const [isStarted, setIsStarted] = useState(false);
+  const [isFinished, setIsFinished] = useState(false);
+  const [isPaused, setIsPaused] = useState(false);
+  const [wantsToQuit, setWantsToQuit] = useState(false);
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswers, setUserAnswers] = useState<Record<number, string[]>>({});
-  const [timeLeft, setTimeLeft] = useState(30);
   const [score, setScore] = useState(0);
-  const [isFinished, setIsFinished] = useState(false);
+  // null : examen sans chrono.
+  const [secondsPerQuestion, setSecondsPerQuestion] = useState<number | null>(
+    SECONDS_PER_QUESTION
+  );
+  const hasTimer = secondsPerQuestion !== null;
 
+  // Dernier état connu, lisible depuis le chronomètre (qui appelle du code
+  // écrit à un moment précédent de la vie de la page).
+  const latest = useRef({ examQuestions, currentQuestionIndex, userAnswers, secondsPerQuestion });
+  latest.current = { examQuestions, currentQuestionIndex, userAnswers, secondsPerQuestion };
+
+  const { timeLeft, timeTotal, start, pause, resume } =
+    useExamTimer(goToNextQuestion);
+
+  // L'examen se met en pause quand l'onglet passe en arrière-plan.
   useEffect(() => {
-    if (isStarted && !isFinished && timeLeft > 0) {
-      const timer = setInterval(() => {
-        setTimeLeft((prev) => {
-          if (prev <= 1) {
-            goToNextQuestion();
-            return 30;
-          }
-          return prev - 1;
-        });
-      }, 1000);
-
-      return () => clearInterval(timer);
-    }
-  }, [isStarted, timeLeft, isFinished]);
-
-  const startExam = (numberOfQuestions: number) => {
-    const shuffled = [...questions].sort(() => Math.random() - 0.5);
-    setExamQuestions(shuffled.slice(0, numberOfQuestions) as Question[]);
-    setIsStarted(true);
-    setTimeLeft(30);
-  };
-
-  const handleAnswer = (answer: string[]) => {
-    setUserAnswers((prev) => ({
-      ...prev,
-      [examQuestions[currentQuestionIndex].id]: answer,
-    }));
-  };
-
-  const calculateScore = () => {
-    let newScore = 0;
-    Object.entries(userAnswers).forEach(([questionId, answers]) => {
-      const question = examQuestions.find((q) => q.id === Number(questionId));
-      if (
-        question &&
-        JSON.stringify(answers.sort()) ===
-          JSON.stringify(question.answer.sort())
-      ) {
-        newScore++;
+    const handleVisibilityChange = () => {
+      if (document.hidden && hasTimer) {
+        pause();
+        setIsPaused(true);
       }
-    });
-    return newScore;
-  };
-
-  const finishExam = () => {
-    const finalScore = calculateScore();
-    setScore(finalScore);
-    setIsFinished(true);
-
-    // Créer le résultat détaillé
-    const examResult: ExamResult = {
-      date: new Date(),
-      score: finalScore,
-      totalQuestions: examQuestions.length,
-      questions: examQuestions.map((question): ExamQuestionResult => {
-        const userAnswer = userAnswers[question.id] || [];
-        return {
-          question: question.question,
-          userAnswer,
-          correctAnswer: question.answer,
-          isCorrect:
-            JSON.stringify(userAnswer.sort()) ===
-            JSON.stringify(question.answer.sort()),
-        };
-      }),
     };
 
-    // Sauvegarder le résultat
-    saveExamResult(examResult);
-  };
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+    return () =>
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+  }, [hasTimer, pause]);
 
-  const goToNextQuestion = () => {
-    if (currentQuestionIndex < examQuestions.length - 1) {
-      setCurrentQuestionIndex((prev) => prev + 1);
-      setTimeLeft(15);
-    } else {
+  function finishExam() {
+    const { examQuestions: exam, userAnswers: answers } = latest.current;
+
+    const finalScore = exam.reduce(
+      (count, question) =>
+        count +
+        (isAnswerCorrect(answers[question.id] ?? [], question.answer) ? 1 : 0),
+      0
+    );
+
+    pause();
+    setScore(finalScore);
+    setIsFinished(true);
+    saveExamResult({
+      id: Date.now(),
+      date: new Date(),
+      score: finalScore,
+      totalQuestions: exam.length,
+      secondsPerQuestion: latest.current.secondsPerQuestion,
+      questionIds: exam.map((question) => question.id),
+      userAnswers: answers,
+    });
+  }
+
+  /** Question suivante, ou fin de l'examen s'il n'y en a plus. */
+  function goToNextQuestion() {
+    const { examQuestions: exam, currentQuestionIndex: index } = latest.current;
+
+    if (index + 1 >= exam.length) {
       finishExam();
+      return;
     }
-  };
 
-  const restartExam = () => {
-    setIsStarted(false);
-    setIsFinished(false);
-    setCurrentQuestionIndex(0);
+    setCurrentQuestionIndex(index + 1);
+    if (latest.current.secondsPerQuestion !== null) {
+      start(latest.current.secondsPerQuestion);
+    }
+  }
+
+  function startExam(settings: ExamSettings) {
+    setExamQuestions(pickRandomQuestions(typedQuestions, settings.numberOfQuestions));
     setUserAnswers({});
-    setTimeLeft(30);
+    setCurrentQuestionIndex(0);
     setScore(0);
-  };
+    setIsFinished(false);
+    setIsStarted(true);
+    setSecondsPerQuestion(settings.secondsPerQuestion);
+    if (settings.secondsPerQuestion !== null) {
+      start(settings.secondsPerQuestion);
+    }
+  }
+
+  function handleAnswer(answer: string[]) {
+    const questionId = examQuestions[currentQuestionIndex].id;
+    setUserAnswers((previous) => ({ ...previous, [questionId]: answer }));
+  }
+
+  function resumeExam() {
+    setIsPaused(false);
+    // Le temps avait expiré au moment de la pause : on passe à la suite.
+    if (timeLeft > 0) {
+      resume();
+    } else {
+      goToNextQuestion();
+    }
+  }
 
   if (!isStarted) {
     return <ExamConfig onStart={startExam} />;
@@ -120,14 +131,22 @@ export default function Exam() {
         questions={examQuestions}
         userAnswers={userAnswers}
         score={score}
-        onRetry={restartExam}
+        secondsPerQuestion={secondsPerQuestion}
+        onRetry={() => setIsStarted(false)}
         onHome={() => router.push("/")}
       />
     );
   }
 
+  const currentQuestion = examQuestions[currentQuestionIndex];
+  if (!currentQuestion) {
+    return <LoadingSpinner />;
+  }
+
+  const isLastQuestion = currentQuestionIndex === examQuestions.length - 1;
+
   return (
-    <div className="px-4 mx-auto max-w-3xl">
+    <div className="mx-auto max-w-3xl">
       <div className="flex justify-between items-center mb-6">
         <h1 className="text-2xl font-bold text-gray-800 dark:text-white">
           Mode Examen
@@ -138,21 +157,51 @@ export default function Exam() {
       </div>
 
       <QuestionCard
-        question={examQuestions[currentQuestionIndex]}
-        userAnswer={userAnswers[examQuestions[currentQuestionIndex].id]}
+        key={currentQuestion.id}
+        question={currentQuestion}
+        userAnswer={userAnswers[currentQuestion.id]}
         onAnswer={handleAnswer}
-        showResult={false}
-        isExamMode={true}
-        timeLeft={timeLeft}
+        timer={hasTimer ? { timeLeft, timeTotal } : undefined}
       />
 
-      <div className="flex justify-end mt-6">
-        <button onClick={goToNextQuestion} className="btn-navigation">
-          {currentQuestionIndex === examQuestions.length - 1
-            ? "Terminer"
-            : "Question suivante"}
+      <div className="flex flex-col gap-3 mt-6 sm:flex-row sm:justify-between">
+        <button
+          type="button"
+          onClick={() => {
+            pause();
+            setWantsToQuit(true);
+          }}
+          className="btn-secondary order-2 sm:order-1"
+        >
+          Quitter l&apos;examen
+        </button>
+        <button
+          type="button"
+          onClick={goToNextQuestion}
+          className="btn-primary order-1 sm:order-2"
+        >
+          {isLastQuestion ? "Terminer l’examen" : "Question suivante"}
         </button>
       </div>
+
+      {wantsToQuit && (
+        <ConfirmDialog
+          title="Quitter l’examen ?"
+          message="Vos réponses à cet examen ne seront pas enregistrées."
+          confirmLabel="Quitter"
+          onConfirm={() => router.push("/")}
+          onCancel={() => setWantsToQuit(false)}
+        />
+      )}
+
+      {isPaused && (
+        <ConfirmDialog
+          title="Examen en pause"
+          message="Le chronomètre est arrêté. Reprenez quand vous êtes prêt."
+          confirmLabel="Reprendre l’examen"
+          onConfirm={resumeExam}
+        />
+      )}
     </div>
   );
 }
