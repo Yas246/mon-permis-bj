@@ -146,7 +146,7 @@ export default function Exam() {
   const isLastQuestion = currentQuestionIndex === examQuestions.length - 1;
 
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className="mx-auto my-auto max-w-3xl">
       <div className="flex justify-between items-center mb-6">
         <h1 className="text-2xl font-bold text-[var(--ink)]">
           Mode Examen

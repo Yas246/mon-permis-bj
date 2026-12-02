@@ -39,7 +39,7 @@ export default function Sommaire() {
   }, [search, categoryIndex]);
 
   return (
-    <div className="mx-auto max-w-4xl">
+    <div className="mx-auto my-auto max-w-4xl">
       <h1 className="page-title">Sommaire des questions</h1>
 
       {/* La table des matières : un intercalaire par catégorie de questions. */}

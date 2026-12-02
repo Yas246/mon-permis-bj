@@ -175,7 +175,7 @@ function RevisionContent() {
   };
 
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className="mx-auto my-auto max-w-3xl">
       <header className="relative z-10 flex flex-col gap-3 justify-between items-start mb-6 sm:flex-row sm:items-center">
         <div className="flex flex-col gap-3 items-start sm:flex-row sm:items-center sm:gap-6">
           <h1 className="page-title mb-0">Mode Révision</h1>

@@ -59,7 +59,7 @@ export default function History() {
   };
 
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className="mx-auto my-auto max-w-3xl">
       <div className="flex justify-between items-start gap-4">
         <h1 className="page-title">Historique</h1>
         {examHistory.length > 0 && (
