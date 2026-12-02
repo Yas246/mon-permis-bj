@@ -1,12 +1,12 @@
 "use client";
 
-import { Workbox } from "workbox-window";
+import { Serwist } from "@serwist/window";
 import { useEffect } from "react";
 
 /**
- * Enregistre le service worker généré par next-pwa (désactivé en développement).
- * Avec l'App Router, le script d'enregistrement automatique de next-pwa n'est
- * pas chargé : c'est ce composant qui rend le mode hors ligne actif.
+ * Enregistre le service worker généré par Serwist (désactivé en développement).
+ * Avec l'App Router, le script d'enregistrement automatique n'est pas chargé :
+ * c'est ce composant qui rend le mode hors ligne actif.
  */
 export default function ServiceWorkerRegistration() {
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function ServiceWorkerRegistration() {
       return;
     }
 
-    new Workbox("/sw.js").register().catch(() => {
+    new Serwist("/sw.js").register().catch(() => {
       // Échec non bloquant : l'application reste utilisable en ligne.
     });
   }, []);

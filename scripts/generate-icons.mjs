@@ -1,11 +1,13 @@
-const sharp = require("sharp");
-const fs = require("fs");
-const path = require("path");
+import sharp from "sharp";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 // Image source, hors de public/ : elle ne doit être ni servie ni mise en cache
 // par le service worker (elle faisait 761 Ko).
-const inputFile = path.join(__dirname, "../assets/app-icon.png");
-const outputDir = path.join(__dirname, "../public/icons");
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const inputFile = path.join(HERE, "../assets/app-icon.png");
+const outputDir = path.join(HERE, "../public/icons");
 
 // PNG en palette : mêmes visuels, fichiers 5 à 10 fois plus légers.
 const pngOptions = { palette: true, colors: 128, compressionLevel: 9 };
