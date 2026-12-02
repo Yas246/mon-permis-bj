@@ -1,51 +1,117 @@
+"use client";
+
 import { useState } from "react";
 import questions from "../../questions_reponses.json";
+import {
+  ExamSettings,
+  SECONDS_PER_QUESTION,
+  TIMER_OPTIONS,
+} from "../utils/exam";
 
 interface ExamConfigProps {
-  onStart: (numberOfQuestions: number) => void;
+  onStart: (settings: ExamSettings) => void;
 }
 
+const MIN_QUESTIONS = 5;
+const DEFAULT_QUESTIONS = 20;
+const QUESTION_PRESETS = [10, 20, 40];
+
+/** Choix de chrono proposés : les durées, puis « sans chrono ». */
+const TIMER_CHOICES: { value: number | null; label: string }[] = [
+  ...TIMER_OPTIONS.map((seconds) => ({ value: seconds, label: `${seconds} s` })),
+  { value: null, label: "Sans chrono" },
+];
+
 export default function ExamConfig({ onStart }: ExamConfigProps) {
-  const [numberOfQuestions, setNumberOfQuestions] = useState(20);
   const maxQuestions = questions.length;
+  const [numberOfQuestions, setNumberOfQuestions] = useState(DEFAULT_QUESTIONS);
+  const [secondsPerQuestion, setSecondsPerQuestion] = useState<number | null>(
+    SECONDS_PER_QUESTION
+  );
 
   return (
-    <div className="max-w-md mx-auto p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg">
-      <h2 className="text-2xl font-bold mb-6 text-gray-800 dark:text-white">
+    <div className="card mx-auto max-w-md">
+      <h2 className="mb-6 text-2xl font-bold text-gray-800 dark:text-white">
         Configuration de l&apos;examen
       </h2>
 
-      <div className="mb-6">
-        <label className="block text-gray-700 dark:text-gray-200 mb-2">
-          Nombre de questions :
-        </label>
-        <div className="flex items-center gap-4">
-          <input
-            type="range"
-            min="5"
-            max={maxQuestions}
-            value={numberOfQuestions}
-            onChange={(e) => setNumberOfQuestions(Number(e.target.value))}
-            className="flex-1"
-          />
-          <span className="text-gray-700 dark:text-gray-200 w-12 text-center">
-            {numberOfQuestions}
-          </span>
-        </div>
+      <label
+        htmlFor="exam-length"
+        className="block mb-2 text-gray-700 dark:text-gray-200"
+      >
+        Nombre de questions :
+      </label>
+      <div className="flex items-center gap-4 mb-3">
+        <input
+          id="exam-length"
+          type="range"
+          min={MIN_QUESTIONS}
+          max={maxQuestions}
+          value={numberOfQuestions}
+          onChange={(event) => setNumberOfQuestions(Number(event.target.value))}
+          className="flex-1"
+        />
+        <output className="w-12 text-center text-gray-700 dark:text-gray-200">
+          {numberOfQuestions}
+        </output>
+      </div>
+      <div className="flex flex-wrap gap-2 mb-6">
+        {QUESTION_PRESETS.map((preset) => (
+          <button
+            key={preset}
+            type="button"
+            onClick={() => setNumberOfQuestions(preset)}
+            aria-pressed={numberOfQuestions === preset}
+            className={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
+              numberOfQuestions === preset
+                ? "bg-blue-600 text-white"
+                : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
+            }`}
+          >
+            {preset} questions
+          </button>
+        ))}
       </div>
 
-      <div className="text-gray-600 dark:text-gray-400 mb-6">
-        <p>Vous aurez :</p>
-        <ul className="list-disc list-inside mt-2">
-          <li>15 secondes par question</li>
-          <li>1 point par bonne réponse</li>
-          <li>Score final sur {numberOfQuestions} points</li>
-        </ul>
-      </div>
+      <fieldset className="mb-6">
+        <legend className="mb-2 text-gray-700 dark:text-gray-200">
+          Temps par question :
+        </legend>
+        <div className="flex flex-wrap gap-2">
+          {TIMER_CHOICES.map((choice) => (
+            <label
+              key={choice.label}
+              className={`cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-blue-500 has-[:focus-visible]:ring-offset-2 ${
+                secondsPerQuestion === choice.value
+                  ? "bg-blue-600 text-white"
+                  : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
+              }`}
+            >
+              <input
+                type="radio"
+                name="exam-timer"
+                value={choice.value ?? "none"}
+                checked={secondsPerQuestion === choice.value}
+                onChange={() => setSecondsPerQuestion(choice.value)}
+                className="sr-only"
+              />
+              {choice.label}
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
+      <p className="mb-6 text-gray-600 dark:text-gray-400">
+        1 point par bonne réponse. Score final sur {numberOfQuestions} points.
+        {secondsPerQuestion === null
+          ? " Sans limite de temps."
+          : ` ${secondsPerQuestion} secondes par question.`}
+      </p>
 
       <button
-        onClick={() => onStart(numberOfQuestions)}
-        className="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors"
+        type="button"
+        onClick={() => onStart({ numberOfQuestions, secondsPerQuestion })}
+        className="btn-primary w-full py-3 text-base"
       >
         Commencer l&apos;examen
       </button>
