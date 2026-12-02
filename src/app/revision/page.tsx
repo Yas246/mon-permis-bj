@@ -1,246 +1,269 @@
 "use client";
 
-import gsap from "gsap";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useRef, useState } from "react";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import questions from "../../../questions_reponses.json";
 import LoadingSpinner from "../../components/LoadingSpinner";
 import QuestionCard from "../../components/QuestionCard";
 import { Question } from "../../types/Question";
-import { getRevisionProgress, saveRevisionProgress } from "../../utils/storage";
+import { isAnswerCorrect } from "../../utils/answers";
+import {
+  getRevisionAnswers,
+  getRevisionQuestionId,
+  saveRevisionAnswers,
+  saveRevisionQuestionId,
+  takeLegacyRevisionIndex,
+} from "../../utils/storage";
 
-// Typage du fichier JSON
 const typedQuestions = questions as Question[];
+
+const TOOLTIP_STORAGE_KEY = "hasSeenTrainingModeTooltip";
+const TOOLTIP_DURATION_MS = 5000;
+/** Délai avant de passer à la suite après une bonne réponse en mode entraînement. */
+const AUTO_ADVANCE_DELAY_MS = 1500;
+
+/** Position d'une question dans la liste (0 si son identifiant est inconnu). */
+function findIndexById(questionId: number): number {
+  const index = typedQuestions.findIndex(
+    (question) => question.id === questionId
+  );
+  return index === -1 ? 0 : index;
+}
+
+/** Vrai la première fois seulement (sans échouer si le stockage est bloqué). */
+function isFirstVisit(): boolean {
+  try {
+    if (window.localStorage.getItem(TOOLTIP_STORAGE_KEY)) return false;
+    window.localStorage.setItem(TOOLTIP_STORAGE_KEY, "true");
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 function RevisionContent() {
   const searchParams = useSearchParams();
-  const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
-  const [userAnswers, setUserAnswers] = useState<Record<number, string[]>>({});
+  // Selon la résolution des types de Next, le hook est typé « peut être null ».
+  const urlQuestionParam = searchParams?.get("question") ?? null;
+
+  // Question à l'ouverture : celle de l'adresse, sinon la dernière consultée.
+  const [currentQuestionIndex, setCurrentQuestionIndex] = useState(() => {
+    const urlId = Number.parseInt(urlQuestionParam ?? "", 10);
+    if (!Number.isNaN(urlId)) return findIndexById(urlId);
+
+    const savedId = getRevisionQuestionId();
+    return savedId === null ? 0 : findIndexById(savedId);
+  });
+  const [userAnswers, setUserAnswers] = useState<Record<number, string[]>>(
+    getRevisionAnswers
+  );
   const [isTrainingMode, setIsTrainingMode] = useState(false);
   const [hasCheckedAnswer, setHasCheckedAnswer] = useState(false);
-  const [showTooltip, setShowTooltip] = useState(false);
-  const switchRef = useRef<HTMLDivElement>(null);
-  const timerRef = useRef<NodeJS.Timeout>();
-  const tooltipTimerRef = useRef<NodeJS.Timeout>();
+  const [showTooltip, setShowTooltip] = useState(isFirstVisit);
+  const autoAdvanceTimer = useRef<number | undefined>(undefined);
 
-  useEffect(() => {
-    // Vérifier si c'est la première visite
-    const hasSeenTooltip = localStorage.getItem("hasSeenTrainingModeTooltip");
-    if (!hasSeenTooltip) {
-      setShowTooltip(true);
-      localStorage.setItem("hasSeenTrainingModeTooltip", "true");
+  const currentQuestion = typedQuestions[currentQuestionIndex];
+  const currentUserAnswer = userAnswers[currentQuestion.id] ?? [];
+  const showResult = !isTrainingMode || hasCheckedAnswer;
+  const isFirst = currentQuestionIndex === 0;
+  const isLast = currentQuestionIndex === typedQuestions.length - 1;
 
-      // Animation du switch
-      if (switchRef.current) {
-        // Animation initiale
-        gsap.set(switchRef.current, { scale: 0, rotation: 0 });
+  const goToQuestion = useCallback((nextIndex: number) => {
+    const nextQuestion = typedQuestions[nextIndex];
+    if (!nextQuestion) return;
 
-        // Séquence d'animation
-        const tl = gsap.timeline();
-
-        tl.to(switchRef.current, {
-          scale: 1.2,
-          duration: 0.3,
-          ease: "back.out(1.7)",
-        })
-          .to(switchRef.current, {
-            scale: 1,
-            duration: 0.2,
-            ease: "power1.out",
-          })
-          .to(switchRef.current, {
-            rotation: -7,
-            duration: 0.05,
-            ease: "power1.inOut",
-          })
-          .to(switchRef.current, {
-            rotation: 7,
-            duration: 0.1,
-            ease: "power1.inOut",
-            repeat: 10,
-            yoyo: true,
-          })
-          .to(switchRef.current, {
-            rotation: 0,
-            duration: 0.1,
-            ease: "power1.inOut",
-          });
-      }
-    }
+    window.clearTimeout(autoAdvanceTimer.current);
+    setHasCheckedAnswer(false);
+    setCurrentQuestionIndex(nextIndex);
+    // Met à jour l'adresse sans recharger la page.
+    window.history.replaceState(
+      window.history.state,
+      "",
+      `/revision?question=${nextQuestion.id}`
+    );
   }, []);
 
-  // Gestion séparée du tooltip
   useEffect(() => {
-    if (showTooltip) {
-      tooltipTimerRef.current = setTimeout(() => {
-        setShowTooltip(false);
-      }, 5000);
+    if (!showTooltip) return;
 
-      return () => {
-        if (tooltipTimerRef.current) {
-          clearTimeout(tooltipTimerRef.current);
-        }
-      };
-    }
+    const timeout = window.setTimeout(
+      () => setShowTooltip(false),
+      TOOLTIP_DURATION_MS
+    );
+    return () => window.clearTimeout(timeout);
   }, [showTooltip]);
 
+  // Les anciennes versions enregistraient une position dans la liste.
   useEffect(() => {
-    const questionId = searchParams?.get("question");
-    if (questionId) {
-      const index = typedQuestions.findIndex(
-        (q) => q.id === parseInt(questionId)
-      );
-      if (index !== -1) {
-        setCurrentQuestionIndex(index);
-        saveRevisionProgress(index);
-        return;
-      }
-    }
+    const legacyIndex = takeLegacyRevisionIndex();
+    const legacyQuestion =
+      legacyIndex !== null && legacyIndex < typedQuestions.length
+        ? typedQuestions[legacyIndex]
+        : undefined;
 
-    const savedProgress = getRevisionProgress();
-    if (savedProgress !== null) {
-      setCurrentQuestionIndex(savedProgress);
+    if (
+      urlQuestionParam === null &&
+      getRevisionQuestionId() === null &&
+      legacyQuestion
+    ) {
+      goToQuestion(findIndexById(legacyQuestion.id));
     }
-  }, [searchParams]);
+    // Uniquement à l'ouverture.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Mémorise la question courante pour la retrouver à la prochaine visite.
+  useEffect(() => {
+    saveRevisionQuestionId(currentQuestion.id);
+  }, [currentQuestion.id]);
+
+  // Suit un changement d'adresse (lien depuis le sommaire). On ne réagit qu'à un
+  // vrai changement : après un déplacement, la nouvelle adresse arrive un instant
+  // après l'affichage et ne doit pas ramener à l'ancienne question.
+  const lastUrlQuestionParam = useRef(urlQuestionParam);
+  useEffect(() => {
+    if (urlQuestionParam === lastUrlQuestionParam.current) return;
+    lastUrlQuestionParam.current = urlQuestionParam;
+
+    const urlId = Number.parseInt(urlQuestionParam ?? "", 10);
+    if (Number.isNaN(urlId) || urlId === currentQuestion.id) return;
+
+    const index = typedQuestions.findIndex(
+      (question) => question.id === urlId
+    );
+    if (index !== -1) goToQuestion(index);
+  }, [urlQuestionParam, currentQuestion.id, goToQuestion]);
+
+  useEffect(() => () => window.clearTimeout(autoAdvanceTimer.current), []);
 
   const handleAnswer = (answer: string[]) => {
-    setUserAnswers((prev) => ({
-      ...prev,
-      [typedQuestions[currentQuestionIndex].id]: answer,
-    }));
-    if (isTrainingMode) {
-      setHasCheckedAnswer(false);
-    }
+    // Changer sa réponse annule le passage automatique à la question suivante.
+    window.clearTimeout(autoAdvanceTimer.current);
+    const nextAnswers = { ...userAnswers, [currentQuestion.id]: answer };
+    setUserAnswers(nextAnswers);
+    saveRevisionAnswers(nextAnswers);
+    setHasCheckedAnswer(false);
   };
 
-  const goToNextQuestion = () => {
-    if (currentQuestionIndex < typedQuestions.length - 1) {
-      const nextIndex = currentQuestionIndex + 1;
-      setCurrentQuestionIndex(nextIndex);
-      saveRevisionProgress(nextIndex);
-      setHasCheckedAnswer(false);
-    }
-  };
-
-  const goToPreviousQuestion = () => {
-    if (currentQuestionIndex > 0) {
-      const prevIndex = currentQuestionIndex - 1;
-      setCurrentQuestionIndex(prevIndex);
-      saveRevisionProgress(prevIndex);
-      setHasCheckedAnswer(false);
-    }
-  };
-
-  const handleModeChange = (checked: boolean) => {
-    setIsTrainingMode(checked);
+  const handleModeChange = (isTraining: boolean) => {
+    window.clearTimeout(autoAdvanceTimer.current);
+    setIsTrainingMode(isTraining);
     setHasCheckedAnswer(false);
     setShowTooltip(false);
-    if (tooltipTimerRef.current) {
-      clearTimeout(tooltipTimerRef.current);
-    }
   };
 
   const checkAnswer = () => {
     setHasCheckedAnswer(true);
+    if (!isAnswerCorrect(currentUserAnswer, currentQuestion.answer)) return;
 
-    const currentQuestion = typedQuestions[currentQuestionIndex];
-    const currentAnswer = userAnswers[currentQuestion.id] || [];
-    const isCorrect =
-      JSON.stringify(currentAnswer.sort()) ===
-      JSON.stringify(currentQuestion.answer.sort());
-
-    if (
-      isCorrect &&
-      isTrainingMode &&
-      currentQuestionIndex < typedQuestions.length - 1
-    ) {
-      timerRef.current = setTimeout(() => {
-        goToNextQuestion();
-      }, 1500);
+    // En mode entraînement, une bonne réponse enchaîne sur la question suivante.
+    const nextIndex = currentQuestionIndex + 1;
+    if (nextIndex < typedQuestions.length) {
+      autoAdvanceTimer.current = window.setTimeout(
+        () => goToQuestion(nextIndex),
+        AUTO_ADVANCE_DELAY_MS
+      );
     }
   };
 
-  useEffect(() => {
-    return () => {
-      if (timerRef.current) {
-        clearTimeout(timerRef.current);
-      }
-    };
-  }, []);
-
-  const currentUserAnswer =
-    userAnswers[typedQuestions[currentQuestionIndex].id] || [];
-  const showResult = !isTrainingMode || (isTrainingMode && hasCheckedAnswer);
-
   return (
-    <div className="container px-4 py-6 mx-auto max-w-3xl">
-      <div className="flex flex-col gap-4 justify-between items-start mb-6 sm:flex-row sm:items-center">
-        <div className="flex flex-col gap-4 items-start sm:flex-row sm:items-center">
-          <h1 className="text-2xl font-bold text-gray-800 dark:text-white">
-            Mode Révision
-          </h1>
-          <div className="flex relative items-center">
-            <label className="inline-flex items-center cursor-pointer">
-              <span className="mr-3 text-sm font-medium text-gray-700 whitespace-nowrap dark:text-gray-300">
+    <div className="mx-auto max-w-3xl">
+      <header className="relative z-10 flex flex-col gap-3 justify-between items-start mb-6 sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-3 items-start sm:flex-row sm:items-center sm:gap-6">
+          <h1 className="page-title mb-0">Mode Révision</h1>
+
+          <div className="relative">
+            <label className="flex items-center gap-3 cursor-pointer">
+              <span
+                id="training-mode-label"
+                className="text-sm font-medium text-gray-700 whitespace-nowrap dark:text-gray-300"
+              >
                 Mode entraînement
               </span>
-              <div className="relative" ref={switchRef}>
-                <input
-                  type="checkbox"
-                  className="sr-only peer"
-                  checked={isTrainingMode}
-                  onChange={(e) => handleModeChange(e.target.checked)}
-                />
-                <div className="w-11 h-6 bg-gray-200 rounded-full peer peer-focus:ring-4 peer-focus:ring-blue-300 dark:peer-focus:ring-blue-800 dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-blue-600"></div>
-              </div>
+              <input
+                type="checkbox"
+                role="switch"
+                aria-labelledby="training-mode-label"
+                checked={isTrainingMode}
+                onChange={(event) => handleModeChange(event.target.checked)}
+                className="peer sr-only"
+              />
+              <span
+                aria-hidden="true"
+                className="relative w-11 h-6 rounded-full bg-gray-200 transition-colors peer-checked:bg-blue-600 peer-focus-visible:ring-4 peer-focus-visible:ring-blue-300 dark:bg-gray-700 after:absolute after:top-0.5 after:left-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:after:border-gray-600"
+              />
             </label>
             {showTooltip && (
-              <div className="absolute right-0 left-0 -bottom-16 p-2 text-sm text-center text-white whitespace-normal bg-blue-600 rounded-lg shadow-lg dark:bg-blue-500 animate-fade-in sm:left-full sm:ml-4 sm:whitespace-nowrap sm:text-left sm:right-auto sm:bottom-auto sm:w-auto">
+              <p
+                role="status"
+                className="absolute left-0 top-full z-20 mt-2 px-3 py-2 text-sm text-white whitespace-nowrap rounded-lg shadow-lg bg-blue-600 animate-fade-in dark:bg-blue-500"
+              >
                 Masquez les réponses pour vous entraîner !
-              </div>
+              </p>
             )}
           </div>
         </div>
-        <div className="text-sm text-gray-600 dark:text-gray-300 sm:text-base">
+
+        <p
+          className="text-sm text-gray-600 dark:text-gray-300 sm:text-base"
+          aria-live="polite"
+        >
           Question {currentQuestionIndex + 1} / {typedQuestions.length}
-        </div>
-      </div>
+        </p>
+      </header>
+
+      {isTrainingMode && hasCheckedAnswer && (
+        <p
+          role="status"
+          className={`mb-3 font-semibold ${
+            isAnswerCorrect(currentUserAnswer, currentQuestion.answer)
+              ? "text-green-600 dark:text-green-400"
+              : "text-red-600 dark:text-red-400"
+          }`}
+        >
+          {isAnswerCorrect(currentUserAnswer, currentQuestion.answer)
+            ? "Bonne réponse !"
+            : "Réponse incorrecte."}
+        </p>
+      )}
 
       <QuestionCard
-        question={typedQuestions[currentQuestionIndex]}
+        key={currentQuestion.id}
+        question={currentQuestion}
         userAnswer={currentUserAnswer}
         onAnswer={handleAnswer}
         showResult={showResult}
       />
 
-      <div className="flex flex-col gap-4 justify-between mt-6 sm:flex-row">
+      <div className="flex flex-col gap-3 mt-6 sm:flex-row sm:justify-between">
         <button
-          onClick={goToPreviousQuestion}
-          disabled={currentQuestionIndex === 0}
-          className="order-2 w-full btn-navigation sm:order-1 sm:w-auto"
+          type="button"
+          onClick={() => goToQuestion(currentQuestionIndex - 1)}
+          disabled={isFirst}
+          className="btn-secondary order-2 sm:order-1"
         >
           Question précédente
         </button>
 
-        <div className="flex flex-col order-1 gap-4 sm:flex-row sm:order-2">
-          {isTrainingMode &&
-            currentUserAnswer.length > 0 &&
-            !hasCheckedAnswer && (
-              <button
-                onClick={checkAnswer}
-                className="px-6 py-2 w-full font-semibold text-white bg-green-500 rounded-lg transition-colors hover:bg-green-600 sm:w-auto"
-              >
-                Vérifier
-              </button>
-            )}
+        {isTrainingMode && (
           <button
-            onClick={goToNextQuestion}
-            disabled={currentQuestionIndex === typedQuestions.length - 1}
-            className="w-full btn-navigation sm:w-auto"
+            type="button"
+            onClick={checkAnswer}
+            disabled={hasCheckedAnswer || currentUserAnswer.length === 0}
+            className="btn-success"
           >
-            Question suivante
+            Vérifier
           </button>
-        </div>
+        )}
+
+        <button
+          type="button"
+          onClick={() => goToQuestion(currentQuestionIndex + 1)}
+          disabled={isLast}
+          className="btn-primary order-1 sm:order-2"
+        >
+          Question suivante
+        </button>
       </div>
     </div>
   );
