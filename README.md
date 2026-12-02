@@ -1,258 +1,117 @@
 # PermiX
 
-<div align="center">
+Application web progressive (PWA) d'apprentissage du code de la route au Bénin :
+révision, examens blancs, historique des résultats et utilisation hors ligne.
 
-![PermiX](public/icons/icon-192x192.png)
+## Prérequis
 
-**Application d'apprentissage du Code de la Route au Bénin**
+- Node.js 22.12 ou plus (exigé par les outils de test)
+- npm
 
-[![Next.js](https://img.shields.io/badge/Next.js-14.1.0-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.3.3-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.1-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-
-</div>
-
----
-
-## 📋 Table des matières
-
-- [🎯 À propos](#-à-propos)
-- [✨ Fonctionnalités](#-fonctionnalités)
-- [🛠️ Stack Technique](#️-stack-technique)
-- [🚀 Installation](️-installation)
-- [💻 Scripts Disponibles](-scripts-disponibles)
-- [📁 Structure du Projet](-structure-du-projet)
-- [📊 Données et Traitement](-données-et-traitement)
-- [🌐 Déploiement](-déploiement)
-- [🤝 Contribuer](-contribuer)
-
----
-
-## 🎯 À propos
-
-**PermiX** est une Progressive Web Application (PWA) complète pour l'apprentissage du Code de la Route au Bénin. Elle permet aux candidats au permis de conduire de se préparer efficacement grâce à différents modes d'apprentissage interactifs.
-
-L'application contient **641 questions** extraites du manuel officiel, avec support d'images et feedback immédiat pour optimiser l'apprentissage.
-
----
-
-## ✨ Fonctionnalités
-
-### 📚 Modes d'Apprentissage
-
-| Mode            | Description                                                              |
-| --------------- | ------------------------------------------------------------------------ |
-| **📖 Révision** | Apprenez à votre rythme avec correction immédiate et mode d'entraînement |
-| **📝 Examen**   | Simulez les conditions réelles d'examen (15 secondes par question)       |
-| **📋 Sommaire** | Accédez à toutes les questions pour une révision ciblée                  |
-
-### 🎨 Interface Utilisateur
-
-- 🌓 **Thème Clair/Sombre** avec détection automatique des préférences système
-- 📱 **Design Responsive** optimisé pour mobile et desktop
-- 🎭 **Animations Fluides** avec GSAP pour une expérience utilisateur agréable
-- 🖼️ **Support d'Images** pour les questions illustrées
-
-### 💾 Fonctionnalités PWA
-
-- 📲 **Installation** Ajoutez l'app à votre écran d'accueil
-- 🔄 **Mode Hors Ligne** Fonctionne sans connexion internet
-- 📊 **Persistance des Données** Sauvegarde automatique de la progression
-
-### 📈 Suivi de Progression
-
-- ✅ **Progression en Mode Révision** Reprenez où vous vous êtes arrêté
-- 📊 **Historique des Examens** Consultez vos résultats passés avec détails
-- 🎯 **Statistiques Détaillées** Analyse performance par question
-
----
-
-## 🛠️ Stack Technique
-
-### Frontend
-
-- **Framework** : [Next.js 14](https://nextjs.org/) avec App Router
-- **Langage** : [TypeScript 5](https://www.typescriptlang.org/)
-- **UI** : [React 18](https://react.dev/)
-- **Styling** : [Tailwind CSS 3](https://tailwindcss.com/)
-- **Animations** : [GSAP 3](https://greensock.com/gsap/)
-- **PWA** : [Next-PWA](https://github.com/DuCanhGH/next-pwa/)
-
-### Backend & Build
-
-- **Runtime** : Node.js
-- **Package Manager** : npm
-- **Image Processing** : Sharp
-
----
-
-## 🚀 Installation
-
-### Prérequis
-
-- Node.js 18+ et npm
-- Python 3.x (pour le traitement des données uniquement)
-
-### Étapes
+## Installation
 
 ```bash
-# Cloner le repository
-git clone https://github.com/votre-username/mon-permis-bj.git
-cd mon-permis-bj
-
-# Installer les dépendances
 npm install
-
-# Lancer en développement
 npm run dev
 ```
 
-L'application sera disponible sur [http://localhost:3000](http://localhost:3000)
+L'application est alors disponible sur [http://localhost:3000](http://localhost:3000).
 
----
+## Commandes
 
-## 💻 Scripts Disponibles
+| Commande                   | Rôle                                                                                   |
+| -------------------------- | -------------------------------------------------------------------------------------- |
+| `npm run dev`              | Serveur de développement                                                               |
+| `npm run build`            | Build de production (lance d'abord `npm run validate`)                                  |
+| `npm start`                | Sert le build de production                                                            |
+| `npm test`                 | Tests unitaires (Vitest)                                                               |
+| `npm run lint`             | Analyse du code (ESLint)                                                               |
+| `npm run validate`         | Vérifie l'intégrité de `questions_reponses.json`                                        |
+| `npm run optimize:images`  | Allège les PNG des questions, sans les renommer                                         |
+| `npm run generate-icons`   | Régénère les icônes depuis `assets/app-icon.png`                                        |
 
-```bash
-# Développement
-npm run dev          # Lance le serveur de développement
+## Mode hors ligne
 
-# Production
-npm run build        # Crée un build de production
-npm start            # Lance le serveur de production
-
-# PWA
-npm run generate-sw  # Génère le service worker
-
-# Outils
-npm run generate-icons  # Génère les icônes de l'application
-```
-
----
-
-## 📁 Structure du Projet
-
-```
-mon-permis-bj/
-├── public/                    # Assets statiques
-│   ├── icons/                # Icônes PWA
-│   ├── manifest.json         # Manifest PWA
-│   ├── sw.js                 # Service Worker généré
-│   └── questions_reponses.json # Base de données questions
-│
-├── src/
-│   ├── app/                  # Pages Next.js (App Router)
-│   │   ├── layout.tsx       # Layout racine + métadonnées PWA
-│   │   ├── page.tsx         # Page d'accueil
-│   │   ├── revision/        # Mode révision
-│   │   ├── examen/          # Mode examen
-│   │   ├── historique/      # Historique des examens
-│   │   └── sommaire/        # Sommaire des questions
-│   │
-│   ├── components/          # Composants React
-│   │   ├── QuestionCard.tsx    # Affichage question
-│   │   ├── ExamConfig.tsx      # Configuration examen
-│   │   ├── ExamSummary.tsx     # Résultats examen
-│   │   ├── Navbar.tsx          # Barre de navigation
-│   │   ├── Layout.tsx          # Layout principal
-│   │   └── ClientLayout.tsx    # Wrapper client-side
-│   │
-│   ├── context/             # Contextes React
-│   │   └── ThemeContext.tsx  # Gestion du thème
-│   │
-│   ├── types/               # Types TypeScript
-│   │   ├── Question.ts      # Interface question
-│   │   └── ExamResult.ts    # Interface résultat
-│   │
-│   ├── utils/               # Utilitaires
-│   │   ├── storage.ts       # Gestion localStorage
-│   │   └── examUtils.ts     # Fonctions utilitaires examen
-│   │
-│   └── styles/              # Styles globaux
-│       └── globals.css      # CSS global + Tailwind
-│
-|
-│
-├── next.config.js          # Configuration Next.js + PWA
-├── tailwind.config.js      # Configuration Tailwind
-├── tsconfig.json           # Configuration TypeScript
-└── package.json            # Dépendances et scripts
-```
-
----
-
-## 📊 Données et Traitement
-
-### Source des Données
-
-Les questions sont extraites du **Manuel Officiel du Code de la Route au Bénin**.
-
-### Processus d'Extraction
-
-```
-PDF Manuel → Extraction PyMuPDF → Reconnaissance Patterns → Extraction Images
-→ Nettoyage Données → Fusion & Dédoublonnage → Contrôle Qualité → JSON Final
-```
-
-### Fichiers de Données
-
-| Fichier                   | Description                                |
-| ------------------------- | ------------------------------------------ |
-| `questions_reponses.json` | Base de données principale (641 questions) |
-
----
-
-## 🌐 Déploiement
-
-### Build de Production
+Le service worker n'est actif qu'en production (il est désactivé en développement,
+ce qui évite de servir d'anciens fichiers pendant qu'on modifie le code). Pour le
+tester en local :
 
 ```bash
-# Créer le build optimisé
 npm run build
-
-# Tester en local
 npm start
 ```
 
-### Plateformes Recommandées
+Seuls les fichiers réellement utilisés sont enregistrés sur l'appareil : le code de
+l'application, les icônes, les pages et **les images référencées par
+`questions_reponses.json`**. Une image ajoutée dans `public/` sans être référencée
+par une question n'est pas téléchargée par les utilisateurs.
 
-- **Vercel** (recommandé pour Next.js)
-- **Netlify**
-- **Railway**
-- **Tout hébergeur Node.js**
+Les fichiers générés par `next-pwa` (`public/sw.js`, `public/workbox-*.js`,
+`public/worker-*.js`, `public/fallback-*.js`) sont recréés à chaque build et ne sont
+pas versionnés.
 
-### Variables d'Environnement
+## Données
 
-Aucune variable d'environnement requise pour le fonctionnement de base.
+`questions_reponses.json` (à la racine du projet) est l'unique source des questions.
+Chaque question a la forme suivante :
 
----
+```json
+{
+  "id": 123,
+  "question": "Énoncé de la question ?",
+  "choices": [
+    { "type": "text", "content": "Texte du choix", "image": null },
+    { "type": "image", "content": "", "image": "/images_extraites/page_19_image_1.png" }
+  ],
+  "answer": ["a", "c"],
+  "page": 28,
+  "contextImages": ["/images_extraites/page_19_image_5.png"]
+}
+```
 
-## 🤝 Contribuer
+- `answer` contient les lettres des bons choix (`a`, `b`, `c`…) : elles doivent
+  correspondre à des choix existants.
+- Les chemins d'images commencent par `/` et pointent vers un fichier de `public/`.
 
-Les contributions sont les bienvenues ! Voici comment vous pouvez aider :
+### Mettre à jour les questions
 
-1. **Corriger des questions** : Éditez `questions_reponses.json`
-2. **Améliorer l'UI** : Modifiez les composants dans `src/components/`
-3. **Ajouter des fonctionnalités** : Créez des pull requests
-4. **Signaler des bugs** : Ouvrez une issue
+1. Modifier `questions_reponses.json` (à la main ou avec l'éditeur de questions).
+2. Lancer `npm run validate` : il signale les questions cassées (réponse impossible,
+   choix vide, image introuvable) et bloque le build s'il y en a.
+3. S'il y a de nouvelles images PNG, lancer `npm run optimize:images`.
+4. Committer puis pousser sur `master` : Vercel redéploie automatiquement.
 
-### Convention de Code
+## Structure
 
-- Utilisez TypeScript pour tout nouveau code
-- Suivez le style existant (ESLint/Prettier)
-- Ajoutez des commentaires pour les fonctions complexes
-- Testez en développement avant de commit
+```
+mon-permis-bj/
+├── assets/app-icon.png          # Image source des icônes (hors de public/)
+├── scripts/                     # Outils : validate, images, icônes
+├── src/
+│   ├── app/                     # Pages (App Router)
+│   │   ├── page.tsx             #   Accueil
+│   │   ├── revision/            #   Mode révision
+│   │   ├── examen/              #   Mode examen
+│   │   ├── historique/          #   Historique des examens
+│   │   ├── sommaire/            #   Liste et recherche des questions
+│   │   └── offline/             #   Page affichée hors ligne si la page n'est pas enregistrée
+│   ├── components/              # Composants React
+│   ├── context/                 # Contextes React (thème)
+│   ├── hooks/                   # Hooks (chronomètre d'examen)
+│   ├── types/                   # Types TypeScript
+│   ├── utils/                   # Logique et stockage local (testés unitairement)
+│   ├── worker/                  # Logique personnalisée du service worker
+│   └── styles/globals.css       # Styles globaux et classes réutilisables
+├── public/                      # Fichiers statiques (icônes, images des questions)
+├── next.config.js               # Configuration Next.js et du service worker
+└── questions_reponses.json      # Base de questions
+```
 
----
+## Déploiement
 
-## 📝 Licence
+L'application est déployée sur Vercel à chaque push sur `master`. Aucune variable
+d'environnement n'est nécessaire.
 
-Ce projet est créé pour aider les candidats au permis de conduire au Bénin.
+## Licence
 
----
-
-<div align="center">
-
-**Bon courage pour votre examen ! 🚗**
-
-</div>
+Créée pour aider les candidats au permis de conduire au Bénin.

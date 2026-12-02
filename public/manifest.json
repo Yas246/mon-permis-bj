@@ -1,12 +1,17 @@
 {
-  "name": "PermiX",
+  "id": "/",
+  "name": "PermiX — Code de la route au Bénin",
   "short_name": "PermiX",
   "description": "Application d'apprentissage du code de la route au Bénin",
+  "lang": "fr",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#3b82f6",
   "orientation": "portrait",
+  "categories": ["education"],
   "icons": [
     {
       "src": "/icons/icon-72x72.png",
