@@ -13,7 +13,10 @@ export default function ClientLayout({
     <ThemeProvider>
       <div className="min-h-screen bg-white dark:bg-gray-900">
         <Navbar />
-        <main className="container px-4 py-8 mx-auto">{children}</main>
+        {/* Les marges sont définies ici une seule fois ; chaque page ne choisit que sa largeur. */}
+        <main className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-8">
+          {children}
+        </main>
         <ServiceWorkerRegistration />
       </div>
     </ThemeProvider>
