@@ -12,6 +12,7 @@
     "validate": "node scripts/validate-questions.mjs",
     "prebuild": "npm run validate",
     "generate-icons": "node scripts/generate-icons.mjs",
+    "generate:audios": "python scripts/generate-audios.py",
     "optimize:images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {

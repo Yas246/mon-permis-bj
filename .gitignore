@@ -57,3 +57,4 @@ questions_to_review.json
 /public/workbox-*.js
 /public/worker-*.js
 /public/fallback-*.js
+__pycache__/
