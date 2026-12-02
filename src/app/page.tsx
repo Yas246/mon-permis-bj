@@ -1,89 +1,58 @@
-"use client";
-
-import { gsap } from "gsap";
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+
+const FEATURES = [
+  {
+    href: "/revision",
+    title: "Mode Révision",
+    description: "Apprenez à votre rythme le code de la route",
+    className:
+      "bg-blue-100 hover:bg-blue-200 dark:bg-blue-900 dark:hover:bg-blue-800",
+  },
+  {
+    href: "/examen",
+    title: "Mode Examen",
+    description: "Testez vos connaissances dans des conditions réelles",
+    className:
+      "bg-emerald-100 hover:bg-emerald-200 dark:bg-green-900 dark:hover:bg-green-800",
+  },
+  {
+    href: "/historique",
+    title: "Historique",
+    description: "Suivez votre progression au fil du temps",
+    className:
+      "bg-purple-100 hover:bg-purple-200 dark:bg-purple-900 dark:hover:bg-purple-800",
+  },
+  {
+    href: "/sommaire",
+    title: "Sommaire",
+    description: "Accédez à toutes les questions du code de la route",
+    className:
+      "bg-orange-100 hover:bg-orange-200 dark:bg-orange-900 dark:hover:bg-orange-800",
+  },
+];
 
 export default function Home() {
-  const titleRef = useRef<HTMLHeadingElement>(null);
-  const cardsRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    gsap.set([titleRef.current, cardsRef.current?.children || []], {
-      opacity: 0,
-      y: 10,
-    });
-
-    gsap.to(titleRef.current, {
-      opacity: 1,
-      y: 0,
-      duration: 0.3,
-      clearProps: "all",
-    });
-
-    gsap.to(cardsRef.current?.children || [], {
-      opacity: 1,
-      y: 0,
-      duration: 0.3,
-      stagger: 0.1,
-      clearProps: "all",
-    });
-  }, []);
-
   return (
-    <div className="container px-4 py-8 mx-auto max-w-4xl">
-      <h1
-        ref={titleRef}
-        className="mb-8 text-3xl font-bold text-center text-gray-800 md:text-4xl lg:text-5xl dark:text-white"
-      >
+    <div className="mx-auto max-w-4xl">
+      <h1 className="mb-8 text-3xl font-bold text-center text-gray-800 md:text-4xl lg:text-5xl dark:text-white">
         Bienvenue sur PermiX
       </h1>
 
-      <div
-        ref={cardsRef}
-        className="grid grid-cols-1 gap-4 sm:gap-6 sm:grid-cols-2"
-      >
-        <Link
-          href="/revision"
-          className="p-6 bg-blue-100 rounded-xl shadow-lg transition-all duration-300 feature-card dark:bg-blue-900 hover:scale-105"
-        >
-          <h2 className="mb-3 text-lg font-semibold md:text-xl">
-            Mode Révision
-          </h2>
-          <p className="text-sm md:text-base">
-            Apprenez à votre rythme le code de la route
-          </p>
-        </Link>
-
-        <Link
-          href="/examen"
-          className="p-6 bg-emerald-100 rounded-xl shadow-lg transition-all duration-300 feature-card dark:bg-green-900 hover:scale-105"
-        >
-          <h2 className="mb-3 text-lg font-semibold md:text-xl">Mode Examen</h2>
-          <p className="text-sm md:text-base">
-            Testez vos connaissances dans des conditions réelles
-          </p>
-        </Link>
-
-        <Link
-          href="/historique"
-          className="p-6 bg-purple-100 rounded-xl shadow-lg transition-all duration-300 feature-card dark:bg-purple-900 hover:scale-105"
-        >
-          <h2 className="mb-3 text-lg font-semibold md:text-xl">Historique</h2>
-          <p className="text-sm md:text-base">
-            Suivez votre progression au fil du temps
-          </p>
-        </Link>
-
-        <Link
-          href="/sommaire"
-          className="p-6 bg-orange-100 rounded-xl shadow-lg transition-all duration-300 feature-card dark:bg-orange-900 hover:scale-105"
-        >
-          <h2 className="mb-3 text-lg font-semibold md:text-xl">Sommaire</h2>
-          <p className="text-sm md:text-base">
-            Accédez à toutes les questions du code de la route
-          </p>
-        </Link>
+      <div className="grid grid-cols-1 gap-4 sm:gap-6 sm:grid-cols-2">
+        {FEATURES.map((feature, index) => (
+          <Link
+            key={feature.href}
+            href={feature.href}
+            // Apparition en cascade, animée par CSS (aucun script nécessaire).
+            className={`animate-fade-up flex flex-col justify-center p-6 rounded-xl shadow-lg transition-transform duration-200 hover:scale-[1.02] motion-reduce:transform-none ${feature.className}`}
+            style={{ animationDelay: `${index * 60}ms` }}
+          >
+            <h2 className="mb-3 text-lg font-semibold md:text-xl">
+              {feature.title}
+            </h2>
+            <p className="text-sm md:text-base">{feature.description}</p>
+          </Link>
+        ))}
       </div>
     </div>
   );
