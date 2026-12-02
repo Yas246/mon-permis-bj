@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import AudioPlayer from "./AudioPlayer";
 import { Question } from "../types/Question";
 import { getLetter } from "../utils/answers";
@@ -15,10 +16,23 @@ interface QuestionCardProps {
   timer?: { timeLeft: number; timeTotal: number };
   /** Audio de la question (révision) : bouton lecture affiché s'il est fourni. */
   audioSrc?: string;
+  /** Lecture automatique de l'audio à l'affichage de la question. */
+  autoPlay?: boolean;
 }
 
-/** Seuils d'affichage : le chronomètre passe en rouge. */
+/** Seuil d'affichage : le chronomètre passe en alerte. */
 const URGENCY_SECONDS = 5;
+
+/** Teinte de fond d'un choix : la feuille teintée par l'encre de l'état. */
+function tint(ink: string): CSSProperties {
+  return {
+    borderColor: `var(${ink})`,
+    background: `color-mix(in srgb, var(${ink}) 10%, var(--leaf))`,
+  };
+}
+
+/** Les encres des intercalaires, dans l'ordre du cycle par tranche de pages. */
+const TAB_INKS = ["--outremer", "--foret", "--grenat", "--brule"];
 
 export default function QuestionCard({
   question,
@@ -27,13 +41,17 @@ export default function QuestionCard({
   showResult = false,
   timer,
   audioSrc,
+  autoPlay = false,
 }: QuestionCardProps) {
   const isInteractive = Boolean(onAnswer) && !showResult;
   const isUrgent = timer !== undefined && timer.timeLeft <= URGENCY_SECONDS;
+  // L'encre de l'intercalaire : cyclée par tranche de 10 pages du manuel.
+  const pageIndex = Math.floor(((question.page ?? 1) - 1) / 10) % 4;
+  const tabInk = TAB_INKS[pageIndex];
+  const tabInkStyle: CSSProperties = { background: `var(${tabInk})` };
 
   const handleChoiceClick = (letter: string) => {
     if (!onAnswer || showResult) return;
-
     onAnswer(
       userAnswer.includes(letter)
         ? userAnswer.filter((answer) => answer !== letter)
@@ -42,32 +60,39 @@ export default function QuestionCard({
   };
 
   return (
-    <article className="card animate-fade-up">
+    <article className="leaf animate-fade-up relative pt-8 sm:pt-9">
+      {/* L'intercalaire : la vraie page du manuel officiel. */}
+      <span
+        aria-hidden="true"
+        className="absolute top-0 right-5 sm:right-7 h-7 px-3 flex items-center text-[11px] font-bold tracking-wide text-white rounded-b-md"
+        style={tabInkStyle}
+      >
+        Manuel · p. {question.page}
+      </span>
       {timer && (
-        <div className="mb-4">
-          <div className="flex justify-between items-center mb-1 text-sm text-gray-600 dark:text-gray-300">
-            <span>Temps restant</span>
+        <div className="mb-4 px-4 sm:px-6">
+          <div className="flex justify-between items-center mb-1 text-sm">
+            <span style={{ color: "var(--ink-soft)" }}>Temps restant</span>
             <span
               role="timer"
               aria-live="off"
-              className={isUrgent ? "font-bold text-red-600 dark:text-red-400" : "font-semibold"}
+              className="tabular"
+              style={{ fontWeight: 700, color: isUrgent ? "var(--ko)" : "var(--ink)" }}
             >
               {timer.timeLeft}s
             </span>
           </div>
-          <div className="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700" aria-hidden="true">
+          <div className="h-1.5 rounded-full" style={{ background: "var(--leaf-edge)" }} aria-hidden="true">
             <div
-              className={`h-full rounded-full transition-[width] duration-200 ease-linear ${
-                isUrgent ? "bg-red-500" : "bg-blue-500"
-              }`}
-              style={{ width: `${(timer.timeLeft / timer.timeTotal) * 100}%` }}
+              className="h-full rounded-full transition-[width] duration-200 ease-linear"
+              style={{ width: `${(timer.timeLeft / timer.timeTotal) * 100}%`, background: isUrgent ? "var(--ko)" : "var(--outremer)" }}
             />
           </div>
-        </div>
+      </div>
       )}
 
       {question.contextImages && question.contextImages.length > 0 && (
-        <div className="mb-4 flex flex-wrap justify-center gap-3">
+        <div className="mb-4 px-4 sm:px-6 flex flex-wrap justify-center gap-3">
           {question.contextImages.map((image, index) => (
             <Image
               key={index}
@@ -75,41 +100,41 @@ export default function QuestionCard({
               alt={`Illustration de la question ${question.id}`}
               width={250}
               height={250}
-              className="h-auto max-h-64 w-auto max-w-full rounded-lg bg-white object-contain shadow-md"
+              className="h-auto max-h-64 w-auto max-w-full rounded bg-white object-contain shadow-sm"
             />
           ))}
         </div>
       )}
 
-      <div className="mb-4 flex items-start justify-between gap-3 sm:mb-6">
-        <h2 className="text-lg sm:text-xl font-semibold text-gray-800 dark:text-white">
+      <div className="mb-4 flex items-start justify-between gap-3 px-4 sm:px-6 sm:mb-6">
+        <h2 className="font-manuel text-lg sm:text-xl font-semibold leading-snug" style={{ color: "var(--ink)" }}>
           {question.question}
         </h2>
-        {audioSrc && <AudioPlayer src={audioSrc} />}
+        {audioSrc && <AudioPlayer src={audioSrc} autoPlay={autoPlay} />}
       </div>
 
-      <ul className="space-y-3 sm:space-y-4">
+      <ul className="px-4 sm:px-6 pb-4 sm:pb-6 flex flex-col gap-2.5 sm:gap-3">
         {question.choices.map((choice, index) => {
           const letter = getLetter(index);
           const isSelected = userAnswer.includes(letter);
           const isCorrect = showResult && question.answer.includes(letter);
           const isMissed = showResult && isSelected && !isCorrect;
 
-          const stateClass = isCorrect
-            ? "border-green-500 bg-green-50 dark:border-green-400 dark:bg-green-900/40"
+          const stateStyle: CSSProperties = isCorrect
+            ? tint("--foret")
             : isMissed
-              ? "border-red-500 bg-red-50 dark:border-red-400 dark:bg-red-900/40"
+              ? tint("--grenat")
               : isSelected
-                ? "border-blue-500 bg-blue-50 dark:border-blue-400 dark:bg-blue-900/40"
-                : "border-transparent bg-gray-100 dark:bg-gray-700";
+                ? tint("--outremer")
+                : {};
 
-          const badgeClass = isCorrect
-            ? "bg-green-500 text-white"
+          const badgeStyle: CSSProperties = isCorrect
+            ? { background: "var(--foret)", color: "#ffffff", borderColor: "var(--foret)" }
             : isMissed
-              ? "bg-red-500 text-white"
+              ? { background: "var(--grenat)", color: "#ffffff", borderColor: "var(--grenat)" }
               : isSelected
-                ? "bg-blue-600 text-white"
-                : "bg-gray-200 text-gray-800 dark:bg-gray-600 dark:text-white";
+                ? { background: "var(--outremer)", color: "#ffffff", borderColor: "var(--outremer)" }
+                : { color: "var(--ink-soft)" };
 
           return (
             <li key={index}>
@@ -118,14 +143,16 @@ export default function QuestionCard({
                 onClick={() => handleChoiceClick(letter)}
                 disabled={!isInteractive}
                 aria-pressed={isInteractive ? isSelected : undefined}
-                className={`flex w-full items-center gap-3 rounded-lg border-2 p-3 text-left transition-colors sm:p-4 ${
-                  isInteractive && !isSelected
-                    ? "hover:bg-gray-200 dark:hover:bg-gray-600"
-                    : ""
-                } ${stateClass}`}
+                className="flex w-full items-center gap-3 rounded-md border p-3 text-left transition-colors sm:p-4"
+                style={{
+                  borderColor: "var(--leaf-edge)",
+                  background: "transparent",
+                  ...stateStyle,
+                }}
               >
                 <span
-                  className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-sm font-semibold ${badgeClass}`}
+                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-sm border text-sm font-bold"
+                  style={badgeStyle}
                 >
                   {letter.toUpperCase()}
                 </span>
@@ -136,23 +163,19 @@ export default function QuestionCard({
                       alt={`Illustration du choix ${letter.toUpperCase()}`}
                       width={300}
                       height={200}
-                      className="h-auto max-h-32 w-auto max-w-full rounded-lg object-contain"
+                      className="h-auto max-h-32 w-auto max-w-full rounded object-contain"
                     />
                   </span>
                 ) : (
-                  <span className="flex-1 text-sm sm:text-base">
+                  <span className="flex-1 text-sm sm:text-base" style={{ color: "var(--ink)" }}>
                     {choice.content}
                   </span>
                 )}
                 {isCorrect && (
-                  <span className="ml-auto shrink-0 text-xs font-semibold text-green-700 dark:text-green-300">
-                    Bonne réponse
-                  </span>
+                  <span className="stamp stamp-ok animate-stamp ml-auto shrink-0">Bonne réponse</span>
                 )}
                 {isMissed && (
-                  <span className="ml-auto shrink-0 text-xs font-semibold text-red-700 dark:text-red-300">
-                    Votre réponse
-                  </span>
+                  <span className="stamp stamp-ko animate-stamp ml-auto shrink-0">Votre réponse</span>
                 )}
               </button>
             </li>

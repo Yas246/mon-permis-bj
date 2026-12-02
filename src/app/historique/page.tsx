@@ -75,7 +75,7 @@ export default function History() {
 
       {examHistory.length === 0 ? (
         <div className="card text-center">
-          <p className="text-gray-600 dark:text-gray-400">
+          <p className="text-[var(--ink-soft)]">
             Aucun examen n&apos;a encore été effectué.
           </p>
         </div>

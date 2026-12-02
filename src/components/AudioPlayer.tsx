@@ -5,6 +5,8 @@ import { useEffect, useRef, useState } from "react";
 interface AudioPlayerProps {
   /** Adresse du fichier audio (ex. « /audios/q123.mp3 »). */
   src: string;
+  /** Tenter la lecture dès l'affichage de la question (interrupteur global). */
+  autoPlay?: boolean;
 }
 
 /** Icône haut-parleur (lecture). */
@@ -27,9 +29,10 @@ function PauseIcon() {
 
 /**
  * Bouton lecture/pause de l'audio d'une question. Disparaît silencieusement
- * si le fichier est indisponible (erreur de chargement).
+ * si le fichier est indisponible (erreur de chargement) ; une lecture
+ * automatique bloquée par le navigateur laisse simplement le bouton en place.
  */
-export default function AudioPlayer({ src }: AudioPlayerProps) {
+export default function AudioPlayer({ src, autoPlay = false }: AudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isUnavailable, setIsUnavailable] = useState(false);
@@ -42,8 +45,6 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     };
   }, [src]);
 
-  if (isUnavailable) return null;
-
   const toggle = () => {
     if (isPlaying) {
       audioRef.current?.pause();
@@ -54,29 +55,47 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
     let audio = audioRef.current;
     if (!audio) {
       audio = new Audio();
-      // Pas de téléchargement avant un clic : l'audio ne pèse dans le cache
-      // (PWA) qu'après une écoute effective.
+      // Pas de téléchargement avant un clic (ou une lecture automatique) :
+      // l'audio ne pèse dans le cache PWA qu'après une écoute effective.
       audio.preload = "none";
       audio.src = src;
       audio.addEventListener("ended", () => setIsPlaying(false));
       audio.addEventListener("error", () => {
         setIsPlaying(false);
         setIsUnavailable(true);
+        audioRef.current = null;
       });
       audioRef.current = audio;
     }
 
-    // Optimiste : l'état bascule aussitôt ; en cas d'échec de chargement,
-    // la promesse de play() rejette et le bouton disparaît.
+    // Optimiste : l'état bascule aussitôt ; en cas d'échec, la promesse
+    // rejette et l'état est remis au propre.
     setIsPlaying(true);
     const playback = audio.play();
     if (playback) {
-      playback.catch(() => {
+      playback.catch((error: unknown) => {
         setIsPlaying(false);
+        // Fichier absent ou illisible : le bouton se retire. Refus du
+        // navigateur (autoplay avant toute interaction) : le bouton reste,
+        // l'utilisateur lancera la lecture d'une tape.
+        if (error instanceof DOMException && error.name === "NotAllowedError") return;
         setIsUnavailable(true);
+        audioRef.current = null;
       });
     }
   };
+
+  // La lecture automatique est un simple premier clic au pose : tenté une
+  // seule fois, à l'affichage d'une nouvelle question (le composant est
+  // remonté par la clé de la carte à chaque changement).
+  useEffect(() => {
+    if (autoPlay) {
+      toggle();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  if (isUnavailable) return null;
 
   return (
     <button
@@ -84,7 +103,8 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
       onClick={toggle}
       aria-label={isPlaying ? "Arrêter la lecture de la question" : "Écouter la question"}
       title="Écouter la question"
-      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-600 text-white transition-colors hover:bg-blue-700"
+      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white"
+      style={{ background: "var(--accent)" }}
     >
       {isPlaying ? <PauseIcon /> : <SpeakerIcon />}
     </button>

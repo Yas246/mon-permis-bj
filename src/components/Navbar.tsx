@@ -2,110 +2,105 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
-const NAV_LINKS = [
-  { href: "/sommaire", label: "Sommaire" },
-  { href: "/revision", label: "Révision" },
-  { href: "/examen", label: "Examen" },
-  { href: "/historique", label: "Historique" },
-];
+interface NavLink {
+  href: string;
+  label: string;
+  ink: string;
+  icon: string;
+}
 
-const NAV_LINK_CLASS =
-  "text-gray-600 hover:text-gray-800 transition-colors dark:text-gray-300 dark:hover:text-white";
-const ACTIVE_LINK_CLASS = "font-semibold text-blue-600 dark:text-blue-400";
+const NAV_LINKS: NavLink[] = [
+  {
+    href: "/sommaire",
+    label: "Sommaire",
+    ink: "--outremer",
+    icon: "M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01",
+  },
+  {
+    href: "/revision",
+    label: "Révision",
+    ink: "--grenat",
+    icon: "M12 6.25c-1.5-1.25-3.5-2.25-6-2.25H4v14h2c2.5 0 4.5 1 6 2.25 1.5-1.25 3.5-2.25 6-2.25h2V4h-2c-2.5 0-4.5 1-6 2.25zM12 6.25v14",
+  },
+  {
+    href: "/examen",
+    label: "Examen",
+    ink: "--foret",
+    icon: "M12 8v5l3 3M12 3a9 9 0 0 1 9 9 9 9 0 1 1-18 0 9 9 0 0 1 9-9z",
+  },
+  {
+    href: "/historique",
+    label: "Historique",
+    ink: "--brule",
+    icon: "M5 7h14M5 12h14M5 17h9",
+  },
+];
 
 export default function Navbar() {
   const pathname = usePathname();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Le menu se referme après un changement de page.
-  useEffect(() => {
-    setIsMenuOpen(false);
-  }, [pathname]);
-
-  const getLinkClasses = (href: string) =>
-    pathname === href
-      ? `${NAV_LINK_CLASS} ${ACTIVE_LINK_CLASS}`
-      : NAV_LINK_CLASS;
+  const isActive = (href: string) => pathname === href;
 
   return (
-    <nav className="sticky top-0 z-50 bg-white shadow-md dark:bg-gray-900">
-      <div className="mx-auto w-full max-w-4xl px-4 sm:px-6">
-        <div className="flex justify-between items-center h-16">
-          <Link
-            href="/"
-            className="text-xl font-bold text-gray-800 hover:text-blue-600 dark:text-white dark:hover:text-blue-400"
-          >
-            PermiX
-          </Link>
-
-          {/* Navigation sur grand écran */}
-          <div className="hidden items-center gap-4 md:flex">
-            {NAV_LINKS.map((link) => (
+    <>
+      <header className="sticky top-0 z-50" style={{ background: "var(--ground)" }}>
+        <div className="mx-auto w-full max-w-4xl px-4 sm:px-6">
+          <div className="flex justify-between items-center h-14">
+            <Link href="/" className="font-manuel text-xl font-bold tracking-tight" style={{ color: "var(--ink)" }}>
+              PermiX
+            </Link>
+            <div className="hidden items-end gap-1 md:flex">
+              {NAV_LINKS.map((link) => {
+                const active = isActive(link.href);
+                return (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="tab"
+                    style={{
+                      background: active ? `var(${link.ink})` : "transparent",
+                      color: active ? "#ffffff" : "var(--ink-soft)",
+                      boxShadow: active ? "none" : "inset 0 -2px 0 var(--leaf-edge)",
+                    }}
+                  >
+                    {link.label}
+                  </Link>
+                );
+              })}
+              <ThemeToggle />
+            </div>
+            <div className="md:hidden">
+              <ThemeToggle />
+            </div>
+          </div>
+        </div>
+      </header>
+      <nav
+        aria-label="Navigation principale"
+        className="fixed bottom-0 inset-x-0 z-50 md:hidden"
+        style={{ background: "var(--leaf)", borderTop: "1px solid var(--leaf-edge)" }}
+      >
+        <div className="flex" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
+          {NAV_LINKS.map((link) => {
+            const active = isActive(link.href);
+            return (
               <Link
                 key={link.href}
                 href={link.href}
-                className={getLinkClasses(link.href)}
+                className="flex-1 flex flex-col items-center gap-1 py-2.5 text-[11px] font-semibold"
+                style={{ color: active ? `var(${link.ink})` : "var(--ink-soft)" }}
               >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d={link.icon} />
+                </svg>
                 {link.label}
               </Link>
-            ))}
-            <ThemeToggle />
-          </div>
-
-          {/* Bouton du menu sur petit écran */}
-          <button
-            type="button"
-            onClick={() => setIsMenuOpen((open) => !open)}
-            aria-expanded={isMenuOpen}
-            aria-controls="mobile-menu"
-            aria-label={isMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
-            className="p-2 rounded-lg hover:bg-gray-100 md:hidden dark:hover:bg-gray-700"
-          >
-            <svg
-              className="w-6 h-6 text-gray-600 dark:text-gray-300"
-              fill="none"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              aria-hidden="true"
-            >
-              {isMenuOpen ? (
-                <path d="M6 18L18 6M6 6l12 12" />
-              ) : (
-                <path d="M4 6h16M4 12h16M4 18h16" />
-              )}
-            </svg>
-          </button>
+            );
+          })}
         </div>
-
-        {/* Menu sur petit écran : assez haut pour tous ses éléments */}
-        <div
-          id="mobile-menu"
-          className={`transition-all duration-300 ease-in-out md:hidden ${
-            isMenuOpen
-              ? "max-h-[calc(100vh-4rem)] overflow-y-auto py-2 border-t border-gray-200 dark:border-gray-700"
-              : "max-h-0 overflow-hidden opacity-0"
-          }`}
-        >
-          <div className="flex flex-col gap-1">
-            {NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`block px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 ${getLinkClasses(link.href)}`}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <ThemeToggle showLabel />
-          </div>
-        </div>
-      </div>
-    </nav>
+      </nav>
+    </>
   );
 }

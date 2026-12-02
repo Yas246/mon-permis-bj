@@ -2,50 +2,185 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Monde visuel « Manuel à feuilles » (impeccable, 2026-12-02).
+ * La STRUCTURE du manuel officiel : intercalaires aux couleurs franches,
+ * panneaux nets, état de réponse frappé sec comme un tampon.
+ * Les MATÉRIAUX sont neutres et modernes (choix utilisateur : « pas de
+ * papier ») — surfaces blanches sur fond quasi blanc en jour, surfaces
+ * anthracite sur encre neutre la nuit.
+ *
+ * Toutes les couleurs passent par ces variables — aucun composant ne code
+ * une couleur en dur.
+ */
+
 :root {
-  --foreground-rgb: 17, 24, 39;
-  --background-rgb: 255, 255, 255;
+  /* Le fond et le panneau */
+  --ground: #f1f2f5;
+  --leaf: #ffffff;
+  --leaf-edge: #d7dae1;
+  --ink: #17181c;
+  --ink-soft: #5d6370;
+  /* Les encres des intercalaires */
+  --outremer: #2d4fae;
+  --foret: #1e7a52;
+  --grenat: #b03545;
+  --brule: #c25e28;
+  /* L'accent vivant (actions, sélection) et les états tamponnés */
+  --accent: var(--grenat);
+  --accent-ink: #ffffff;
+  --ok: var(--foret);
+  --ko: var(--grenat);
   /* Barres de défilement, formulaires : adaptés au thème clair. */
   color-scheme: light;
 }
 
 .dark {
-  --foreground-rgb: 243, 244, 246;
-  --background-rgb: 17, 24, 39;
+  --ground: #0e0f12;
+  --leaf: #1b1c22;
+  --leaf-edge: #31333c;
+  --ink: #ededf1;
+  --ink-soft: #9ba0ac;
+  --outremer: #7390d9;
+  --foret: #52a17d;
+  --grenat: #d06d79;
+  --brule: #d5855a;
+  /* En nuit, le bouton d'action reste assez profond pour porter du texte clair. */
+  --accent: #a93a49;
+  --accent-ink: #ffffff;
+  --ok: var(--foret);
+  --ko: var(--grenat);
   color-scheme: dark;
 }
 
 body {
-  color: rgb(var(--foreground-rgb));
-  background: rgb(var(--background-rgb));
+  color: var(--ink);
+  background: var(--ground);
+  font-family: var(--font-ui), system-ui, -apple-system, "Segoe UI", sans-serif;
   -webkit-tap-highlight-color: transparent;
+  /* La sélection et le focus appartiennent au monde, pas au navigateur. */
+  caret-color: var(--accent);
+}
+::selection {
+  background: var(--outremer);
+  color: #ffffff;
+}
+:focus-visible {
+  outline: 3px solid var(--outremer);
+  outline-offset: 2px;
+}
+/* Chiffres tabulaires partout où l'on compte (compteurs, minuteries). */
+.tabular {
+  font-variant-numeric: tabular-nums;
 }
 
-/* Styles réutilisables : à utiliser de préférence aux mêmes classes répétées
-   dans chaque composant (boutons, cartes, titres). */
+/* La voix du manuel : les énoncés et les titres. */
+.font-manuel {
+  font-family: var(--font-manuel), Georgia, "Times New Roman", serif;
+}
+
 @layer components {
+  /* Une feuille du manuel : papier clair, bord net, ombre portée réelle. */
+  .leaf {
+    background: var(--leaf);
+    border: 1px solid var(--leaf-edge);
+    border-radius: 4px;
+    box-shadow:
+      0 1px 2px rgba(20, 16, 8, 0.14),
+      0 10px 28px -18px rgba(20, 16, 8, 0.5);
+  }
+
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-4 py-2 font-semibold text-white bg-blue-600 rounded-lg transition-colors hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-blue-600 dark:hover:bg-blue-500;
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 font-semibold rounded-md transition-colors disabled:cursor-not-allowed disabled:opacity-45;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .btn-primary:hover:not(:disabled) {
+    filter: brightness(0.92);
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 px-4 py-2 font-semibold text-white bg-gray-500 rounded-lg transition-colors hover:bg-gray-600 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-gray-600 dark:hover:bg-gray-700;
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 font-semibold rounded-md transition-colors disabled:cursor-not-allowed disabled:opacity-45;
+    background: transparent;
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1.5px var(--leaf-edge);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    background: var(--leaf-edge);
   }
 
   .btn-success {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-2 font-semibold text-white bg-green-700 rounded-lg transition-colors hover:bg-green-800 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-green-700 dark:hover:bg-green-600;
+    @apply inline-flex items-center justify-center gap-2 px-6 py-2 font-semibold rounded-md text-white transition-colors disabled:cursor-not-allowed disabled:opacity-45;
+    background: var(--ok);
+  }
+  .btn-success:hover:not(:disabled) {
+    filter: brightness(1.08);
   }
 
+  /* Ancienne classe carte : hérite de la feuille (les pages non
+     retravaillées restent présentables). */
   .card {
-    @apply p-4 sm:p-6 bg-white rounded-lg shadow-lg dark:bg-gray-800;
+    @apply p-4 sm:p-6 rounded;
+    background: var(--leaf);
+    border: 1px solid var(--leaf-edge);
+    box-shadow: 0 1px 2px rgba(20, 16, 8, 0.12);
   }
 
   .page-title {
-    @apply mb-6 text-2xl font-bold text-gray-800 dark:text-white;
+    @apply mb-6 text-2xl font-bold;
+    font-family: var(--font-manuel), Georgia, serif;
+    color: var(--ink);
+  }
+
+  /* Un intercalaire : l'onglet de couleur pleine qui dépasse de la feuille. */
+  .tab {
+    @apply inline-flex items-center px-3 py-1.5 text-sm font-semibold rounded-t-md transition-colors;
+    color: #ffffff;
+  }
+
+  /* L'état frappé sec : une réponse jugée, sans fondu mou. */
+  .stamp {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide rounded-sm;
+    letter-spacing: 0.06em;
+  }
+  .stamp-ok {
+    color: var(--ok);
+    box-shadow: inset 0 0 0 1.5px var(--ok);
+  }
+  .stamp-ko {
+    color: var(--ko);
+    box-shadow: inset 0 0 0 1.5px var(--ko);
   }
 }
 
-/* Apparition douce d'une carte (remplace les animations JavaScript). */
+/* Interrupteurs : la piste et le curseur suivent l'état coché de l'input peer.
+   (une classe dédiée : le style inline de la piste écraserait toute règle) */
+.switch-track {
+  background: var(--leaf-edge);
+}
+input.peer:checked + .switch-track {
+  background: var(--accent);
+}
+input.peer:checked + .switch-track > i {
+  transform: translateX(100%);
+}
+
+/* Le tampon se pose d'un mouvement sec (une seule animation signée). */
+@keyframes stamp-in {
+  from {
+    opacity: 0.4;
+    transform: scale(1.25) rotate(-6deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+.animate-stamp {
+  animation: stamp-in 0.12s ease-out both;
+}
+
+/* Apparition douce d'une feuille (remplace les animations JavaScript). */
 @keyframes fade-up {
   from {
     opacity: 0;

@@ -3,6 +3,8 @@ import { SECONDS_PER_QUESTION } from "./exam";
 
 const REVISION_QUESTION_KEY = "revision_question_id";
 const REVISION_ANSWERS_KEY = "revision_answers";
+/** Interrupteur global de la lecture automatique des questions. */
+const AUTOPLAY_KEY = "audio_autoplay";
 // Ancienne clé des versions précédentes : elle contenait un numéro de position
 // dans la liste, qui ne survivait pas à l'ajout de questions.
 const LEGACY_REVISION_PROGRESS_KEY = "revision_progress";
@@ -56,6 +58,16 @@ export function saveRevisionQuestionId(questionId: number): boolean {
 export function getRevisionQuestionId(): number | null {
   const value = readJSON<number>(REVISION_QUESTION_KEY);
   return typeof value === "number" ? value : null;
+}
+
+/** Lecture automatique des questions : activée par défaut. */
+export function getAutoPlay(): boolean {
+  const value = readJSON<boolean>(AUTOPLAY_KEY);
+  return value === null ? true : value === true;
+}
+
+export function saveAutoPlay(enabled: boolean): boolean {
+  return writeJSON(AUTOPLAY_KEY, enabled);
 }
 
 /**

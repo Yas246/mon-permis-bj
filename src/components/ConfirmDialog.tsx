@@ -45,13 +45,13 @@ export default function ConfirmDialog({
       <div className="w-full max-w-md p-6 bg-white rounded-lg shadow-xl dark:bg-gray-800">
         <h2
           id="confirm-dialog-title"
-          className="mb-2 text-lg font-semibold text-gray-800 dark:text-white"
+          className="mb-2 text-lg font-semibold text-[var(--ink)]"
         >
           {title}
         </h2>
         <p
           id="confirm-dialog-message"
-          className="mb-6 text-gray-600 dark:text-gray-300"
+          className="mb-6 text-[var(--ink-soft)]"
         >
           {message}
         </p>

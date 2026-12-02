@@ -45,7 +45,7 @@ export default function ThemeToggle({ showLabel = false }: { showLabel?: boolean
         <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
       </svg>
       {showLabel && (
-        <span className="text-gray-800 dark:text-white">
+        <span className="text-[var(--ink)]">
           <span className="dark:hidden">Mode sombre</span>
           <span className="hidden dark:inline">Mode clair</span>
         </span>

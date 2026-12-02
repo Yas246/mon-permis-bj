@@ -27,7 +27,7 @@ export default function ExamSummary({
   return (
     <div className="mx-auto max-w-3xl">
       <section className="card mb-8 text-center">
-        <h2 className="mb-4 text-2xl font-bold text-gray-800 dark:text-white">
+        <h2 className="mb-4 text-2xl font-bold text-[var(--ink)]">
           Examen terminé !
         </h2>
         <p
@@ -39,13 +39,13 @@ export default function ExamSummary({
         >
           {score} / {questions.length}
         </p>
-        <p className="mb-1 text-gray-600 dark:text-gray-400">
+        <p className="mb-1 text-[var(--ink-soft)]">
           {percentage}% — {isPassed ? "examen réussi" : "examen non réussi"}
         </p>
-        <p className="mb-6 text-sm text-gray-500 dark:text-gray-400">
+        <p className="mb-6 text-sm text-[var(--ink-soft)]">
           {formatTimerLabel(secondsPerQuestion)}
         </p>
-        <p className="mb-6 text-gray-600 dark:text-gray-400">
+        <p className="mb-6 text-[var(--ink-soft)]">
           {isPassed ? "Félicitations ! 🎉" : "Continuez vos efforts ! 💪"}
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
@@ -66,7 +66,7 @@ export default function ExamSummary({
         </div>
       </section>
 
-      <p className="mb-4 text-gray-600 dark:text-gray-300">
+      <p className="mb-4 text-[var(--ink-soft)]">
         Relisez vos réponses ci-dessous.
       </p>
 

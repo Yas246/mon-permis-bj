@@ -8,8 +8,10 @@ import QuestionCard from "../../components/QuestionCard";
 import { Question } from "../../types/Question";
 import { isAnswerCorrect } from "../../utils/answers";
 import {
+  getAutoPlay,
   getRevisionAnswers,
   getRevisionQuestionId,
+  saveAutoPlay,
   saveRevisionAnswers,
   saveRevisionQuestionId,
   takeLegacyRevisionIndex,
@@ -60,6 +62,7 @@ function RevisionContent() {
   const [isTrainingMode, setIsTrainingMode] = useState(false);
   const [hasCheckedAnswer, setHasCheckedAnswer] = useState(false);
   const [showTooltip, setShowTooltip] = useState(isFirstVisit);
+  const [autoPlay, setAutoPlay] = useState(getAutoPlay);
   const autoAdvanceTimer = useRef<number | undefined>(undefined);
 
   const currentQuestion = typedQuestions[currentQuestionIndex];
@@ -152,6 +155,11 @@ function RevisionContent() {
     setShowTooltip(false);
   };
 
+  const handleAutoPlayChange = (enabled: boolean) => {
+    setAutoPlay(enabled);
+    saveAutoPlay(enabled);
+  };
+
   const checkAnswer = () => {
     setHasCheckedAnswer(true);
     if (!isAnswerCorrect(currentUserAnswer, currentQuestion.answer)) return;
@@ -172,11 +180,12 @@ function RevisionContent() {
         <div className="flex flex-col gap-3 items-start sm:flex-row sm:items-center sm:gap-6">
           <h1 className="page-title mb-0">Mode Révision</h1>
 
-          <div className="relative">
-            <label className="flex items-center gap-3 cursor-pointer">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-start sm:items-center">
+            <label className="flex items-center gap-2.5 cursor-pointer">
               <span
                 id="training-mode-label"
-                className="text-sm font-medium text-gray-700 whitespace-nowrap dark:text-gray-300"
+                className="text-sm font-medium whitespace-nowrap"
+                style={{ color: "var(--ink)" }}
               >
                 Mode entraînement
               </span>
@@ -190,13 +199,47 @@ function RevisionContent() {
               />
               <span
                 aria-hidden="true"
-                className="relative w-11 h-6 rounded-full bg-gray-200 transition-colors peer-checked:bg-blue-600 peer-focus-visible:ring-4 peer-focus-visible:ring-blue-300 dark:bg-gray-700 after:absolute after:top-0.5 after:left-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:after:border-gray-600"
+                className="switch-track relative w-11 h-6 rounded-full transition-colors"
+              >
+                <i
+                  className="absolute top-0.5 left-0.5 block h-5 w-5 rounded-full bg-white transition-transform"
+                  style={{ boxShadow: "0 1px 2px rgba(20,16,8,.3)" }}
+                />
+              </span>
+            </label>
+
+            <label className="flex items-center gap-2.5 cursor-pointer">
+              <span
+                id="autoplay-label"
+                className="text-sm font-medium whitespace-nowrap"
+                style={{ color: "var(--ink)" }}
+              >
+                Lecture auto
+              </span>
+              <input
+                type="checkbox"
+                role="switch"
+                aria-labelledby="autoplay-label"
+                checked={autoPlay}
+                onChange={(event) => handleAutoPlayChange(event.target.checked)}
+                className="peer sr-only"
+                title="Lit chaque question à voix haute automatiquement"
               />
+              <span
+                aria-hidden="true"
+                className="switch-track relative w-11 h-6 rounded-full transition-colors"
+              >
+                <i
+                  className="absolute top-0.5 left-0.5 block h-5 w-5 rounded-full bg-white transition-transform"
+                  style={{ boxShadow: "0 1px 2px rgba(20,16,8,.3)" }}
+                />
+              </span>
             </label>
             {showTooltip && (
               <p
                 role="status"
-                className="absolute left-0 top-full z-20 mt-2 px-3 py-2 text-sm text-white whitespace-nowrap rounded-lg shadow-lg bg-blue-600 animate-fade-in dark:bg-blue-500"
+                className="absolute left-0 top-full z-20 mt-2 px-3 py-2 text-sm text-white whitespace-nowrap rounded-lg shadow-lg animate-fade-in"
+                style={{ background: "var(--outremer)" }}
               >
                 Masquez les réponses pour vous entraîner !
               </p>
@@ -205,7 +248,7 @@ function RevisionContent() {
         </div>
 
         <p
-          className="text-sm text-gray-600 dark:text-gray-300 sm:text-base"
+          className="text-sm text-[var(--ink-soft)] sm:text-base"
           aria-live="polite"
         >
           Question {currentQuestionIndex + 1} / {typedQuestions.length}
@@ -234,6 +277,7 @@ function RevisionContent() {
         onAnswer={handleAnswer}
         showResult={showResult}
         audioSrc={`/audios/q${currentQuestion.id}.mp3`}
+        autoPlay={autoPlay}
       />
 
       <div className="flex flex-col gap-3 mt-6 sm:flex-row sm:justify-between">

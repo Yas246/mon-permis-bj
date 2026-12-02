@@ -1,6 +1,15 @@
 import type { Metadata, Viewport } from "next";
+import { Archivo, Source_Serif_4 } from "next/font/google";
 import ClientLayout from "../components/ClientLayout";
 import "../styles/globals.css";
+
+// Fontes auto-hébergées à la build par next/font : disponibles hors ligne,
+// aucune requête vers fonts.googleapis.com à l'exécution.
+const uiFont = Archivo({ subsets: ["latin"], variable: "--font-ui" });
+const manuelFont = Source_Serif_4({
+  subsets: ["latin"],
+  variable: "--font-manuel",
+});
 
 // Pose la classe du thème avant le premier affichage : sans ce script, la page
 // s'affiche d'abord en clair, puis passe au sombre (flash) pour qui a choisi le thème sombre.
@@ -28,8 +37,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#111827" },
-    { media: "(prefers-color-scheme: light)", color: "#3b82f6" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e0f12" },
+    { media: "(prefers-color-scheme: light)", color: "#f1f2f5" },
   ],
 };
 
@@ -41,7 +50,7 @@ export default function RootLayout({
   return (
     // Le script ci-dessus peut modifier la classe de <html> : la différence
     // avec le rendu serveur est normale.
-    <html lang="fr" suppressHydrationWarning>
+    <html lang="fr" suppressHydrationWarning className={`${uiFont.variable} ${manuelFont.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

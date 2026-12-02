@@ -31,13 +31,13 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
 
   return (
     <div className="card mx-auto max-w-md">
-      <h2 className="mb-6 text-2xl font-bold text-gray-800 dark:text-white">
+      <h2 className="mb-6 text-2xl font-bold text-[var(--ink)]">
         Configuration de l&apos;examen
       </h2>
 
       <label
         htmlFor="exam-length"
-        className="block mb-2 text-gray-700 dark:text-gray-200"
+        className="block mb-2 text-[var(--ink)]"
       >
         Nombre de questions :
       </label>
@@ -51,7 +51,7 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
           onChange={(event) => setNumberOfQuestions(Number(event.target.value))}
           className="flex-1"
         />
-        <output className="w-12 text-center text-gray-700 dark:text-gray-200">
+        <output className="w-12 text-center text-[var(--ink)]">
           {numberOfQuestions}
         </output>
       </div>
@@ -64,7 +64,7 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
             aria-pressed={numberOfQuestions === preset}
             className={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
               numberOfQuestions === preset
-                ? "bg-blue-600 text-white"
+                ? "bg-[var(--outremer)] text-white"
                 : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
             }`}
           >
@@ -74,16 +74,16 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
       </div>
 
       <fieldset className="mb-6">
-        <legend className="mb-2 text-gray-700 dark:text-gray-200">
+        <legend className="mb-2 text-[var(--ink)]">
           Temps par question :
         </legend>
         <div className="flex flex-wrap gap-2">
           {TIMER_CHOICES.map((choice) => (
             <label
               key={choice.label}
-              className={`cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-blue-500 has-[:focus-visible]:ring-offset-2 ${
+              className={`cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[var(--outremer)] has-[:focus-visible]:ring-offset-2 ${
                 secondsPerQuestion === choice.value
-                  ? "bg-blue-600 text-white"
+                  ? "bg-[var(--outremer)] text-white"
                   : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
               }`}
             >
@@ -101,7 +101,7 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
         </div>
       </fieldset>
 
-      <p className="mb-6 text-gray-600 dark:text-gray-400">
+      <p className="mb-6 text-[var(--ink-soft)]">
         1 point par bonne réponse. Score final sur {numberOfQuestions} points.
         {secondsPerQuestion === null
           ? " Sans limite de temps."

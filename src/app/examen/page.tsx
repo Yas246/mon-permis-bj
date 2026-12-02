@@ -148,10 +148,10 @@ export default function Exam() {
   return (
     <div className="mx-auto max-w-3xl">
       <div className="flex justify-between items-center mb-6">
-        <h1 className="text-2xl font-bold text-gray-800 dark:text-white">
+        <h1 className="text-2xl font-bold text-[var(--ink)]">
           Mode Examen
         </h1>
-        <div className="text-gray-600 dark:text-gray-300">
+        <div className="text-[var(--ink-soft)]">
           Question {currentQuestionIndex + 1} / {examQuestions.length}
         </div>
       </div>

@@ -6,14 +6,14 @@ const FEATURES = [
     title: "Mode Révision",
     description: "Apprenez à votre rythme le code de la route",
     className:
-      "bg-blue-100 hover:bg-blue-200 dark:bg-blue-900 dark:hover:bg-blue-800",
+      "bg-[color-mix(in_srgb,var(--outremer)_14%,transparent)] hover:bg-[color-mix(in_srgb,var(--outremer)_26%,transparent)] text-[var(--outremer)]",
   },
   {
     href: "/examen",
     title: "Mode Examen",
     description: "Testez vos connaissances dans des conditions réelles",
     className:
-      "bg-emerald-100 hover:bg-emerald-200 dark:bg-green-900 dark:hover:bg-green-800",
+      "bg-[color-mix(in_srgb,var(--foret)_14%,transparent)] hover:bg-[color-mix(in_srgb,var(--foret)_26%,transparent)] text-[var(--foret)]",
   },
   {
     href: "/historique",
