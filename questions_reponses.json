@@ -478,7 +478,7 @@
       },
       {
         "type": "text",
-        "content": "Présence de pierres sur la chaussée Réponse c-et d",
+        "content": "Présence de pierres sur la chaussée",
         "image": null
       }
     ],
@@ -7484,8 +7484,7 @@
     ],
     "answer": [
       "b",
-      "d",
-      "e"
+      "d"
     ],
     "page": 50,
     "contextImages": []
@@ -10228,22 +10227,17 @@
     "choices": [
       {
         "type": "text",
-        "content": "",
+        "content": "Position a",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
+        "content": "Position b",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
-        "image": null
-      },
-      {
-        "type": "text",
-        "content": "",
+        "content": "Position c",
         "image": null
       }
     ],
@@ -14430,7 +14424,7 @@
       }
     ],
     "answer": [
-      "e"
+      "c"
     ],
     "page": 97
   },
@@ -17320,22 +17314,22 @@
     "choices": [
       {
         "type": "text",
-        "content": "",
+        "content": "Dessin a",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
+        "content": "Dessin b",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
+        "content": "Dessin c",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
+        "content": "Dessin d",
         "image": null
       }
     ],
@@ -21296,17 +21290,17 @@
     "choices": [
       {
         "type": "text",
-        "content": "",
+        "content": "Schéma a",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
+        "content": "Schéma b",
         "image": null
       },
       {
         "type": "text",
-        "content": "",
+        "content": "Schéma c",
         "image": null
       }
     ],
