@@ -29,6 +29,7 @@ L'application est alors disponible sur [http://localhost:3000](http://localhost:
 | `npm run validate`         | Vérifie l'intégrité de `questions_reponses.json`                                        |
 | `npm run optimize:images`  | Allège les PNG des questions, sans les renommer                                         |
 | `npm run generate-icons`   | Régénère les icônes depuis `assets/app-icon.png`                                        |
+| `npm run generate:audios`  | Génère les audios TTS des questions manquants (reprise après interruption)               |
 
 ## Mode hors ligne
 
@@ -46,9 +47,26 @@ l'application, les icônes, les pages et **les images référencées par
 `questions_reponses.json`**. Une image ajoutée dans `public/` sans être référencée
 par une question n'est pas téléchargée par les utilisateurs.
 
-Les fichiers générés par `next-pwa` (`public/sw.js`, `public/workbox-*.js`,
-`public/worker-*.js`, `public/fallback-*.js`) sont recréés à chaque build et ne sont
-pas versionnés.
+Les fichiers générés par Serwist (`public/sw.js`) sont recréés à chaque build et
+ne sont pas versionnés. Les audios écoutés sont mis en cache au fil de l'eau
+(cache « audios », hors ligne après la première écoute).
+
+## Audios des questions
+
+Chaque question a son audio (`public/audios/q{id}.mp3`, voix « Vivienne
+Multilingual » de Microsoft Edge) : le bouton 🔊 à côté de l'énoncé en mode
+révision le joue. Les 10 questions aux choix en images (ex. 123) sont lues
+énoncé seul — leurs choix sont à regarder à l'écran.
+
+Pour (re)générer après une mise à jour des questions (`edge-tts` Python requis) :
+
+```bash
+npm run generate:audios              # génère uniquement les audios manquants
+npm run generate:audios -- --check   # liste les audios manquants, sans générer
+```
+
+Le script saute les fichiers déjà générés : une interruption (réseau, arrêt du
+processus) se rattrape simplement en relançant la même commande.
 
 ## Données
 
