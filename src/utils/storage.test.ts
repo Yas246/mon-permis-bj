@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import questions from "../../questions_reponses.json";
 import { ExamResult } from "../types/ExamResult";
 import {
