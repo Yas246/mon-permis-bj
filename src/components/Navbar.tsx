@@ -3,44 +3,66 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { useTheme } from "../context/ThemeContext";
+import ThemeToggle from "./ThemeToggle";
+
+const NAV_LINKS = [
+  { href: "/sommaire", label: "Sommaire" },
+  { href: "/revision", label: "Révision" },
+  { href: "/examen", label: "Examen" },
+  { href: "/historique", label: "Historique" },
+];
+
+const NAV_LINK_CLASS =
+  "text-gray-600 hover:text-gray-800 transition-colors dark:text-gray-300 dark:hover:text-white";
+const ACTIVE_LINK_CLASS = "font-semibold text-blue-600 dark:text-blue-400";
 
 export default function Navbar() {
-  const { isDarkMode, toggleTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  // Le menu se referme après un changement de page.
   useEffect(() => {
-    setMounted(true);
-  }, []);
+    setIsMenuOpen(false);
+  }, [pathname]);
 
-  const getLinkClasses = (href: string) => {
-    const isActive = pathname === href;
-    const baseClasses =
-      "text-gray-600 dark:text-gray-300 hover:text-gray-800 dark:hover:text-white transition-colors";
-    const activeClasses = "font-semibold text-blue-600 dark:text-blue-400";
-    return `${baseClasses} ${isActive ? activeClasses : ""}`;
-  };
+  const getLinkClasses = (href: string) =>
+    pathname === href
+      ? `${NAV_LINK_CLASS} ${ACTIVE_LINK_CLASS}`
+      : NAV_LINK_CLASS;
 
   return (
     <nav className="sticky top-0 z-50 bg-white shadow-md dark:bg-gray-900">
-      <div className="container px-4 mx-auto">
+      <div className="mx-auto w-full max-w-4xl px-4 sm:px-6">
         <div className="flex justify-between items-center h-16">
           <Link
             href="/"
-            prefetch={false}
-            scroll={false}
-            className="text-xl font-bold text-gray-800 dark:text-white hover:text-blue-600 dark:hover:text-blue-400"
+            className="text-xl font-bold text-gray-800 hover:text-blue-600 dark:text-white dark:hover:text-blue-400"
           >
             PermiX
           </Link>
 
-          {/* Menu hamburger pour mobile */}
+          {/* Navigation sur grand écran */}
+          <div className="hidden items-center gap-4 md:flex">
+            {NAV_LINKS.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={getLinkClasses(link.href)}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <ThemeToggle />
+          </div>
+
+          {/* Bouton du menu sur petit écran */}
           <button
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="p-2 rounded-lg md:hidden hover:bg-gray-100 dark:hover:bg-gray-700"
-            aria-label="Menu"
+            type="button"
+            onClick={() => setIsMenuOpen((open) => !open)}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-menu"
+            aria-label={isMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+            className="p-2 rounded-lg hover:bg-gray-100 md:hidden dark:hover:bg-gray-700"
           >
             <svg
               className="w-6 h-6 text-gray-600 dark:text-gray-300"
@@ -50,6 +72,7 @@ export default function Navbar() {
               strokeWidth="2"
               viewBox="0 0 24 24"
               stroke="currentColor"
+              aria-hidden="true"
             >
               {isMenuOpen ? (
                 <path d="M6 18L18 6M6 6l12 12" />
@@ -58,116 +81,28 @@ export default function Navbar() {
               )}
             </svg>
           </button>
-
-          {/* Menu pour desktop */}
-          <div className="hidden items-center space-x-4 md:flex">
-            <Link
-              href="/sommaire"
-              prefetch={false}
-              scroll={false}
-              className={getLinkClasses("/sommaire")}
-            >
-              Sommaire
-            </Link>
-            <Link
-              href="/revision"
-              prefetch={false}
-              scroll={false}
-              className={getLinkClasses("/revision")}
-            >
-              Révision
-            </Link>
-            <Link
-              href="/examen"
-              prefetch={false}
-              scroll={false}
-              className={getLinkClasses("/examen")}
-            >
-              Examen
-            </Link>
-            <Link
-              href="/historique"
-              prefetch={false}
-              scroll={false}
-              className={getLinkClasses("/historique")}
-            >
-              Historique
-            </Link>
-
-            <button
-              onClick={toggleTheme}
-              className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
-              aria-label={
-                isDarkMode ? "Activer le mode clair" : "Activer le mode sombre"
-              }
-            >
-              {mounted ? isDarkMode ? "🌞" : "🌙" : <span>🌙</span>}
-            </button>
-          </div>
         </div>
 
-        {/* Menu mobile */}
+        {/* Menu sur petit écran : assez haut pour tous ses éléments */}
         <div
-          className={`md:hidden transition-all duration-300 ease-in-out ${
+          id="mobile-menu"
+          className={`transition-all duration-300 ease-in-out md:hidden ${
             isMenuOpen
-              ? "py-2 max-h-48 opacity-100"
-              : "overflow-hidden max-h-0 opacity-0"
+              ? "max-h-[calc(100vh-4rem)] overflow-y-auto py-2 border-t border-gray-200 dark:border-gray-700"
+              : "max-h-0 overflow-hidden opacity-0"
           }`}
         >
-          <div className="flex flex-col space-y-2">
-            <Link
-              href="/revision"
-              prefetch={false}
-              scroll={false}
-              className="block px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Révision
-            </Link>
-            <Link
-              href="/examen"
-              prefetch={false}
-              scroll={false}
-              className="block px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Examen
-            </Link>
-            <Link
-              href="/historique"
-              prefetch={false}
-              scroll={false}
-              className="block px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Historique
-            </Link>
-            <Link
-              href="/sommaire"
-              prefetch={false}
-              scroll={false}
-              className="block px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Sommaire
-            </Link>
-            <button
-              onClick={() => {
-                toggleTheme();
-                setIsMenuOpen(false);
-              }}
-              className="flex items-center px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700"
-            >
-              {mounted ? (
-                isDarkMode ? (
-                  <span>Mode clair 🌞</span>
-                ) : (
-                  <span>Mode sombre 🌙</span>
-                )
-              ) : (
-                <span>Thème 🌙</span>
-              )}
-            </button>
+          <div className="flex flex-col gap-1">
+            {NAV_LINKS.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`block px-4 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 ${getLinkClasses(link.href)}`}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <ThemeToggle showLabel />
           </div>
         </div>
       </div>
