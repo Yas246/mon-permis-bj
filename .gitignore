@@ -51,3 +51,9 @@ questions_final.json
 questions_merged.json
 questions_reponses.json.backup
 questions_to_review.json
+
+# Fichiers générés par next-pwa à chaque build
+/public/sw.js
+/public/workbox-*.js
+/public/worker-*.js
+/public/fallback-*.js

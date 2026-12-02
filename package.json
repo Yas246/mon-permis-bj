@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "generate-icons": "node scripts/generate-icons.js",
-    "generate-sw": "workbox generateSW workbox-config.js"
+    "optimize:images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "@types/node": "20.11.5",
