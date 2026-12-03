@@ -220,3 +220,43 @@ input.peer:checked + .switch-track > i {
     scroll-behavior: auto !important;
   }
 }
+
+/* Le curseur d'examen : piste à l'encre du monde, pouce généreux au toucher. */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  outline-offset: 4px;
+  background: linear-gradient(
+    to right,
+    var(--accent) 0%,
+    var(--accent) var(--fill, 0%),
+    var(--leaf-edge) var(--fill, 0%)
+  );
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid var(--leaf);
+  box-shadow: 0 1px 3px rgba(20, 16, 8, 0.35);
+  cursor: pointer;
+}
+.slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid var(--leaf);
+  box-shadow: 0 1px 3px rgba(20, 16, 8, 0.35);
+  cursor: pointer;
+}
+.slider::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--leaf-edge);
+}

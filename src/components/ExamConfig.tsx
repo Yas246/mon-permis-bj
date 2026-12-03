@@ -49,9 +49,10 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
           max={maxQuestions}
           value={numberOfQuestions}
           onChange={(event) => setNumberOfQuestions(Number(event.target.value))}
-          className="flex-1"
+          className="slider flex-1"
+          style={{ "--fill": `${((numberOfQuestions - MIN_QUESTIONS) / (maxQuestions - MIN_QUESTIONS)) * 100}%` } as React.CSSProperties}
         />
-        <output className="w-12 text-center text-[var(--ink)]">
+        <output className="w-12 text-center tabular text-lg font-bold" style={{ color: "var(--accent)" }}>
           {numberOfQuestions}
         </output>
       </div>
@@ -64,8 +65,8 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
             aria-pressed={numberOfQuestions === preset}
             className={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
               numberOfQuestions === preset
-                ? "bg-[var(--outremer)] text-white"
-                : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
+                ? "bg-[var(--accent)] text-white"
+                : "bg-[color-mix(in_srgb,var(--ink)_7%,transparent)] text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_12%,transparent)]"
             }`}
           >
             {preset} questions
@@ -83,8 +84,8 @@ export default function ExamConfig({ onStart }: ExamConfigProps) {
               key={choice.label}
               className={`cursor-pointer rounded-lg px-3 py-1.5 text-sm font-medium transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[var(--outremer)] has-[:focus-visible]:ring-offset-2 ${
                 secondsPerQuestion === choice.value
-                  ? "bg-[var(--outremer)] text-white"
-                  : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
+                  ? "bg-[var(--accent)] text-white"
+                  : "bg-[color-mix(in_srgb,var(--ink)_7%,transparent)] text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_12%,transparent)]"
               }`}
             >
               <input

@@ -33,8 +33,8 @@ export default function ExamSummary({
         <p
           className={`mb-2 text-5xl font-bold ${
             isPassed
-              ? "text-green-700 dark:text-green-400"
-              : "text-red-700 dark:text-red-400"
+              ? "text-[var(--ok)]"
+              : "text-[var(--ko)]"
           }`}
         >
           {score} / {questions.length}
@@ -73,7 +73,7 @@ export default function ExamSummary({
       <div className="space-y-6">
         {questions.map((question, index) => (
           <div key={question.id} className="flex flex-col items-start gap-3">
-            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-sm font-semibold text-white">
+            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[var(--ink-soft)] text-sm font-semibold text-white">
               {index + 1}
             </span>
             <QuestionCard

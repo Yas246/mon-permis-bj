@@ -15,11 +15,11 @@ export default function ThemeToggle({ showLabel = false }: { showLabel?: boolean
       type="button"
       onClick={toggleTheme}
       aria-label="Changer de thème clair ou sombre"
-      className="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-gray-100 md:px-2 dark:hover:bg-gray-700"
+      className="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-[color-mix(in_srgb,var(--ink)_8%,transparent)] md:px-2"
     >
       {/* Lune : proposée en thème clair pour passer au sombre. */}
       <svg
-        className="w-5 h-5 text-gray-700 dark:hidden"
+        className="w-5 h-5 text-[var(--ink-soft)] dark:hidden"
         fill="none"
         stroke="currentColor"
         strokeWidth="2"
@@ -34,7 +34,7 @@ export default function ThemeToggle({ showLabel = false }: { showLabel?: boolean
       </svg>
       {/* Soleil : proposé en thème sombre pour passer au clair. */}
       <svg
-        className="w-5 h-5 text-amber-400 hidden dark:block"
+        className="w-5 h-5 text-[var(--brule)] hidden dark:block"
         fill="none"
         stroke="currentColor"
         strokeWidth="2"

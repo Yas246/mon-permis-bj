@@ -101,17 +101,17 @@ export default function History() {
                   }
                   aria-expanded={isExpanded}
                   aria-controls={`exam-${result.id}-details`}
-                  className="flex flex-col gap-4 justify-between items-start w-full p-4 text-left transition-colors sm:flex-row sm:items-center sm:p-6 hover:bg-gray-50 dark:hover:bg-gray-700/50"
+                  className="flex flex-col gap-4 justify-between items-start w-full p-4 text-left transition-colors sm:flex-row sm:items-center sm:p-6 hover:bg-[color-mix(in_srgb,var(--ink)_5%,transparent)]"
                 >
                   <div>
                     <h2
                       id={`exam-${result.id}`}
-                      className="text-lg font-semibold text-gray-800 sm:text-xl dark:text-white"
+                      className="text-lg font-semibold text-[var(--ink)] sm:text-xl"
                     >
                       Examen du {result.date.toLocaleDateString("fr-FR")} à{" "}
                       {result.date.toLocaleTimeString("fr-FR")}
                     </h2>
-                    <p className="text-sm text-gray-600 sm:text-base dark:text-gray-400">
+                    <p className="text-sm text-[var(--ink-soft)] sm:text-base">
                       {result.totalQuestions} questions ·{" "}
                       {formatTimerLabel(result.secondsPerQuestion)}
                     </p>
@@ -120,17 +120,17 @@ export default function History() {
                     <div className="text-right">
                       <p
                         className={`text-2xl font-bold sm:text-3xl ${
-                          isPassed ? "text-green-700 dark:text-green-400" : "text-red-700 dark:text-red-400"
+                          isPassed ? "text-[var(--ok)]" : "text-[var(--ko)]"
                         }`}
                       >
                         {result.score} / {result.totalQuestions}
                       </p>
-                      <p className="text-sm text-gray-600 sm:text-base dark:text-gray-400">
+                      <p className="text-sm text-[var(--ink-soft)] sm:text-base">
                         {percentage}% — {isPassed ? "réussi" : "non réussi"}
                       </p>
                     </div>
                     <svg
-                      className={`w-6 h-6 text-gray-400 transform transition-transform motion-reduce:transform-none ${
+                      className={`w-6 h-6 text-[var(--ink-soft)] transform transition-transform motion-reduce:transform-none ${
                         isExpanded ? "rotate-180" : ""
                       }`}
                       fill="none"
@@ -151,7 +151,7 @@ export default function History() {
                 {isExpanded && (
                   <div
                     id={`exam-${result.id}-details`}
-                    className="p-4 border-t border-gray-200 space-y-4 sm:p-6 dark:border-gray-700"
+                    className="p-4 border-t border-[var(--leaf-edge)] space-y-4 sm:p-6"
                   >
                     {result.questionIds.map((questionId, index) => {
                       const question = questionById.get(questionId);
@@ -162,7 +162,7 @@ export default function History() {
                           key={questionId}
                           className="flex flex-col items-start gap-2"
                         >
-                          <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-sm font-semibold text-white">
+                          <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[var(--ink-soft)] text-sm font-semibold text-white">
                             {index + 1}
                           </span>
                           <QuestionCard

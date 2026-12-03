@@ -124,11 +124,11 @@ export default function QuestionCard({
                 : {};
 
           const badgeStyle: CSSProperties = isCorrect
-            ? { background: "var(--foret)", color: "#ffffff", borderColor: "var(--foret)" }
+            ? { background: "var(--foret)", color: "var(--accent-ink)", borderColor: "var(--foret)" }
             : isMissed
-              ? { background: "var(--grenat)", color: "#ffffff", borderColor: "var(--grenat)" }
+              ? { background: "var(--grenat)", color: "var(--accent-ink)", borderColor: "var(--grenat)" }
               : isSelected
-                ? { background: "var(--outremer)", color: "#ffffff", borderColor: "var(--outremer)" }
+                ? { background: "var(--outremer)", color: "var(--accent-ink)", borderColor: "var(--outremer)" }
                 : { color: "var(--ink-soft)" };
 
           return (

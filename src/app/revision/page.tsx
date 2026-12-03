@@ -202,8 +202,8 @@ function RevisionContent() {
                 className="switch-track relative w-11 h-6 rounded-full transition-colors"
               >
                 <i
-                  className="absolute top-0.5 left-0.5 block h-5 w-5 rounded-full bg-white transition-transform"
-                  style={{ boxShadow: "0 1px 2px rgba(20,16,8,.3)" }}
+                  className="absolute top-0.5 left-0.5 block h-5 w-5 rounded-full bg-[var(--accent-ink)] transition-transform"
+                  style={{ boxShadow: "0 1px 2px color-mix(in srgb, var(--ink) 30%, transparent)" }}
                 />
               </span>
             </label>
@@ -230,8 +230,8 @@ function RevisionContent() {
                 className="switch-track relative w-11 h-6 rounded-full transition-colors"
               >
                 <i
-                  className="absolute top-0.5 left-0.5 block h-5 w-5 rounded-full bg-white transition-transform"
-                  style={{ boxShadow: "0 1px 2px rgba(20,16,8,.3)" }}
+                  className="absolute top-0.5 left-0.5 block h-5 w-5 rounded-full bg-[var(--accent-ink)] transition-transform"
+                  style={{ boxShadow: "0 1px 2px color-mix(in srgb, var(--ink) 30%, transparent)" }}
                 />
               </span>
             </label>
@@ -260,8 +260,8 @@ function RevisionContent() {
           role="status"
           className={`mb-3 font-semibold ${
             isAnswerCorrect(currentUserAnswer, currentQuestion.answer)
-              ? "text-green-600 dark:text-green-400"
-              : "text-red-600 dark:text-red-400"
+              ? "text-[var(--ok)]"
+              : "text-[var(--ko)]"
           }`}
         >
           {isAnswerCorrect(currentUserAnswer, currentQuestion.answer)

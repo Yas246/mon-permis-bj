@@ -36,13 +36,13 @@ export default function ConfirmDialog({
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-black/50 p-4"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-[color-mix(in_srgb,var(--ink)_50%,transparent)] p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="confirm-dialog-title"
       aria-describedby="confirm-dialog-message"
     >
-      <div className="w-full max-w-md p-6 bg-white rounded-lg shadow-xl dark:bg-gray-800">
+      <div className="w-full max-w-md leaf p-6 rounded-lg shadow-xl">
         <h2
           id="confirm-dialog-title"
           className="mb-2 text-lg font-semibold text-[var(--ink)]"
