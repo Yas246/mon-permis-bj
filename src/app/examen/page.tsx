@@ -12,13 +12,15 @@ import { useExamTimer } from "../../hooks/useExamTimer";
 import { Question } from "../../types/Question";
 import { isAnswerCorrect, pickRandomQuestions } from "../../utils/answers";
 import { ExamSettings, SECONDS_PER_QUESTION } from "../../utils/exam";
-import { saveExamResult } from "../../utils/storage";
+import { getAutoPlay, saveExamResult } from "../../utils/storage";
 
 const typedQuestions = questions as Question[];
 
 export default function Exam() {
   const router = useRouter();
   const [isStarted, setIsStarted] = useState(false);
+  // L'interrupteur « Lecture auto » de la révision pilote aussi l'examen.
+  const [autoPlay] = useState(getAutoPlay);
   const [isFinished, setIsFinished] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
   const [wantsToQuit, setWantsToQuit] = useState(false);
@@ -162,6 +164,8 @@ export default function Exam() {
         userAnswer={userAnswers[currentQuestion.id]}
         onAnswer={handleAnswer}
         timer={hasTimer ? { timeLeft, timeTotal } : undefined}
+        audioSrc={`/audios/q${currentQuestion.id}.mp3`}
+        autoPlay={autoPlay}
       />
 
       <div className="flex flex-col gap-3 mt-6 sm:flex-row sm:justify-between">
