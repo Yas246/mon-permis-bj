@@ -96,7 +96,7 @@ const outPath = path.join(ROOT, "src", "data", "image-match-results.json");
 fs.writeFileSync(outPath, JSON.stringify(results, null, 1), "utf8");
 
 // Résumé : force du meilleur candidat par image.
-const best = Object.entries(results).map(([url, r]) => r.candidats[0]?.distance ?? 64);
+const best = Object.values(results).map((r) => r.candidats[0]?.distance ?? 64);
 const buckets = { "0-4": 0, "5-8": 0, "9-12": 0, "13+": 0 };
 for (const d of best) {
   if (d <= 4) buckets["0-4"] += 1;
