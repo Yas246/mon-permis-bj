@@ -1,0 +1,59 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "PermiX" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e7]:
+          - link "Sommaire" [ref=e8] [cursor=pointer]:
+            - /url: /sommaire
+          - link "Révision" [ref=e9] [cursor=pointer]:
+            - /url: /revision
+          - link "Examen" [ref=e10] [cursor=pointer]:
+            - /url: /examen
+          - link "Historique" [ref=e11] [cursor=pointer]:
+            - /url: /historique
+          - button "Changer de thème clair ou sombre" [ref=e12] [cursor=pointer]
+    - main [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - heading "Mode Révision" [level=1] [ref=e19]
+            - generic [ref=e20]:
+              - generic [ref=e21] [cursor=pointer]:
+                - generic [ref=e22]: Mode entraînement
+                - switch "Mode entraînement" [ref=e23]
+              - generic [ref=e26] [cursor=pointer]:
+                - generic [ref=e27]: Lecture auto
+                - switch "Lecture auto" [checked] [ref=e28]
+          - paragraph [ref=e31]: Question 16 / 759
+        - article [ref=e32]:
+          - generic [aria-hidden] [ref=e33]: Manuel · p. 3
+          - img "Illustration de la question 16" [ref=e35]
+          - generic [ref=e36]:
+            - heading "A la rencontre du panneau \"STOP\" que dois-je faire ?" [level=2] [ref=e37]
+            - button "Écouter la question" [ref=e38] [cursor=pointer]
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - button "A Je cède le passage à droite Votre réponse" [disabled] [ref=e43]:
+                - generic [ref=e44]: A
+                - generic [ref=e45]: Je cède le passage à droite
+                - generic [ref=e46]: Votre réponse
+            - listitem [ref=e47]:
+              - button "B Je cède le passage à droite et à gauche Votre réponse" [disabled] [ref=e48]:
+                - generic [ref=e49]: B
+                - generic [ref=e50]: Je cède le passage à droite et à gauche
+                - generic [ref=e51]: Votre réponse
+            - listitem [ref=e52]:
+              - button "C Je m’arrête avant le panneau et je cède le passage aux usagers venant de ma droite et de ma gauche" [disabled] [ref=e53]:
+                - generic [ref=e54]: C
+                - generic [ref=e55]: Je m’arrête avant le panneau et je cède le passage aux usagers venant de ma droite et de ma gauche
+            - listitem [ref=e56]:
+              - button "D Je m’arrête après le panneau et je cède le passage aux usagers venant de ma gauche et de ma droite Bonne réponse" [disabled] [ref=e57]:
+                - generic [ref=e58]: D
+                - generic [ref=e59]: Je m’arrête après le panneau et je cède le passage aux usagers venant de ma gauche et de ma droite
+                - generic [ref=e60]: Bonne réponse
+        - generic [ref=e61]:
+          - button "Question précédente" [ref=e62] [cursor=pointer]
+          - button "Question suivante" [ref=e63] [cursor=pointer]
+  - alert [ref=e64]

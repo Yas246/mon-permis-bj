@@ -13,6 +13,18 @@ interface NavLink {
 
 const NAV_LINKS: NavLink[] = [
   {
+    href: "/",
+    label: "Accueil",
+    ink: "--ink-soft",
+    icon: "M3 12l9-9 9 9M5 10v10h14V10",
+  },
+  {
+    href: "/apprentissage",
+    label: "Apprentissage",
+    ink: "--foret",
+    icon: "M12 3l9 5-9 5-9-5 9-5zm-9 9l9 5 9-5M3 16l9 5 9-5",
+  },
+  {
     href: "/sommaire",
     label: "Sommaire",
     ink: "--outremer",

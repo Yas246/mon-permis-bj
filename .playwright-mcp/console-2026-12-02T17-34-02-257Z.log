@@ -1,0 +1,13 @@
+[     186ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:3000/revision:1
+[     355ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/. Falling back to browser navigation. TypeError: a[e] is not a function
+    at d (http://localhost:3000/_next/static/chunks/webpack-c226fa8557552080.js:1:151)
+    at a (http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:13040)
+    at http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:19004
+    at http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:19091
+    at t (http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:19294) @ http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:1
+[     376ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/sommaire. Falling back to browser navigation. TypeError: a[e] is not a function
+    at d (http://localhost:3000/_next/static/chunks/webpack-c226fa8557552080.js:1:151)
+    at a (http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:13040)
+    at http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:19004
+    at http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:19091
+    at t (http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:2:19294) @ http://localhost:3000/_next/static/chunks/117-c0711d35bfee9a22.js:1

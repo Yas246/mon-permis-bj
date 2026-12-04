@@ -1,0 +1,407 @@
+[
+  {
+    "id": 123,
+    "question": "Quels sont les panneaux qui mettent fin à ce panneau (B3) ?",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_19_image_1.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_19_image_2.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_19_image_3.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "page": 28,
+    "contextImages": [
+      "/images_extraites/page_19_image_5.png"
+    ]
+  },
+  {
+    "id": 127,
+    "question": "A la vue du panneau A18-1 :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "La circulation est alternée à 150m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "La circulation est alternée sur 150m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Circulation à double sens à 150m",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 29,
+    "contextImages": [
+      "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png"
+    ]
+  },
+  {
+    "id": 130,
+    "question": "Cette signalisation indique :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "une entrée d'agglomération",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "une fin d'interdiction de klaxonner",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "une limitation de vitesse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "une interdiction de klaxonner",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "page": 30,
+    "contextImages": [
+      "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png"
+    ]
+  },
+  {
+    "id": 135,
+    "question": "A la vue du panneau A7-1 je dois rencontrer un passage à niveau équipé de :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "deux barrières à fonctionnement manuel",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "deux demi – barrière à fonctionnement automatique",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "deux demi – barrière à fonctionnement automatique avec feux clignotant",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 31,
+    "contextImages": [
+      "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png"
+    ]
+  },
+  {
+    "id": 160,
+    "question": "Ce panneau indique :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "que le premier virage est à 150m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "plusieurs virages à 500m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "plusieurs virages sur 500m",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "Un ralentissement",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "page": 34,
+    "contextImages": [
+      "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png"
+    ]
+  },
+  {
+    "id": 165,
+    "question": "Les balises qui positionnent un virage sont :",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{6372ACD6-2DA8-44A3-A7FB-F88EFBFD9A61}.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{1B4B9938-3399-487A-9EF5-CE0134A6F606}.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{F9D7F8DE-1B92-4AF1-BC17-530303C297AC}.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{905A45C3-1EC7-40AF-8D5B-4D280057960F}.png"
+      }
+    ],
+    "answer": [
+      "a",
+      "d"
+    ],
+    "page": 34,
+    "contextImages": []
+  },
+  {
+    "id": 183,
+    "question": "La limitation de vitesse :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "commence au panneau",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "commence à 300 mètres",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'étend sur 300 mètres",
+        "image": null
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "page": 38,
+    "contextImages": [
+      "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png"
+    ]
+  },
+  {
+    "id": 345,
+    "question": "Sur cette image Im5 P49, choisissez le panneau manquant parmi les panneaux proposés",
+    "choices": [
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_12.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_13.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_5.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_extraites/page_69_image_6.png"
+      },
+      {
+        "type": "image",
+        "content": "",
+        "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png"
+      }
+    ],
+    "answer": [
+      "e"
+    ],
+    "page": 79,
+    "contextImages": [
+      "/images_extraites/page_69_image_11.jpeg"
+    ]
+  },
+  {
+    "id": 353,
+    "question": "Sur cette image (Im5) que signifie le geste de l'agent N°1 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer rapidement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'arrêter",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/image.png"
+    ]
+  },
+  {
+    "id": 354,
+    "question": "Sur cette image Im 5 que signifie le geste de l'agent N°2 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer rapidement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'arrêter",
+        "image": null
+      }
+    ],
+    "answer": [
+      "b"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/image.png"
+    ]
+  },
+  {
+    "id": 355,
+    "question": "Sur cette image Im 5 que signifie la position de l'agent N°3 ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "passer rapidement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "ralentir",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "s'arrêter",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png"
+    ]
+  },
+  {
+    "id": 356,
+    "question": "A cette intersection Im 6 quel sera l'ordre de passage des véhicules ?",
+    "choices": [
+      {
+        "type": "text",
+        "content": "jaune-rouge-bleu",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "bleu et jaune simultanément puis rouge dès que la chaussée abordée par lui sera libre",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "vert, jaune et rouge, bleu sur l'ordre de l'agent",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c"
+    ],
+    "page": 82,
+    "contextImages": [
+      "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png"
+    ]
+  },
+  {
+    "id": 924,
+    "question": "La pré-signalisation doit être indiquée par :",
+    "choices": [
+      {
+        "type": "text",
+        "content": "les plaques d'immatriculation",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "les feux de croisement",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le signal de détresse",
+        "image": null
+      },
+      {
+        "type": "text",
+        "content": "le triangle de pré-signalisation",
+        "image": null
+      }
+    ],
+    "answer": [
+      "c",
+      "d"
+    ],
+    "page": 137,
+    "contextImages": [
+      "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png"
+    ]
+  }
+]

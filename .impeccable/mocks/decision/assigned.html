@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<meta name="theme-color" content="#f7f3ea">
+<title>PermiX — Révision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16130f;--jaune:#ffd400;--rouge:#d43a2f;--papier:#f7f3ea}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--papier)}
+body{width:390px;height:844px;overflow:hidden;display:flex;flex-direction:column;color:var(--ink);font-family:'Archivo',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,input:focus-visible+*{outline:3px solid var(--rouge);outline-offset:2px}
+/* --- header --- */
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 12px;border-bottom:3px solid var(--ink)}
+.logo{font-family:'Anton',Impact,sans-serif;font-size:26px;line-height:1;letter-spacing:.5px}
+.logo b{background:var(--jaune);padding:1px 5px;margin-left:2px;box-shadow:3px 3px 0 var(--ink)}
+.theme{width:44px;height:44px;display:grid;place-items:center;border:2px solid var(--ink)}
+/* --- compteur façon affiche --- */
+.counter{padding:14px 20px 2px}
+.over{display:block;font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+.num{display:flex;align-items:flex-end;gap:12px;margin-top:4px}
+.big{font-family:'Anton',Impact,sans-serif;font-size:108px;line-height:.9;background:var(--jaune);padding:4px 18px 8px;box-shadow:5px 5px 0 var(--ink)}
+.of{font-family:'Anton',Impact,sans-serif;font-size:30px;line-height:1;padding-bottom:10px}
+/* --- interrupteurs web standard --- */
+.modes{display:flex;justify-content:space-between;align-items:center;margin:16px 20px 0;padding:8px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.switch{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;font-size:13px;font-weight:700}
+.switch input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.switch i{width:42px;height:24px;border:2px solid var(--ink);background:var(--papier);position:relative;transition:background .08s steps(1)}
+.switch i::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;background:var(--ink);transition:transform .08s steps(1)}
+.switch input:checked+i{background:var(--jaune)}
+.switch input:checked+i::after{transform:translateX(18px)}
+/* --- audio --- */
+.listen{display:flex;align-items:center;gap:12px;padding:14px 20px 0}
+.audio{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:var(--jaune);display:grid;place-items:center;box-shadow:3px 3px 0 var(--ink)}
+.audio:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.listen>span{font-size:14px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+/* --- quiz --- */
+.quiz{flex:1;min-height:0;display:flex;flex-direction:column;padding:16px 20px}
+.quiz h1{font-size:19px;font-weight:800;line-height:1.3;letter-spacing:-.2px}
+.quiz ul{list-style:none;display:flex;flex-direction:column;gap:16px;margin:auto 0}
+.choice{position:relative;width:100%;min-height:60px;display:flex;align-items:center;gap:14px;padding:12px 14px;border:2px solid var(--ink);text-align:left;font-size:15px;font-weight:600;line-height:1.35}
+.choice:active{transform:translate(2px,2px)}
+.key{flex:none;width:34px;height:34px;display:grid;place-items:center;font-family:'Anton',Impact,sans-serif;font-size:19px;background:var(--ink);color:var(--papier)}
+.ok{border-width:3px;box-shadow:5px 5px 0 var(--ink);font-weight:700}
+.ok .key{background:var(--jaune);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.stamp{position:absolute;top:-13px;right:12px;transform:rotate(-4deg);padding:3px 9px;font-family:'Anton',Impact,sans-serif;font-size:12px;letter-spacing:1px;text-transform:uppercase;background:var(--jaune);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+/* --- nav basse standard --- */
+nav{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--ink)}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:66px;padding-bottom:10px;margin-top:-3px;border-top:4px solid transparent;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:.7}
+.tab.active{opacity:1;border-top-color:var(--jaune)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo">Permi<b>X</b></div>
+  <button class="theme" type="button" aria-label="Basculer le thème">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <path d="M12 1.4v2M12 20.6v2M1.4 12h2M20.6 12h2M18.1 5.9l1.4-1.4M5.9 5.9 4.5 4.5M18.1 18.1l1.4 1.4M5.9 18.1l-1.4 1.4"/>
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" stroke="none" transform="translate(12 12) scale(.78) translate(-12 -12)"/>
+    </svg>
+  </button>
+</header>
+<section class="counter" aria-label="Progression">
+  <span class="over">Question</span>
+  <div class="num"><span class="big">1</span><span class="of">/ 759</span></div>
+</section>
+<div class="modes">
+  <label class="switch"><span>Mode entraînement</span><input type="checkbox" checked><i></i></label>
+  <label class="switch"><span>Lecture auto</span><input type="checkbox" checked><i></i></label>
+</div>
+<div class="listen">
+  <button class="audio" type="button" aria-label="Écouter la question">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5 6.5 9H3v6h3.5L11 19z" fill="currentColor"/>
+      <path d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4M18.4 6a8.5 8.5 0 0 1 0 12"/>
+    </svg>
+  </button>
+  <span>Écouter</span>
+</div>
+<main class="quiz">
+  <h1>Quelles sont les différentes signalisations routières ?</h1>
+  <ul>
+    <li><button class="choice ok" type="button"><span class="key">A</span>La signalisation verticale, horizontale, lumineuse and les signes des agents<span class="stamp">Bonne réponse</span></button></li>
+    <li><button class="choice" type="button"><span class="key">B</span>Les intersections en X, en Y et en T</button></li>
+    <li><button class="choice" type="button"><span class="key">C</span>Les lignes continues, les lignes discontinues et les lignes mixtes</button></li>
+  </ul>
+</main>
+<nav aria-label="Navigation principale">
+  <button class="tab active" type="button" aria-current="page">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="1.5"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+    <span>Révision</span>
+  </button>
+  <button class="tab" type="button">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="1.5"/><rect x="9" y="2.5" width="6" height="3.5" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+    <span>Examen</span>
+  </button>
+  <button class="tab" type="button">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>
+    <span>Sommaire</span>
+  </button>
+</nav>
+</body>
+</html>

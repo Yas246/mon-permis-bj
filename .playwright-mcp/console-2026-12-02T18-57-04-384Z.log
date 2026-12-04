@@ -1,0 +1,39 @@
+[ 1132023ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/audios/q16.mp3:1
+[ 1135112ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=tzXhcABF5iuaBZYx:1
+[ 1135113ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/sommaire?_rsc=tzXhcABF5iuaBZYx:1
+[ 1135113ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/revision?_rsc=tzXhcABF5iuaBZYx:1
+[ 1135113ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/examen?_rsc=tzXhcABF5iuaBZYx:1
+[ 1135116ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/historique?_rsc=tzXhcABF5iuaBZYx:1
+[ 1139576ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=EyNik6EE7ZwB4xnE:1
+[ 1139576ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/. Falling back to browser navigation. TypeError: Failed to fetch
+    at n (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:1:12846)
+    at C (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52:44711)
+    at async R (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52:42597)
+    at async m (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:31:96341) @ http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52
+[ 1139641ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=tzXhcABF5iuaBZYx:1
+[ 1139644ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/sommaire?_rsc=tzXhcABF5iuaBZYx:1
+[ 1139644ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/revision?_rsc=tzXhcABF5iuaBZYx:1
+[ 1139644ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/examen?_rsc=tzXhcABF5iuaBZYx:1
+[ 1139644ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/historique?_rsc=tzXhcABF5iuaBZYx:1
+[ 1141695ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=EyNik6EE7ZwB4xnE:1
+[ 1141695ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/. Falling back to browser navigation. TypeError: Failed to fetch
+    at n (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:1:12846)
+    at C (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52:44711)
+    at async R (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52:42597)
+    at async m (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:31:96341) @ http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52
+[ 1141833ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=tzXhcABF5iuaBZYx:1
+[ 1141834ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/sommaire?_rsc=tzXhcABF5iuaBZYx:1
+[ 1141836ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/revision?_rsc=tzXhcABF5iuaBZYx:1
+[ 1141837ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/examen?_rsc=tzXhcABF5iuaBZYx:1
+[ 1141838ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/historique?_rsc=tzXhcABF5iuaBZYx:1
+[ 1142040ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=EyNik6EE7ZwB4xnE:1
+[ 1142040ms] [ERROR] Failed to fetch RSC payload for http://localhost:3000/. Falling back to browser navigation. TypeError: Failed to fetch
+    at n (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:1:12846)
+    at C (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52:44711)
+    at async R (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52:42597)
+    at async m (http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:31:96341) @ http://localhost:3000/_next/static/chunks/373-60f4ee50053e931a.js:52
+[ 1142191ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/?_rsc=tzXhcABF5iuaBZYx:1
+[ 1142192ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/sommaire?_rsc=tzXhcABF5iuaBZYx:1
+[ 1142193ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/revision?_rsc=tzXhcABF5iuaBZYx:1
+[ 1142194ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/examen?_rsc=tzXhcABF5iuaBZYx:1
+[ 1142195ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3000/historique?_rsc=tzXhcABF5iuaBZYx:1

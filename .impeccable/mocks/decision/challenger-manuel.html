@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PermiX — Révision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing:border-box; margin:0; }
+:root {
+  --encre:#1d1a14; --feuille:#f4f1e8;
+  --jaune:#e8b820; --orange:#d96326; --teal:#147d74; --ultra:#2843a6;
+}
+html, body { background:var(--encre); }
+body {
+  width:390px; height:844px; overflow:hidden;
+  display:flex; flex-direction:column;
+  color:var(--feuille);
+  font-family:'Archivo',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+button { font:inherit; color:inherit; background:none; border:none; cursor:pointer; }
+
+/* ---- couverture : entête + réglages ---- */
+.top { display:flex; align-items:center; justify-content:space-between; padding:14px 20px 8px; }
+.brand { font-size:20px; font-weight:800; letter-spacing:-.02em; }
+.brand b { color:var(--jaune); }
+.icon-btn { width:44px; height:44px; border:1.5px solid rgba(244,241,232,.3); border-radius:50%; display:grid; place-items:center; }
+.icon-btn svg { width:21px; height:21px; }
+.meta { display:flex; align-items:center; justify-content:space-between; padding:0 20px 12px; }
+.count { display:flex; align-items:baseline; gap:9px; }
+.count span { font-size:10px; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:rgba(244,241,232,.55); }
+.count strong { font-size:14px; font-weight:700; font-variant-numeric:tabular-nums; }
+.toggles { display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
+.sw { display:flex; align-items:center; gap:8px; min-height:34px; font-size:10.5px; font-weight:500; color:rgba(244,241,232,.82); }
+.sw input { position:absolute; opacity:0; width:0; height:0; }
+.sw i { width:38px; height:21px; border-radius:99px; background:rgba(244,241,232,.22); position:relative; transition:.15s; }
+.sw i::after { content:''; position:absolute; top:2.5px; left:2.5px; width:16px; height:16px; border-radius:50%; background:var(--feuille); transition:.15s; }
+.sw input:checked + i { background:var(--jaune); }
+.sw input:checked + i::after { left:19.5px; background:var(--encre); }
+.sw input:focus-visible + i { outline:2px solid var(--feuille); outline-offset:2px; }
+
+/* ---- le manuel : rail d'intercalaires + feuille ---- */
+.page { flex:1; display:flex; flex-direction:column; padding:0 12px; min-height:0; }
+.rail { display:flex; align-items:flex-end; gap:4px; height:54px; }
+.tab { height:44px; flex:1; border-radius:8px 8px 0 0; font-size:9.5px; font-weight:600; white-space:nowrap; overflow:hidden; padding:0 4px; }
+.tab:hover { filter:brightness(1.08); }
+.tab.on { flex:0 0 112px; height:54px; background:var(--jaune); color:var(--encre); font-size:11px; font-weight:800; }
+.t-orange { background:var(--orange); color:var(--encre); }
+.t-teal { background:var(--teal); color:var(--feuille); }
+.t-ultra { background:var(--ultra); color:var(--feuille); }
+.sheet {
+  flex:1; min-height:0; overflow:hidden;
+  background:var(--feuille); color:var(--encre);
+  border-top:3px solid var(--jaune); /* l'onglet courant se prolonge sur la feuille */
+  border-radius:0 12px 12px 12px;
+  padding:24px 20px;
+  box-shadow:5px 7px 0 rgba(244,241,232,.06);
+}
+.audio { display:flex; align-items:center; gap:13px; }
+.disc { width:52px; height:52px; border:2px solid var(--encre); border-radius:50%; display:grid; place-items:center; }
+.disc svg { width:22px; height:22px; }
+.audio em { font-style:normal; font-size:11.5px; font-weight:700; letter-spacing:.15em; text-transform:uppercase; }
+h1 { font-family:'Source Serif 4',Georgia,serif; font-size:26px; line-height:1.38; font-weight:600; letter-spacing:-.01em; margin-top:20px; }
+.choices { margin-top:20px; padding-top:16px; border-top:1px solid rgba(29,26,20,.16); display:flex; flex-direction:column; gap:10px; }
+.choice {
+  display:flex; align-items:flex-start; gap:12px; text-align:left;
+  padding:15px 16px; border-radius:12px; min-height:44px;
+  background:rgba(255,255,255,.5); border:1.5px solid rgba(29,26,20,.24);
+  font-size:15px; line-height:1.45; font-weight:500;
+}
+.choice:hover { background:rgba(255,255,255,.75); }
+.choice .key { flex:none; width:26px; height:26px; margin-top:1px; border-radius:7px; border:1.5px solid rgba(29,26,20,.4); display:grid; place-items:center; font-size:13px; font-weight:700; }
+.good { position:relative; background:#fdfaf1; border:2px solid var(--encre); }
+.good:hover { background:#fdfaf1; }
+.good .key { background:var(--jaune); border-color:var(--encre); }
+.stamp {
+  position:absolute; top:-16px; right:6px; transform:rotate(-3deg);
+  font-size:9.5px; font-weight:800; letter-spacing:.13em; text-transform:uppercase;
+  color:var(--ultra); border:2px solid var(--ultra); border-radius:3px;
+  padding:5px 9px 4px; background:rgba(253,250,241,.7); opacity:.93;
+}
+.stamp::after { content:''; position:absolute; inset:2px; border:1px dashed rgba(40,67,166,.5); border-radius:1px; }
+
+/* ---- nav basse ---- */
+.dock { display:flex; border-top:1px solid rgba(244,241,232,.14); padding:8px 10px 14px; }
+.dock button { flex:1; display:flex; flex-direction:column; align-items:center; gap:4px; padding:9px 0 7px; font-size:10.5px; font-weight:600; letter-spacing:.02em; color:rgba(244,241,232,.48); position:relative; }
+.dock button svg { width:22px; height:22px; }
+.dock .on { color:var(--feuille); }
+.dock .on::before { content:''; position:absolute; top:-9px; left:50%; transform:translateX(-50%); width:30px; height:3px; background:var(--jaune); border-radius:0 0 3px 3px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Permi<b>X</b></div>
+  <button class="icon-btn" aria-label="Changer de thème">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>
+  </button>
+</header>
+<div class="meta">
+  <p class="count"><span>Question</span><strong>1 / 759</strong></p>
+  <div class="toggles">
+    <label class="sw"><input type="checkbox" checked><i></i>Mode entraînement</label>
+    <label class="sw"><input type="checkbox" checked><i></i>Lecture auto</label>
+  </div>
+</div>
+<main class="page">
+  <div class="rail" aria-label="Thèmes du code">
+    <button class="tab on">Signalisation</button>
+    <button class="tab t-orange">Stationnement</button>
+    <button class="tab t-teal">Croisements</button>
+    <button class="tab t-ultra">Vitesse</button>
+  </div>
+  <section class="sheet">
+    <button class="audio">
+      <span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5v5H7l5 4.2V5.3L7 9.5H3.5z" fill="currentColor" stroke="none"/><path d="M15.5 9.2a4.2 4.2 0 010 5.6M18 7a7.4 7.4 0 010 10"/></svg></span>
+      <em>Écouter</em>
+    </button>
+    <h1>Quelles sont les différentes signalisations routières ?</h1>
+    <div class="choices">
+      <button class="choice good">
+        <span class="key">A</span>
+        La signalisation verticale, horizontale, lumineuse et les signes des agents
+        <span class="stamp">Bonne réponse</span>
+      </button>
+      <button class="choice"><span class="key">B</span>Les intersections en X, en Y et en T</button>
+      <button class="choice"><span class="key">C</span>Les lignes continues, les lignes discontinues et les lignes mixtes</button>
+    </div>
+  </section>
+</main>
+<nav class="dock">
+  <button class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5h5.5A2.5 2.5 0 0111 7v13a2.2 2.2 0 00-2.2-2.2H3V4.5z"/><path d="M21 4.5h-5.5A2.5 2.5 0 0013 7v13a2.2 2.2 0 012.2-2.2H21V4.5z"/></svg>Révision</button>
+  <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.5" r="8.2"/><path d="M12 8v4.5l3 2M9.8 2.2h4.4"/></svg>Examen</button>
+  <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4.5 6h15M4.5 12h15M4.5 18h9"/></svg>Sommaire</button>
+</nav>
+</body>
+</html>

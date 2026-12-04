@@ -1,0 +1,39 @@
+[    6386ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:3105/revision?question=5:1
+[    6414ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3105/revision?_rsc=1egku:1
+[    6415ms] [ERROR] Failed to fetch RSC payload for http://localhost:3105/revision. Falling back to browser navigation. TypeError: Failed to fetch
+    at f (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:45433)
+    at http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58959
+    at Object.u [as task] (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:31834)
+    at c.s (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:32539)
+    at c.enqueue (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:31964)
+    at s (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58922)
+    at i (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58462)
+    at a (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:65251)
+    at f (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:75111)
+    at Object.action (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:2:7082) @ http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1
+[    6415ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3105/examen?_rsc=1egku:1
+[    6416ms] [ERROR] Failed to fetch RSC payload for http://localhost:3105/examen. Falling back to browser navigation. TypeError: Failed to fetch
+    at f (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:45433)
+    at http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58959
+    at Object.u [as task] (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:31834)
+    at c.s (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:32539)
+    at c.enqueue (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:31964)
+    at s (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58922)
+    at i (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58462)
+    at a (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:65251)
+    at f (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:75111)
+    at Object.action (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:2:7082) @ http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1
+[    6416ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:3105/historique?_rsc=1egku:1
+[    6416ms] [ERROR] Failed to fetch RSC payload for http://localhost:3105/historique. Falling back to browser navigation. TypeError: Failed to fetch
+    at f (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:45433)
+    at http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58959
+    at Object.u [as task] (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:31834)
+    at c.s (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:32539)
+    at c.enqueue (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:31964)
+    at s (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58922)
+    at i (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:58462)
+    at a (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:65251)
+    at f (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1:75111)
+    at Object.action (http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:2:7082) @ http://localhost:3105/_next/static/chunks/117-c0711d35bfee9a22.js:1
+[    8698ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:3105/:1
+[   19806ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:3105/revision:1
