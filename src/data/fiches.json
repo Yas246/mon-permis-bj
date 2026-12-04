@@ -3,1086 +3,1267 @@
     "code": "A13a",
     "nom": "Endroit fréquenté par les enfants",
     "description": "Signale un endroit fréquenté par des enfants (école, aire de jeux, groupe scolaire) à proximité immédiate de la chaussée. Il invite le conducteur à redoubler de vigilance.",
-    "attitude": "Réduire la vitesse et adapter son allure. Anticiper les comportements imprévisibles des enfants, respecter les passages pour piétons, éviter toute manœuvre brusque ou dépassement dangereux à proximité."
+    "attitude": "Réduire la vitesse et adapter son allure. Anticiper les comportements imprévisibles des enfants, respecter les passages pour piétons, éviter toute manœuvre brusque ou dépassement dangereux à proximité.",
+    "statut": "documente"
   },
   {
     "code": "A1a",
     "nom": "Virage à droite",
     "description": "Signale un virage à droite, souvent à visibilité réduite, sur la route que l'on parcourt. La flèche coudée annonce la direction que prend la chaussée et invite à la prudence.",
-    "attitude": "Ralentir avant d'aborder le virage, pas pendant. Se tenir à droite sans couper la trajectoire et s'abstenir de dépasser tant que la visibilité sur la route opposée n'est pas rétablie."
+    "attitude": "Ralentir avant d'aborder le virage, pas pendant. Se tenir à droite sans couper la trajectoire et s'abstenir de dépasser tant que la visibilité sur la route opposée n'est pas rétablie.",
+    "statut": "complementaire"
   },
   {
     "code": "A1b",
     "nom": "Virage à gauche",
     "description": "Signale un virage à gauche, souvent masqué par le relief ou la végétation. La flèche coudée indique la direction que prend la chaussée.",
-    "attitude": "Réduire la vitesse avant d'entrer dans le virage. Rester bien au centre-droit de sa voie, ne pas couper le virage et éviter tout dépassement à l'approche du coude."
+    "attitude": "Réduire la vitesse avant d'entrer dans le virage. Rester bien au centre-droit de sa voie, ne pas couper le virage et éviter tout dépassement à l'approche du coude.",
+    "statut": "complementaire"
   },
   {
     "code": "A1c",
     "nom": "Succession de virages, le premier à droite",
     "description": "Signale une succession de virages dont le premier est à droite. La chaussée change plusieurs fois de direction sur un court tronçon, avec une visibilité réduite à chaque coude.",
-    "attitude": "Ralentir nettement avant le premier virage et conserver une allure adaptée sur toute la succession. Se tenir à droite et ne pas dépasser tant que la visibilité n'est pas entièrement rétablie."
+    "attitude": "Ralentir nettement avant le premier virage et conserver une allure adaptée sur toute la succession. Se tenir à droite et ne pas dépasser tant que la visibilité n'est pas entièrement rétablie.",
+    "statut": "documente"
   },
   {
     "code": "A1d",
     "nom": "Succession de virages, le premier à gauche",
     "description": "Signale une succession de virages dont le premier est à gauche. La route s'incurve plusieurs fois de suite et chaque coude masque la suite du tracé.",
-    "attitude": "Réduire la vitesse dès le panneau et franchir chaque virage à allure modérée. Rester sur sa droite, ne pas tracer une trajectoire diagonale et s'interdire tout dépassement dans la série de virages."
+    "attitude": "Réduire la vitesse dès le panneau et franchir chaque virage à allure modérée. Rester sur sa droite, ne pas tracer une trajectoire diagonale et s'interdire tout dépassement dans la série de virages.",
+    "statut": "documente"
   },
   {
     "code": "A2a",
     "nom": "Chaussée déformée (cassis ou dos-d'âne)",
     "description": "Signale une chaussée déformée par des creux (cassis) et des bosses (dos-d'âne). Ces déformations perturbent la trajectoire et peuvent faire perdre le contrôle du véhicule ou endommager sa suspension.",
-    "attitude": "Ralentir fortement avant d'aborder la zone déformée. Tenir fermement le volant, franchir les déformations à faible vitesse et éviter de freiner à l'arrivée sur une bosse."
+    "attitude": "Ralentir fortement avant d'aborder la zone déformée. Tenir fermement le volant, franchir les déformations à faible vitesse et éviter de freiner à l'arrivée sur une bosse.",
+    "statut": "complementaire"
   },
   {
     "code": "A2b",
     "nom": "Ralentisseur de type dos-d'âne",
     "description": "Signale un ralentisseur volontaire de type dos-d'âne dressé en travers de la chaussée. Il impose une allure réduite, généralement à l'approche de zones sensibles comme les agglomérations ou les écoles.",
-    "attitude": "Réduire nettement la vitesse avant la bosse et franchir le ralentisseur à petite allure. Tenir le volant fermement et ne reprendre l'allure normale qu'une fois le ralentisseur entièrement franchi."
+    "attitude": "Réduire nettement la vitesse avant la bosse et franchir le ralentisseur à petite allure. Tenir le volant fermement et ne reprendre l'allure normale qu'une fois le ralentisseur entièrement franchi.",
+    "statut": "complementaire"
   },
   {
     "code": "A3",
     "nom": "Chaussée rétrécie des deux côtés",
     "description": "Signale un rétrécissement de la chaussée des deux côtés, par exemple sur un pont étroit ou entre deux obstacles. La largeur disponible devient insuffisante pour un croisement aisé.",
-    "attitude": "Réduire la vitesse et se tenir à droite. Adapter son allure pour croiser en sécurité et céder le passage au véhicule le plus engagé si le rétrécissement ne permet pas le croisement simultané."
+    "attitude": "Réduire la vitesse et se tenir à droite. Adapter son allure pour croiser en sécurité et céder le passage au véhicule le plus engagé si le rétrécissement ne permet pas le croisement simultané.",
+    "statut": "documente"
   },
   {
     "code": "A3a",
     "nom": "Chaussée rétrécie par la droite",
     "description": "Signale un rétrécissement de la chaussée du côté droit, par un accotement non stabilisé, la fin d'un trottoir ou un obstacle. L'espace utilisable diminue sur la droite.",
-    "attitude": "Ralentir et se rabattre prudemment vers le centre de sa voie sans empiéter sur la chaussée adverse. Surveiller les piétons et les cyclistes refoulés par le rétrécissement."
+    "attitude": "Ralentir et se rabattre prudemment vers le centre de sa voie sans empiéter sur la chaussée adverse. Surveiller les piétons et les cyclistes refoulés par le rétrécissement.",
+    "statut": "documente"
   },
   {
     "code": "A3b",
     "nom": "Chaussée rétrécie par la gauche",
     "description": "Signale un rétrécissement de la chaussée du côté gauche. La largeur praticable se réduit du côté gauche de la voie.",
-    "attitude": "Réduire la vitesse et se tenir plus franchement à droite que d'habitude, sans gêner les usagers de sa voie. Rester attentif aux véhicules qui arrivent en face, eux aussi confrontés au rétrécissement."
+    "attitude": "Réduire la vitesse et se tenir plus franchement à droite que d'habitude, sans gêner les usagers de sa voie. Rester attentif aux véhicules qui arrivent en face, eux aussi confrontés au rétrécissement.",
+    "statut": "documente"
   },
   {
     "code": "A4",
     "nom": "Chaussée particulièrement glissante",
     "description": "Signale une chaussée particulièrement glissante en cas de pluie, de gravillons ou de traces d'huile. Les roues peuvent perdre leur adhérence et un freinage brusque peut provoquer un dérapage.",
-    "attitude": "Réduire la vitesse dès l'annonce du panneau et augmenter les distances de sécurité. Bannir les freinages, accélérations et coups de volant brusques, en particulier dans les virages."
+    "attitude": "Réduire la vitesse dès l'annonce du panneau et augmenter les distances de sécurité. Bannir les freinages, accélérations et coups de volant brusques, en particulier dans les virages.",
+    "statut": "complementaire"
   },
   {
     "code": "A6",
     "nom": "Pont mobile",
     "description": "Signale l'approche d'un pont mobile (pont-levis) qui peut être levé pour laisser passer les bateaux. La route se trouve alors interrompue au-dessus de l'eau.",
-    "attitude": "Ralentir et se préparer à s'arrêter devant le signal de fermeture. Respecter impérativement les barrières et les feux, ne jamais s'engager ni dépasser, et attendre la remise en place complète du pont."
+    "attitude": "Ralentir et se préparer à s'arrêter devant le signal de fermeture. Respecter impérativement les barrières et les feux, ne jamais s'engager ni dépasser, et attendre la remise en place complète du pont.",
+    "statut": "documente"
   },
   {
     "code": "A7",
     "nom": "Passage à niveau avec barrières",
     "description": "Signale l'approche d'un passage à niveau muni de barrières ou de demi-barrières. La circulation routière est régulièrement interrompue au passage des trains.",
-    "attitude": "Réduire la vitesse et anticiper un arrêt obligatoire. Ne jamais franchir ni contourner les barrières fermées ou en mouvement, et ne s'engager sur le passage que si la sortie est entièrement dégagée."
+    "attitude": "Réduire la vitesse et anticiper un arrêt obligatoire. Ne jamais franchir ni contourner les barrières fermées ou en mouvement, et ne s'engager sur le passage que si la sortie est entièrement dégagée.",
+    "statut": "documente"
   },
   {
     "code": "A8",
     "nom": "Passage à niveau sans barrière",
     "description": "Signale l'approche d'un passage à niveau dépourvu de barrière : aucune protection matérielle ne bloque la voie lors du passage des trains. Le conducteur doit assurer lui-même la sécurité du franchissement.",
-    "attitude": "Ralentir, observer des deux côtés et ne traverser qu'en certitude qu'aucun train n'arrive. Marquer l'arrêt si un panneau Stop l'impose et ne jamais s'immobiliser ou s'engager si la sortie n'est pas libre."
+    "attitude": "Ralentir, observer des deux côtés et ne traverser qu'en certitude qu'aucun train n'arrive. Marquer l'arrêt si un panneau Stop l'impose et ne jamais s'immobiliser ou s'engager si la sortie n'est pas libre.",
+    "statut": "documente"
   },
   {
     "code": "A9",
     "nom": "Traversée de voie de tramway",
     "description": "Signale une traversée de voie de tramway. Le tramway, guidé sur ses rails, ne peut ni s'écarter ni s'arrêter rapidement et dispose d'une prise au vent qui le rend vulnérable aux manoeuvres imprudentes.",
-    "attitude": "Céder le passage au tramway et ne jamais s'arrêter ou circuler sur les voies. Franchir les rails à angle droit et à faible vitesse, en se méfiant de leur glissance par temps de pluie."
+    "attitude": "Céder le passage au tramway et ne jamais s'arrêter ou circuler sur les voies. Franchir les rails à angle droit et à faible vitesse, en se méfiant de leur glissance par temps de pluie.",
+    "statut": "complementaire"
   },
   {
     "code": "A13b",
     "nom": "Passage pour piétons",
     "description": "Signale l'approche d'un passage pour piétons matérialisé sur la chaussée. Des usagers peuvent s'y engager à tout moment et ils y sont prioritaires.",
-    "attitude": "Réduire la vitesse et se tenir prêt à s'arrêter pour laisser traverser. Ne pas dépasser un véhicule qui ralentit ou s'arrête devant le passage, et ne jamais stationner ou s'arrêter sur celui-ci."
+    "attitude": "Réduire la vitesse et se tenir prêt à s'arrêter pour laisser traverser. Ne pas dépasser un véhicule qui ralentit ou s'arrête devant le passage, et ne jamais stationner ou s'arrêter sur celui-ci.",
+    "statut": "documente"
   },
   {
     "code": "A14",
     "nom": "Autres dangers",
     "description": "Signale un danger dont la nature n'est pas précisée par le pictogramme. Le point d'exclamation impose une vigilance générale, la nature du danger pouvant être indiquée par un panonceau.",
-    "attitude": "Réduire la vitesse, observer attentivement les lieux et lire le panonceau éventuel. Se tenir prêt à réagir à un danger imprévu tant que la zone signalée n'est pas passée."
+    "attitude": "Réduire la vitesse, observer attentivement les lieux et lire le panonceau éventuel. Se tenir prêt à réagir à un danger imprévu tant que la zone signalée n'est pas passée.",
+    "statut": "complementaire"
   },
   {
     "code": "A15a1",
     "nom": "Passage d'animaux domestiques",
     "description": "Signale un endroit où des animaux domestiques, notamment des bovins, traversent ou circulent sur la chaussée. Leur comportement est imprévisible et leur corps est massif.",
-    "attitude": "Réduire la vitesse et être prêt à s'arrêter. Ne pas klaxonner brutalement pour ne pas affoler les animaux, les laisser passer et rester vigilant même après leur franchissement."
+    "attitude": "Réduire la vitesse et être prêt à s'arrêter. Ne pas klaxonner brutalement pour ne pas affoler les animaux, les laisser passer et rester vigilant même après leur franchissement.",
+    "statut": "documente"
   },
   {
     "code": "A15a2",
     "nom": "Passage de troupeaux",
     "description": "Signale une zone de passage de troupeaux, moutons ou chèvres, qui peuvent occuper largement la chaussée. Le croisement peut imposer un arrêt prolongé.",
-    "attitude": "Ralentir très tôt, s'arrêter si nécessaire et laisser passer le troupeau sans le forcer. Suivre les indications du berger, reprendre ensuite la route très lentement et ne pas déranger les animaux."
+    "attitude": "Ralentir très tôt, s'arrêter si nécessaire et laisser passer le troupeau sans le forcer. Suivre les indications du berger, reprendre ensuite la route très lentement et ne pas déranger les animaux.",
+    "statut": "documente"
   },
   {
     "code": "A15b",
     "nom": "Passage d'animaux sauvages",
     "description": "Signale une zone où des animaux sauvages traversent fréquemment la route, surtout à l'aube et au crépuscule. Un animal peut surgir brutalement et être suivi d'autres individus.",
-    "attitude": "Adapter sa vitesse dans la zone signalée et redoubler d'attention. Face à un animal qui surgit, freiner franchement sans dévier brutalement de sa trajectoire et ne pas s'arrêter sur la chaussée."
+    "attitude": "Adapter sa vitesse dans la zone signalée et redoubler d'attention. Face à un animal qui surgit, freiner franchement sans dévier brutalement de sa trajectoire et ne pas s'arrêter sur la chaussée.",
+    "statut": "documente"
   },
   {
     "code": "A15c",
     "nom": "Passage de cavaliers",
     "description": "Signale un endroit où des cavaliers et leurs chevaux empruntent ou traversent la route. Les chevaux peuvent s'affoler au bruit ou à la vitesse des véhicules.",
-    "attitude": "Ralentir et dépasser très largement et très lentement, sans klaxonner ni accélérer brutalement. Attendre que le cavalier ait complètement dégagé la trajectoire et surveiller les réactions du cheval."
+    "attitude": "Ralentir et dépasser très largement et très lentement, sans klaxonner ni accélérer brutalement. Attendre que le cavalier ait complètement dégagé la trajectoire et surveiller les réactions du cheval.",
+    "statut": "documente"
   },
   {
     "code": "A16",
     "nom": "Descente dangereuse",
     "description": "Signale une descente dangereuse dont la pente est chiffrée en pourcentage par le panneau (ici 10 %). La vitesse peut s'emballer et les freins surchauffer sur une longue pente.",
-    "attitude": "Réduire l'allure dès le sommet et engager un rapport inférieur pour profiter du frein moteur. Éviter de rouler sur les freins en continu, ne pas dépasser et conserver ses distances de sécurité."
+    "attitude": "Réduire l'allure dès le sommet et engager un rapport inférieur pour profiter du frein moteur. Éviter de rouler sur les freins en continu, ne pas dépasser et conserver ses distances de sécurité.",
+    "statut": "documente"
   },
   {
     "code": "A17",
     "nom": "Annonce de feux tricolores",
     "description": "Signale l'approche d'une intersection réglée par des feux tricolores. Le feu peut changer de couleur juste au moment où l'on arrive et se trouver masqué par un véhicule.",
-    "attitude": "Réduire la vitesse à l'approche de l'intersection et se préparer à marquer l'arrêt si le feu passe à l'orange. Respecter impérativement le rouge et ne s'engager que lorsque la traversée est sûre."
+    "attitude": "Réduire la vitesse à l'approche de l'intersection et se préparer à marquer l'arrêt si le feu passe à l'orange. Respecter impérativement le rouge et ne s'engager que lorsque la traversée est sûre.",
+    "statut": "complementaire"
   },
   {
     "code": "A18",
     "nom": "Circulation dans les deux sens",
     "description": "Signale l'entrée d'une section de route à circulation dans les deux sens, à la sortie d'une voie à sens unique ou d'une chaussée séparée. Les véhicules arrivent en face, parfois sur une chaussée étroite.",
-    "attitude": "Se tenir strictement à droite et adapter sa vitesse pour croiser en sécurité. Renoncer aux dépassements hasardeux et éviter de couper les virages, car un véhicule peut surgir en sens inverse."
+    "attitude": "Se tenir strictement à droite et adapter sa vitesse pour croiser en sécurité. Renoncer aux dépassements hasardeux et éviter de couper les virages, car un véhicule peut surgir en sens inverse.",
+    "statut": "documente"
   },
   {
     "code": "A19",
     "nom": "Risque de chute de pierres",
     "description": "Signale une zone où des pierres peuvent tomber d'un talus ou d'une falaise, ou encombrer déjà la chaussée. Des débris peuvent apparaître sur la voie sans préavis.",
-    "attitude": "Réduire la vitesse et observer à la fois la chaussée et les flancs rocheux. Éviter de s'arrêter dans la zone, contourner les pierres tombées avec prudence et signaler tout obstacle important."
+    "attitude": "Réduire la vitesse et observer à la fois la chaussée et les flancs rocheux. Éviter de s'arrêter dans la zone, contourner les pierres tombées avec prudence et signaler tout obstacle important.",
+    "statut": "documente"
   },
   {
     "code": "A20",
     "nom": "Débouché sur un quai ou une berge",
     "description": "Signale un débouché sur un quai ou une berge où la chaussée se termine au-dessus de l'eau. Le risque de chute dans l'eau est réel, surtout de nuit ou par mauvaise visibilité.",
-    "attitude": "Réduire fortement la vitesse et suivre impérativement la direction de la chaussée. Ne pas dépasser, garder ses distances et redoubler de prudence la nuit ou par temps de pluie."
+    "attitude": "Réduire fortement la vitesse et suivre impérativement la direction de la chaussée. Ne pas dépasser, garder ses distances et redoubler de prudence la nuit ou par temps de pluie.",
+    "statut": "documente"
   },
   {
     "code": "A21",
     "nom": "Débouché de cyclistes",
     "description": "Signale un endroit où des cyclistes débouchent sur la chaussée depuis la droite ou la gauche, depuis des pistes ou des chemins. Ils sont peu visibles et très vulnérables.",
-    "attitude": "Réduire la vitesse et surveiller attentivement les débouchés latéraux. Céder le passage aux cyclistes déjà engagés, augmenter les distances et ne jamais leur couper la route."
+    "attitude": "Réduire la vitesse et surveiller attentivement les débouchés latéraux. Céder le passage aux cyclistes déjà engagés, augmenter les distances et ne jamais leur couper la route.",
+    "statut": "documente"
   },
   {
     "code": "A23",
     "nom": "Traversée d'une aire de danger aérien",
     "description": "Signale la traversée d'une aire de danger aérien à proximité d'un aérodrome : des avions peuvent voler à basse altitude ou franchir la route. Le bruit soudain d'un appareil peut surprendre le conducteur.",
-    "attitude": "Rester vigilant et éviter toute manœuvre brusque au passage d'un appareil. Ne pas s'arrêter sur la chaussée et conserver une allure adaptée dans la zone."
+    "attitude": "Rester vigilant et éviter toute manœuvre brusque au passage d'un appareil. Ne pas s'arrêter sur la chaussée et conserver une allure adaptée dans la zone.",
+    "statut": "complementaire"
   },
   {
     "code": "A24",
     "nom": "Vent latéral",
     "description": "Signale une zone exposée au vent latéral, souvent sur un pont, à la sortie d'un tunnel ou dans une plaine dégagée. Les rafales peuvent déporter le véhicule, surtout les deux-roues et les véhicules hauts.",
-    "attitude": "Réduire la vitesse et tenir fermement le volant. Anticiper les rafales au débouché des zones abritées, laisser de la marge avec les deux-roues et rectifier la trajectoire avec douceur après une poussée de vent."
+    "attitude": "Réduire la vitesse et tenir fermement le volant. Anticiper les rafales au débouché des zones abritées, laisser de la marge avec les deux-roues et rectifier la trajectoire avec douceur après une poussée de vent.",
+    "statut": "complementaire"
   },
   {
     "code": "AB1",
     "nom": "Priorité à droite",
     "description": "Signale une intersection régie par la règle de la priorité à droite : il faut céder le passage aux véhicules débouchant de la ou des routes situées à sa droite. La croix noire symbolise le carrefour à venir.",
-    "attitude": "Ralentir à l'approche du carrefour et céder le passage aux véhicules venant de la droite. Contrôler aussi la gauche avant de s'engager et ne jamais imposer sa priorité."
+    "attitude": "Ralentir à l'approche du carrefour et céder le passage aux véhicules venant de la droite. Contrôler aussi la gauche avant de s'engager et ne jamais imposer sa priorité.",
+    "statut": "documente"
   },
   {
     "code": "AB2",
     "nom": "Priorité ponctuelle",
     "description": "Signale la prochaine intersection avec une route dont les usagers doivent céder le passage : le conducteur est prioritaire de façon ponctuelle. La branche épaisse de la flèche représente la route suivie.",
-    "attitude": "Garder une allure maîtrisée à l'approche du carrefour et surveiller les routes affluentes. Ne pas imposer sa priorité : un usager peut s'engager sans avoir observé la cession de passage."
+    "attitude": "Garder une allure maîtrisée à l'approche du carrefour et surveiller les routes affluentes. Ne pas imposer sa priorité : un usager peut s'engager sans avoir observé la cession de passage.",
+    "statut": "documente"
   },
   {
     "code": "AB3a",
     "nom": "Cédez le passage à l'intersection",
     "description": "Indique, à l'intersection même, l'obligation de céder le passage aux usagers de la ou des routes abordées. L'arrêt n'est obligatoire que lorsqu'un usager circule sur la route prioritaire.",
-    "attitude": "Ralentir et observer la route abordée avant de s'engager. Marquer l'arrêt si nécessaire pour bien voir et venir, laisser passer tout usager prioritaire et ne jamais forcer la priorité."
+    "attitude": "Ralentir et observer la route abordée avant de s'engager. Marquer l'arrêt si nécessaire pour bien voir et venir, laisser passer tout usager prioritaire et ne jamais forcer la priorité.",
+    "statut": "documente"
   },
   {
     "code": "AB3b",
     "nom": "Cédez le passage, signal avancé",
     "description": "Annonce, à la distance indiquée par le panonceau (150 m), une intersection où il faudra céder le passage. C'est le signal avancé du panneau cédez le passage AB3a.",
-    "attitude": "Utiliser la distance annoncée pour ralentir progressivement et choisir sa place sur la chaussée. À l'intersection, appliquer la règle du cédez le passage avant de s'engager."
+    "attitude": "Utiliser la distance annoncée pour ralentir progressivement et choisir sa place sur la chaussée. À l'intersection, appliquer la règle du cédez le passage avant de s'engager.",
+    "statut": "complementaire"
   },
   {
     "code": "AB4",
     "nom": "Arrêt obligatoire (STOP)",
     "description": "Oblige à marquer un arrêt complet et absolu à l'intersection, même si aucune circulation n'est en vue. Son octogone rouge à bord blanc le rend unique et immédiatement reconnaissable.",
-    "attitude": "S'arrêter impérativement à la ligne d'arrêt, ou à défaut au niveau du panneau. Reprendre la circulation seulement après avoir vérifié la droite, la gauche puis de nouveau la droite, en cédant le passage à tous les usagers."
+    "attitude": "S'arrêter impérativement à la ligne d'arrêt, ou à défaut au niveau du panneau. Reprendre la circulation seulement après avoir vérifié la droite, la gauche puis de nouveau la droite, en cédant le passage à tous les usagers.",
+    "statut": "documente"
   },
   {
     "code": "AB5",
     "nom": "Arrêt obligatoire, signal avancé",
     "description": "Annonce, à la distance indiquée par le panonceau (150 m), une intersection où un arrêt obligatoire sera exigé. C'est le signal avancé du panneau STOP AB4.",
-    "attitude": "Se préparer à l'arrêt complet sur la distance annoncée : ralentir, bien occuper sa voie et observer l'intersection. Au panneau STOP, marquer l'arrêt absolu avant de s'engager."
+    "attitude": "Se préparer à l'arrêt complet sur la distance annoncée : ralentir, bien occuper sa voie et observer l'intersection. Au panneau STOP, marquer l'arrêt absolu avant de s'engager.",
+    "statut": "complementaire"
   },
   {
     "code": "AB6",
     "nom": "Route prioritaire",
     "description": "Indique que la route sur laquelle on circule est prioritaire : aux carrefours, les usagers des routes croisées doivent céder le passage. Ce régime s'applique jusqu'à l'annonce de sa fin.",
-    "attitude": "Circuler avec confiance mais sans excès de vitesse aux carrefours. Vérifier que les usagers des routes affluentes s'arrêtent effectivement et adapter son allure en conséquence."
+    "attitude": "Circuler avec confiance mais sans excès de vitesse aux carrefours. Vérifier que les usagers des routes affluentes s'arrêtent effectivement et adapter son allure en conséquence.",
+    "statut": "documente"
   },
   {
     "code": "AB7",
     "nom": "Fin de route prioritaire",
     "description": "Signale la fin du caractère prioritaire de la route : aux prochains carrefours non réglementés, la règle de la priorité à droite redevient applicable. Le losange barré d'une traverse noire marque ce changement.",
-    "attitude": "Redoubler de vigilance aux intersections suivantes et appliquer de nouveau la priorité à droite. Adapter sa vitesse pour céder le passage aux véhicules débouchant de la droite."
+    "attitude": "Redoubler de vigilance aux intersections suivantes et appliquer de nouveau la priorité à droite. Adapter sa vitesse pour céder le passage aux véhicules débouchant de la droite.",
+    "statut": "documente"
   },
   {
     "code": "AB25",
     "nom": "Carrefour à sens giratoire",
     "description": "Annonce un carrefour organisé en giratoire : la circulation y est continue dans le sens indiqué par les flèches et l'entrée est soumise à la règle du cédez le passage. Les usagers déjà engagés sur l'anneau sont prioritaires.",
-    "attitude": "Ralentir avant l'entrée et céder le passage aux véhicules circulant dans le giratoire. S'engager seulement si la place est libre, rester à faible allure sur l'anneau et signaler sa sortie avec l'indicateur de direction."
+    "attitude": "Ralentir avant l'entrée et céder le passage aux véhicules circulant dans le giratoire. S'engager seulement si la place est libre, rester à faible allure sur l'anneau et signaler sa sortie avec l'indicateur de direction.",
+    "statut": "documente"
   },
   {
     "code": "C1a",
     "nom": "Lieu aménagé pour le stationnement",
     "description": "Indique un emplacement aménagé où le stationnement est autorisé, hors de la chaussée ou dans des places délimitées par un marquage. La possibilité de stationner s'applique à partir du lieu signalé par le panneau.",
-    "attitude": "Garer son véhicule uniquement dans les emplacements prévus et respecter le marquage au sol. Effectuer la manoeuvre sans gêner la circulation ni les autres usagers."
+    "attitude": "Garer son véhicule uniquement dans les emplacements prévus et respecter le marquage au sol. Effectuer la manoeuvre sans gêner la circulation ni les autres usagers.",
+    "statut": "complementaire"
   },
   {
     "code": "C1b",
     "nom": "Stationnement gratuit à durée limitée",
     "description": "Indique un lieu de stationnement gratuit dont la durée est limitée et contrôlée par disque réglementaire. La limitation s'applique dès que le véhicule est arrêté sur l'emplacement signalé.",
-    "attitude": "Régler le disque de stationnement à l'heure d'arrivée et le placer en évidence derrière le pare-brise. Respecter la durée autorisée et déplacer son véhicule à son terme."
+    "attitude": "Régler le disque de stationnement à l'heure d'arrivée et le placer en évidence derrière le pare-brise. Respecter la durée autorisée et déplacer son véhicule à son terme.",
+    "statut": "complementaire"
   },
   {
     "code": "C1c",
     "nom": "Stationnement payant",
     "description": "Indique un lieu de stationnement aménagé où le stationnement est soumis à une redevance auprès d'un horodateur ou d'un distributeur. Le paiement est dû pendant toute la durée d'occupation de la place.",
-    "attitude": "Acquitter le stationnement avant de quitter le véhicule et placer le ticket visible derrière le pare-brise. Vérifier la durée payée et libérer la place à son échéance."
+    "attitude": "Acquitter le stationnement avant de quitter le véhicule et placer le ticket visible derrière le pare-brise. Vérifier la durée payée et libérer la place à son échéance.",
+    "statut": "complementaire"
   },
   {
     "code": "C3",
     "nom": "Risque d'incendie",
     "description": "Signale un secteur exposé au risque d'incendie où toute flamme, feu ou étincelle est dangereuse. L'avertissement concerne la zone abordée à partir du panneau.",
-    "attitude": "Ne jamais jeter de mégots ni allumer de feu dans la zone signalée. Éviter toute opération générant des étincelles et signaler immédiatement tout départ de feu."
+    "attitude": "Ne jamais jeter de mégots ni allumer de feu dans la zone signalée. Éviter toute opération générant des étincelles et signaler immédiatement tout départ de feu.",
+    "statut": "complementaire"
   },
   {
     "code": "C4a_30",
     "nom": "Vitesse conseillée à 30 km/h",
     "description": "Indique l'allure à laquelle il est conseillé de circuler, ici 30 km/h, lorsque les circonstances le permettent : cette valeur ne constitue pas une obligation. Le conseil s'applique à partir du panneau jusqu'au prochain changement ou au panneau de fin.",
-    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées."
+    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées.",
+    "statut": "complementaire"
   },
   {
     "code": "C4a_60",
     "nom": "Vitesse conseillée à 60 km/h",
     "description": "Indique l'allure à laquelle il est conseillé de circuler, ici 60 km/h, lorsque les circonstances le permettent : cette valeur ne constitue pas une obligation. Le conseil s'applique à partir du panneau jusqu'au prochain changement ou au panneau de fin.",
-    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées."
+    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées.",
+    "statut": "complementaire"
   },
   {
     "code": "C4a_70",
     "nom": "Vitesse conseillée à 70 km/h",
     "description": "Indique l'allure à laquelle il est conseillé de circuler, ici 70 km/h, lorsque les circonstances le permettent : cette valeur ne constitue pas une obligation. Le conseil s'applique à partir du panneau jusqu'au prochain changement ou au panneau de fin.",
-    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées."
+    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées.",
+    "statut": "complementaire"
   },
   {
     "code": "C5",
     "nom": "Station de taxis",
     "description": "Indique une station où l'arrêt et le stationnement sont réservés aux taxis en service, sur l'étendue signalée par le marquage au sol. La réservation s'applique en permanence sur la zone matérialisée.",
-    "attitude": "Ne jamais s'arrêter ni stationner sur l'emplacement réservé aux taxis. Libérer immédiatement la place si son véhicule s'y trouve."
+    "attitude": "Ne jamais s'arrêter ni stationner sur l'emplacement réservé aux taxis. Libérer immédiatement la place si son véhicule s'y trouve.",
+    "statut": "complementaire"
   },
   {
     "code": "C6",
     "nom": "Arrêt d'autobus",
     "description": "Indique un arrêt d'autobus : l'arrêt et le stationnement des autres véhicules y sont interdits sur l'étendue signalée par le marquage. L'interdiction vaut tant que la zone de l'arrêt est matérialisée.",
-    "attitude": "Ne pas s'arrêter ni stationner sur la zone de l'arrêt, même quelques instants. Ralentir et surveiller les piétons qui montent ou descendent de l'autobus."
+    "attitude": "Ne pas s'arrêter ni stationner sur la zone de l'arrêt, même quelques instants. Ralentir et surveiller les piétons qui montent ou descendent de l'autobus.",
+    "statut": "complementaire"
   },
   {
     "code": "C8",
     "nom": "Emplacement d'arrêt d'urgence",
     "description": "Indique un aménagement ponctuel de l'accotement réservé aux arrêts d'urgence, annoncé par le panneau. La réservation s'applique à l'emplacement signalé, à partir de son entrée.",
-    "attitude": "Réserver cet emplacement aux arrêts d'urgence réels et ne jamais y stationner pour se reposer. En cas de panne, y immobiliser son véhicule hors de la chaussée et sécuriser les lieux."
+    "attitude": "Réserver cet emplacement aux arrêts d'urgence réels et ne jamais y stationner pour se reposer. En cas de panne, y immobiliser son véhicule hors de la chaussée et sécuriser les lieux.",
+    "statut": "complementaire"
   },
   {
     "code": "C12",
     "nom": "Circulation à sens unique",
     "description": "Indique que la chaussée est réservée à la circulation dans un seul sens, celui de la flèche. La règle s'applique sur toute la section jusqu'à une signalisation contraire.",
-    "attitude": "Circuler uniquement dans le sens indiqué par la flèche. Ne jamais emprunter la rue en sens inverse, même sur une courte distance."
+    "attitude": "Circuler uniquement dans le sens indiqué par la flèche. Ne jamais emprunter la rue en sens inverse, même sur une courte distance.",
+    "statut": "documente"
   },
   {
     "code": "C13a",
     "nom": "Impasse",
     "description": "Signale une voie sans issue pour les véhicules : la route se termine au lieu signalé, sans débouché. L'annonce s'applique à partir de ce panneau.",
-    "attitude": "Ne pas s'engager si l'on n'a pas à desservir cette voie. Prévoir le demi-tour en un point adapté sans gêner les riverains."
+    "attitude": "Ne pas s'engager si l'on n'a pas à desservir cette voie. Prévoir le demi-tour en un point adapté sans gêner les riverains.",
+    "statut": "documente"
   },
   {
     "code": "C13b",
     "nom": "Présignalisation d'une impasse",
     "description": "Annonce une voie sans issue sur la branche indiquée par le pictogramme. L'impasse sera confirmée plus loin par le panneau implanté à son entrée.",
-    "attitude": "Éviter de s'engager dans la branche signalée si ce n'est pas la destination recherchée. Adapter son allure pour manœuvrer ou faire demi-tour en sécurité."
+    "attitude": "Éviter de s'engager dans la branche signalée si ce n'est pas la destination recherchée. Adapter son allure pour manœuvrer ou faire demi-tour en sécurité.",
+    "statut": "documente"
   },
   {
     "code": "C13c",
     "nom": "Impasse avec issue pour les piétons",
     "description": "Signale une voie sans issue pour les véhicules qui conserve une sortie praticable à pied pour les piétons. La signalisation s'applique à la voie abordée à partir de son implantation.",
-    "attitude": "Circuler au pas jusqu'au fond de la voie et surveiller les piétons qui utilisent l'issue. Ne jamais obstruer la sortie réservée aux piétons."
+    "attitude": "Circuler au pas jusqu'au fond de la voie et surveiller les piétons qui utilisent l'issue. Ne jamais obstruer la sortie réservée aux piétons.",
+    "statut": "documente"
   },
   {
     "code": "C13d",
     "nom": "Impasse avec issue pour les piétons et les cyclistes",
     "description": "Signale une voie sans issue pour les véhicules motorisés, qui conserve une sortie réservée aux piétons et aux cyclistes. L'annonce s'applique à partir de l'entrée de la voie signalée.",
-    "attitude": "Laisser libre en permanence l'issue aménagée pour les piétons et les cycles. Manœuvrer avec prudence en comptant sur le passage de cyclistes au débouché."
+    "attitude": "Laisser libre en permanence l'issue aménagée pour les piétons et les cycles. Manœuvrer avec prudence en comptant sur le passage de cyclistes au débouché.",
+    "statut": "documente"
   },
   {
     "code": "C18",
     "nom": "Priorité par rapport à la circulation venant en sens inverse",
     "description": "Indique que, sur une section étroite, on dispose de la priorité sur les véhicules venant en sens inverse, qui doivent attendre. La règle s'applique sur toute la section où le croisement est difficile, à partir du panneau.",
-    "attitude": "Franchir la section étroite d'un pas ferme en conservant une allure adaptée. Surveiller néanmoins l'usager d'en face, qui doit s'arrêter et céder le passage."
+    "attitude": "Franchir la section étroite d'un pas ferme en conservant une allure adaptée. Surveiller néanmoins l'usager d'en face, qui doit s'arrêter et céder le passage.",
+    "statut": "complementaire"
   },
   {
     "code": "C20a",
     "nom": "Passage pour piétons",
     "description": "Indique l'emplacement d'un passage réservé à la traversée des piétons, matérialisé par un marquage sur la chaussée. Le passage commence à partir du lieu signalé par le panneau.",
-    "attitude": "Ralentir à l'approche et s'arrêter dès qu'un piéton s'engage sur le passage. Ne pas stationner sur le passage ni masquer la visibilité des autres usagers."
+    "attitude": "Ralentir à l'approche et s'arrêter dès qu'un piéton s'engage sur le passage. Ne pas stationner sur le passage ni masquer la visibilité des autres usagers.",
+    "statut": "complementaire"
   },
   {
     "code": "C26a",
     "nom": "Voie de détresse à droite",
     "description": "Annonce une voie de détresse aménagée à droite, destinée à arrêter les véhicules dont le freinage est défaillant dans une descente. Le panneau est implanté à l'approche de la rampe de détresse.",
-    "attitude": "Repérer la sortie dès l'annonce et la laisser libre en permanence. En cas de freinage défaillant, s'y engager sans hésiter en rétrogradant et en freinant."
+    "attitude": "Repérer la sortie dès l'annonce et la laisser libre en permanence. En cas de freinage défaillant, s'y engager sans hésiter en rétrogradant et en freinant.",
+    "statut": "complementaire"
   },
   {
     "code": "C26b",
     "nom": "Voie de détresse à gauche",
     "description": "Annonce une voie de détresse aménagée à gauche pour arrêter un véhicule dont les freins sont défaillants en descente. Le panneau est implanté à l'approche de la rampe de détresse.",
-    "attitude": "Mémoriser la position de la rampe dès l'annonce et ne jamais y stationner. En cas d'urgence, s'y engager franchement en évitant les balisages latéraux."
+    "attitude": "Mémoriser la position de la rampe dès l'annonce et ne jamais y stationner. En cas d'urgence, s'y engager franchement en évitant les balisages latéraux.",
+    "statut": "complementaire"
   },
   {
     "code": "C27",
     "nom": "Surélévation de chaussée",
     "description": "Indique une section de chaussée surélevée en forme de plateau, qui impose de réduire l'allure. La surélévation s'applique à partir de l'aménagement signalé par le panneau.",
-    "attitude": "Réduire la vitesse avant d'aborder la surélévation et la franchir au pas. Surveiller les piétons qui traversent à hauteur du plateau."
+    "attitude": "Réduire la vitesse avant d'aborder la surélévation et la franchir au pas. Surveiller les piétons qui traversent à hauteur du plateau.",
+    "statut": "complementaire"
   },
   {
     "code": "C29a",
     "nom": "Présignalisation d'un créneau de dépassement",
     "description": "Annonce une section à chaussées séparées ou un créneau de dépassement : le nombre de flèches dans chaque sens indique les voies affectées à chaque direction. L'annonce est valable à l'approche de la section.",
-    "attitude": "Choisir la voie correspondant à son itinéraire dès l'entrée dans la section. Ne dépasser que si la visibilité et la configuration des voies le permettent."
+    "attitude": "Choisir la voie correspondant à son itinéraire dès l'entrée dans la section. Ne dépasser que si la visibilité et la configuration des voies le permettent.",
+    "statut": "complementaire"
   },
   {
     "code": "C29b",
     "nom": "Créneau de dépassement à trois voies, deux dans un sens",
     "description": "Indique une section à trois voies où deux voies sont affectées au sens du panneau et une seule voie au sens inverse. L'affectation s'applique sur toute la longueur du créneau.",
-    "attitude": "Utiliser la voie de gauche uniquement pour dépasser puis se rabattre dès que possible. Surveiller la voie opposée, dont les usagers ne peuvent pas dépasser."
+    "attitude": "Utiliser la voie de gauche uniquement pour dépasser puis se rabattre dès que possible. Surveiller la voie opposée, dont les usagers ne peuvent pas dépasser.",
+    "statut": "complementaire"
   },
   {
     "code": "C29c",
     "nom": "Créneau de dépassement à trois voies, une voie dans un sens",
     "description": "Indique une section à trois voies où une seule voie est affectée au sens du panneau et deux voies au sens inverse. L'affectation s'applique sur toute la longueur de la section.",
-    "attitude": "Rester sur la voie de droite de son sens et renoncer au dépassement. Laisser aux usagers d'en face l'usage des deux voies qui leur sont affectées."
+    "attitude": "Rester sur la voie de droite de son sens et renoncer au dépassement. Laisser aux usagers d'en face l'usage des deux voies qui leur sont affectées.",
+    "statut": "complementaire"
   },
   {
     "code": "C30",
     "nom": "Fin d'un créneau de dépassement à trois voies",
     "description": "Annonce la fin de la section à trois voies : la voie supplémentaire se termine et chaque sens retrouve une voie unique. La fin s'applique à partir du panneau.",
-    "attitude": "Se rabattre à temps sur la voie qui continue sans forcer le passage. Adapter son allure au flux des véhicules qui fusionnent."
+    "attitude": "Se rabattre à temps sur la voie qui continue sans forcer le passage. Adapter son allure au flux des véhicules qui fusionnent.",
+    "statut": "complementaire"
   },
   {
     "code": "C50",
     "nom": "Indications diverses",
     "description": "Panneau à inscription utilisé pour porter une indication utile ne correspondant à aucun panneau type, par exemple « Arrêt autorisé sur trottoir ». L'indication s'applique au lieu ou à la section signalée.",
-    "attitude": "Lire l'inscription et adapter immédiatement son comportement. Vérifier que l'indication concerne bien son véhicule avant d'agir."
+    "attitude": "Lire l'inscription et adapter immédiatement son comportement. Vérifier que l'indication concerne bien son véhicule avant d'agir.",
+    "statut": "complementaire"
   },
   {
     "code": "C51a",
     "nom": "Section à vitesse régulée",
     "description": "Annonce le début d'une section sur laquelle la vitesse est contrôlée et régulée, notamment par contrôle de la vitesse moyenne. La régulation s'applique depuis l'entrée de la section signalée.",
-    "attitude": "Adopter immédiatement l'allure prescrite et la maintenir sur toute la section. Ne jamais freiner au dernier moment pour échapper au contrôle."
+    "attitude": "Adopter immédiatement l'allure prescrite et la maintenir sur toute la section. Ne jamais freiner au dernier moment pour échapper au contrôle.",
+    "statut": "complementaire"
   },
   {
     "code": "C51b",
     "nom": "Fin de section à vitesse régulée",
     "description": "Signale la fin de la section à vitesse régulée annoncée en amont. Le contrôle cesse à partir de ce panneau.",
-    "attitude": "Ne pas accélérer brutalement à la sortie de la section. Rester maître de sa vitesse et vérifier la nouvelle limitation applicable."
+    "attitude": "Ne pas accélérer brutalement à la sortie de la section. Rester maître de sa vitesse et vérifier la nouvelle limitation applicable.",
+    "statut": "complementaire"
   },
   {
     "code": "C62",
     "nom": "Borne de retrait du ticket de péage",
     "description": "Annonce à distance la borne où le ticket de péage doit être retiré avant de franchir le poste. L'annonce est valable à l'approche de la gare de péage.",
-    "attitude": "Ralentir à l'approche de la borne et prendre le ticket sans manoeuvrer. Conserver le ticket jusqu'au paiement à la sortie."
+    "attitude": "Ralentir à l'approche de la borne et prendre le ticket sans manoeuvrer. Conserver le ticket jusqu'au paiement à la sortie.",
+    "statut": "complementaire"
   },
   {
     "code": "C64a",
     "nom": "Paiement du péage auprès d'un péagiste",
     "description": "Indique une voie de péage où le paiement s'effectue auprès d'un agent, en espèces ou par carte. Le paiement s'applique sur la voie signalée, au passage du poste.",
-    "attitude": "S'arrêter à hauteur du péagiste et régler le péage sans hâte. Préparer sa monnaie à l'avance pour ne pas retenir la file."
+    "attitude": "S'arrêter à hauteur du péagiste et régler le péage sans hâte. Préparer sa monnaie à l'avance pour ne pas retenir la file.",
+    "statut": "complementaire"
   },
   {
     "code": "C64b",
     "nom": "Paiement automatique par carte bancaire",
     "description": "Indique une voie de péage équipée d'un automate recevant la carte bancaire ou une accréditive, sans intervention d'un agent. Le paiement s'effectue sur la voie signalée, au passage du poste.",
-    "attitude": "S'arrêter au distributeur, insérer la carte et attendre la validation. Ne pas redémarrer avant l'ouverture de la barrière."
+    "attitude": "S'arrêter au distributeur, insérer la carte et attendre la validation. Ne pas redémarrer avant l'ouverture de la barrière.",
+    "statut": "complementaire"
   },
   {
     "code": "C107",
     "nom": "Route à accès réglementé",
     "description": "Annonce le début d'une route réservée à la circulation automobile, soumise aux mêmes règles qu'une autoroute, avec une vitesse maximale de 110 km/h sauf indication contraire. Ces règles s'appliquent à partir de ce panneau jusqu'au panneau de fin.",
-    "attitude": "Vérifier que son véhicule est autorisé à s'engager et respecter la vitesse maximale de 110 km/h. Circuler sur la voie de droite hors dépassement et ne jamais s'arrêter sur la chaussée."
+    "attitude": "Vérifier que son véhicule est autorisé à s'engager et respecter la vitesse maximale de 110 km/h. Circuler sur la voie de droite hors dépassement et ne jamais s'arrêter sur la chaussée.",
+    "statut": "complementaire"
   },
   {
     "code": "C111",
     "nom": "Entrée d'un tunnel",
     "description": "Indique l'entrée d'un tunnel où le demi-tour, l'arrêt et le stationnement sont interdits hors emplacements d'arrêt d'urgence, et où l'allumage des feux de croisement est obligatoire. Ces prescriptions s'appliquent depuis l'entrée jusqu'à la sortie du tunnel.",
-    "attitude": "Allumer les feux de croisement avant de s'engager et respecter les distances de sécurité. En cas d'incident, poursuivre jusqu'à un arrêt d'urgence ou jusqu'à la sortie."
+    "attitude": "Allumer les feux de croisement avant de s'engager et respecter les distances de sécurité. En cas d'incident, poursuivre jusqu'à un arrêt d'urgence ou jusqu'à la sortie.",
+    "statut": "complementaire"
   },
   {
     "code": "C112",
     "nom": "Sortie de tunnel",
     "description": "Signale la sortie du tunnel et la fin des prescriptions qui l'accompagnent : feux de croisement obligatoires, interdictions d'arrêt, de stationnement et de demi-tour. La fin s'applique à partir de ce panneau.",
-    "attitude": "Adapter sa vision au changement de luminosité en sortant. Reprendre un comportement normal en restant attentif aux usagers qui se réorganisent."
+    "attitude": "Adapter sa vision au changement de luminosité en sortant. Reprendre un comportement normal en restant attentif aux usagers qui se réorganisent.",
+    "statut": "complementaire"
   },
   {
     "code": "C113",
     "nom": "Piste ou bande cyclable conseillée",
     "description": "Indique une piste ou une bande cyclable conseillée aux cycles et réservée à ces véhicules : les piétons et les autres véhicules n'ont pas le droit de l'emprunter ni de s'y arrêter. La règle s'applique sur toute la longueur de l'aménagement.",
-    "attitude": "Cycliste : emprunter la piste conseillée et y circuler avec prudence. Automobiliste : ne jamais s'y engager ni y stationner, même pour déposer un passager."
+    "attitude": "Cycliste : emprunter la piste conseillée et y circuler avec prudence. Automobiliste : ne jamais s'y engager ni y stationner, même pour déposer un passager.",
+    "statut": "complementaire"
   },
   {
     "code": "C115",
     "nom": "Voie verte",
     "description": "Indique une voie réservée à la circulation des piétons et des véhicules non motorisés. La réservation s'applique sur toute la section signalée.",
-    "attitude": "Ne jamais y engager un véhicule motorisé ni y stationner. Cycliste : adapter l'allure et céder le passage aux piétons."
+    "attitude": "Ne jamais y engager un véhicule motorisé ni y stationner. Cycliste : adapter l'allure et céder le passage aux piétons.",
+    "statut": "complementaire"
   },
   {
     "code": "C207",
     "nom": "Début d'une section d'autoroute",
     "description": "Annonce le début d'une autoroute : la circulation y est réservée aux véhicules motorisés et les règles particulières d'autoroute s'appliquent dès ce panneau. Elles demeurent en vigueur jusqu'au panneau de fin de section.",
-    "attitude": "S'engager par la voie d'insertion en accélérant pour atteindre l'allure du trafic. Respecter les interdictions propres à l'autoroute : arrêt, stationnement, demi-tour et marche arrière."
+    "attitude": "S'engager par la voie d'insertion en accélérant pour atteindre l'allure du trafic. Respecter les interdictions propres à l'autoroute : arrêt, stationnement, demi-tour et marche arrière.",
+    "statut": "complementaire"
   },
   {
     "code": "C208",
     "nom": "Fin d'une section d'autoroute",
     "description": "Signale la fin de l'autoroute et la fin des règles particulières qui s'y appliquent. Les règles générales de circulation reprennent à partir de ce panneau.",
-    "attitude": "Adapter immédiatement son allure aux nouvelles limites. Anticiper la présence de carrefours, de piétons et de véhicules lents après la fin de l'autoroute."
+    "attitude": "Adapter immédiatement son allure aux nouvelles limites. Anticiper la présence de carrefours, de piétons et de véhicules lents après la fin de l'autoroute.",
+    "statut": "complementaire"
   },
   {
     "code": "CE1",
     "nom": "Poste de secours",
     "description": "Signale la présence d'un poste de secours à proximité immédiate du panneau. Il est implanté à l'entrée de la zone ou de l'équipement concerné.",
-    "attitude": "Repérer l'emplacement du poste dès l'entrée sur le site. En cas d'accident, s'y rendre ou orienter les secours vers ce point."
+    "attitude": "Repérer l'emplacement du poste dès l'entrée sur le site. En cas d'accident, s'y rendre ou orienter les secours vers ce point.",
+    "statut": "complementaire"
   },
   {
     "code": "CE2a",
     "nom": "Poste d'appel d'urgence",
     "description": "Indique un poste d'appel d'urgence permettant de joindre directement les secours, implanté au lieu signalé, souvent le long des tunnels et des autoroutes. Le poste se trouve à partir de l'endroit indiqué par le panneau.",
-    "attitude": "Repérer ces postes avant de s'engager sur une section à risques. En cas de panne ou d'accident, y accéder sans délai et suivre les instructions du standard."
+    "attitude": "Repérer ces postes avant de s'engager sur une section à risques. En cas de panne ou d'accident, y accéder sans délai et suivre les instructions du standard.",
+    "statut": "complementaire"
   },
   {
     "code": "CE2b",
     "nom": "Cabine téléphonique publique",
     "description": "Signale une cabine téléphonique publique à proximité du panneau. L'équipement est disponible à partir du lieu indiqué.",
-    "attitude": "Utiliser la cabine pour alerter les secours si aucun poste d'appel d'urgence n'est disponible. Ne pas stationner son véhicule devant l'accès."
+    "attitude": "Utiliser la cabine pour alerter les secours si aucun poste d'appel d'urgence n'est disponible. Ne pas stationner son véhicule devant l'accès.",
+    "statut": "complementaire"
   },
   {
     "code": "CE3a",
     "nom": "Informations touristiques et services",
     "description": "Signale un point où sont fournies des informations sur les services et les activités touristiques de la zone. L'information est disponible à partir de l'endroit signalé.",
-    "attitude": "S'y arrêter uniquement hors de la chaussée, dans un emplacement prévu. Ne jamais immobiliser son véhicule sur la route pour consulter ces informations."
+    "attitude": "S'y arrêter uniquement hors de la chaussée, dans un emplacement prévu. Ne jamais immobiliser son véhicule sur la route pour consulter ces informations.",
+    "statut": "complementaire"
   },
   {
     "code": "CE3b",
     "nom": "Relais d'information service",
     "description": "Indique un panneau d'information service faisant partie d'un relais d'information service, qui annonce conjointement plusieurs équipements. Il est implanté à l'approche de la zone desservie.",
-    "attitude": "Lire les services annoncés et préparer sa sortie sans freiner brutalement. Ne s'arrêter que dans les emplacements prévus."
+    "attitude": "Lire les services annoncés et préparer sa sortie sans freiner brutalement. Ne s'arrêter que dans les emplacements prévus.",
+    "statut": "complementaire"
   },
   {
     "code": "CE4a",
     "nom": "Terrain de camping pour tentes",
     "description": "Signale un terrain de camping réservé aux tentes, accessible à partir de l'endroit signalé. Le panneau est implanté à l'approche de l'entrée du site.",
-    "attitude": "Quitter la chaussée par la sortie indiquée sans gêner le trafic. Circuler au pas à l'intérieur du site et se ranger sur l'emplacement assigné."
+    "attitude": "Quitter la chaussée par la sortie indiquée sans gêner le trafic. Circuler au pas à l'intérieur du site et se ranger sur l'emplacement assigné.",
+    "statut": "complementaire"
   },
   {
     "code": "CE4b",
     "nom": "Terrain de camping pour caravanes",
     "description": "Signale un terrain de camping réservé aux caravanes et aux autocaravanes, accessible à partir de l'endroit signalé. L'entrée du site se trouve au lieu indiqué par le panneau.",
-    "attitude": "Anticiper la sortie car la manœuvre s'effectue avec une remorque. Circuler au pas dans le terrain et respecter le sens de visite."
+    "attitude": "Anticiper la sortie car la manœuvre s'effectue avec une remorque. Circuler au pas dans le terrain et respecter le sens de visite.",
+    "statut": "complementaire"
   },
   {
     "code": "CE4c",
     "nom": "Terrain de camping pour tentes et caravanes",
     "description": "Signale un terrain de camping accueillant à la fois les tentes, les caravanes et les autocaravanes. Le panneau est implanté à l'approche de l'entrée du site.",
-    "attitude": "Emprunter la sortie signalée en réduisant l'allure avant la manœuvre. Respecter le partage des emplacements prévus pour chaque catégorie."
+    "attitude": "Emprunter la sortie signalée en réduisant l'allure avant la manœuvre. Respecter le partage des emplacements prévus pour chaque catégorie.",
+    "statut": "complementaire"
   },
   {
     "code": "CE15a",
     "nom": "Station-service ouverte 24h/24",
     "description": "Signale un poste de distribution de carburant ouvert 7 jours sur 7 et 24 heures sur 24, à proximité du panneau. L'accès s'effectue à partir de l'endroit signalé.",
-    "attitude": "Anticiper le ravitaillement dès l'annonce sur les longs trajets. Quitter la chaussée par la sortie prévue et ne jamais faire le plein sur la route."
+    "attitude": "Anticiper le ravitaillement dès l'annonce sur les longs trajets. Quitter la chaussée par la sortie prévue et ne jamais faire le plein sur la route.",
+    "statut": "complementaire"
   },
   {
     "code": "CE16",
     "nom": "Restaurant",
     "description": "Signale un restaurant ouvert 7 jours sur 7 à proximité du panneau. L'accès s'effectue par la sortie indiquée à partir de l'endroit signalé.",
-    "attitude": "Préparer la sortie sans ralentir brutalement sur la chaussée. Se garer exclusivement sur le parking de l'établissement."
+    "attitude": "Préparer la sortie sans ralentir brutalement sur la chaussée. Se garer exclusivement sur le parking de l'établissement.",
+    "statut": "complementaire"
   },
   {
     "code": "CE17",
     "nom": "Hôtel ou motel",
     "description": "Signale un hôtel ou un motel ouvert 7 jours sur 7 à proximité du panneau. L'équipement est accessible à partir de l'endroit signalé.",
-    "attitude": "Sortir par la voie prévue sans gêner le trafic. Ne jamais stationner en bord de chaussée pour s'informer."
+    "attitude": "Sortir par la voie prévue sans gêner le trafic. Ne jamais stationner en bord de chaussée pour s'informer.",
+    "statut": "complementaire"
   },
   {
     "code": "CE29",
     "nom": "Moyen de lutte contre l'incendie",
     "description": "Signale la présence d'un moyen de lutte contre l'incendie, tel un extincteur ou un point d'eau, à l'endroit signalé. Le panneau est implanté à proximité immédiate de l'équipement.",
-    "attitude": "Repérer ces panneaux dans les tunnels et les zones à risques. En cas de départ de feu, alerter les secours puis utiliser le moyen disponible."
+    "attitude": "Repérer ces panneaux dans les tunnels et les zones à risques. En cas de départ de feu, alerter les secours puis utiliser le moyen disponible.",
+    "statut": "complementaire"
   },
   {
     "code": "CE30a",
     "nom": "Issue de secours à droite",
     "description": "Indique une issue de secours située à droite, à utiliser pour évacuer la voie en cas de danger. Elle se trouve à partir de l'endroit signalé par le panneau.",
-    "attitude": "En cas d'incident, rejoindre l'issue indiquée à pied en suivant le balisage. Aider les autres usagers à localiser la sortie sans revenir sur la chaussée."
+    "attitude": "En cas d'incident, rejoindre l'issue indiquée à pied en suivant le balisage. Aider les autres usagers à localiser la sortie sans revenir sur la chaussée.",
+    "statut": "complementaire"
   },
   {
     "code": "D31D",
     "nom": "Signal de direction à l'abord d'un carrefour",
     "description": "Implanté au carrefour, il indique par sa flèche la direction à prendre pour rejoindre chaque destination annoncée, le cartouche rappelant le numéro de la route à suivre. Les destinations y sont hiérarchisées et présentées sur fond blanc pour les itinéraires ordinaires.",
-    "attitude": "Repérer sa destination avant le carrefour et s'engager dans la branche indiquée. Signaler son intention à l'approche et laisser la priorité aux usagers déjà engagés."
+    "attitude": "Repérer sa destination avant le carrefour et s'engager dans la branche indiquée. Signaler son intention à l'approche et laisser la priorité aux usagers déjà engagés.",
+    "statut": "complementaire"
   },
   {
     "code": "D31F",
     "nom": "Signal de direction sur axe autoroutier",
     "description": "Version du signal de direction à fond bleu, réservée aux itinéraires de type autoroutier. La grande flèche montre la direction à suivre pour rejoindre les destinations listées.",
-    "attitude": "Choisir sa voie dès l'annonce du panneau et s'engager dans la direction indiquée. Adapter son allure au trafic à grande circulation avant la manœuvre."
+    "attitude": "Choisir sa voie dès l'annonce du panneau et s'engager dans la direction indiquée. Adapter son allure au trafic à grande circulation avant la manœuvre.",
+    "statut": "complementaire"
   },
   {
     "code": "D32A",
     "nom": "Sortie d'aire de repos (fond blanc)",
     "description": "Panneau de localisation implanté à l'entrée de la voie d'accès d'une aire de repos ou de service hors autoroute. La flèche diagonale montre l'embranchement à suivre pour pénétrer dans l'aire.",
-    "attitude": "Décélérer dès la voie d'accès et céder le passage aux usagers de la route principale en quittant l'aire."
+    "attitude": "Décélérer dès la voie d'accès et céder le passage aux usagers de la route principale en quittant l'aire.",
+    "statut": "complementaire"
   },
   {
     "code": "D32B",
     "nom": "Sortie d'aire de repos (fond bleu)",
     "description": "Même localisation d'accès à une aire, sur fond bleu pour les itinéraires autoroutiers. La flèche blanche indique l'embranchement menant à l'aire.",
-    "attitude": "Ralentir sur la voie d'accès et ne jamais s'arrêter sur la chaussée principale ni sur la bande d'arrêt d'urgence."
+    "attitude": "Ralentir sur la voie d'accès et ne jamais s'arrêter sur la chaussée principale ni sur la bande d'arrêt d'urgence.",
+    "statut": "complementaire"
   },
   {
     "code": "D41A",
     "nom": "Présignalisation de direction (fond blanc)",
     "description": "Annonce à l'approche d'un carrefour la distance restante et la direction des destinations desservies. Le cartouche rappelle le numéro de la route à suivre ; le fond blanc est réservé aux itinéraires ordinaires.",
-    "attitude": "Se placer à l'avance dans la voie correspondant à sa destination et adapter son allure pour la manœuvre."
+    "attitude": "Se placer à l'avance dans la voie correspondant à sa destination et adapter son allure pour la manœuvre.",
+    "statut": "documente"
   },
   {
     "code": "D41B",
     "nom": "Présignalisation de direction (fond vert)",
     "description": "Même présignalisation à l'approche d'un carrefour, mais sur fond vert. Cette couleur signale un itinéraire de substitution, à suivre notamment lors de travaux ou de perturbation du trajet habituel.",
-    "attitude": "Suivre l'itinéraire vert lorsqu'il correspond à sa destination. Ne pas quitter ce jalonnement avant la fin de l'itinéraire de substitution."
+    "attitude": "Suivre l'itinéraire vert lorsqu'il correspond à sa destination. Ne pas quitter ce jalonnement avant la fin de l'itinéraire de substitution.",
+    "statut": "documente"
   },
   {
     "code": "D41C",
     "nom": "Présignalisation de direction (fond bleu)",
     "description": "Présignalisation de direction à fond bleu, réservée aux axes de type autoroutier. Elle annonce la distance restante et les destinations desservies par l'axe.",
-    "attitude": "Choisir sa voie en fonction de sa destination et maintenir une allure adaptée à l'axe à grande circulation."
+    "attitude": "Choisir sa voie en fonction de sa destination et maintenir une allure adaptée à l'axe à grande circulation.",
+    "statut": "documente"
   },
   {
     "code": "D42A",
     "nom": "Présignalisation par schéma de carrefour",
     "description": "Reproduit le plan du carrefour à 150 m environ, chaque branche portant le nom de sa destination. Le conducteur sait ainsi où se situe son itinéraire avant de s'engager.",
-    "attitude": "Lire le schéma à l'approche et se placer dans la bonne voie sans manœuvre de dernière minute."
+    "attitude": "Lire le schéma à l'approche et se placer dans la bonne voie sans manœuvre de dernière minute.",
+    "statut": "documente"
   },
   {
     "code": "D43a",
     "nom": "Présignalisation d'un carrefour autoroutier",
     "description": "Ensemble de panneaux implanté avant un carrefour autoroutier : le panneau bleu confirme l'axe suivi et les autres indiquent la direction prise par chaque destination. Chaque flèche correspond à une branche du carrefour.",
-    "attitude": "Repérer sa destination sur les panneaux et rejoindre la voie de décélération correspondante sans brusquer le trafic."
+    "attitude": "Repérer sa destination sur les panneaux et rejoindre la voie de décélération correspondante sans brusquer le trafic.",
+    "statut": "documente"
   },
   {
     "code": "D44",
     "nom": "Présignalisation d'un village étape",
     "description": "Annonce un village étape à 500 m avec le numéro de la route à suivre et les services disponibles : restauration, hébergement, informations, artisanat. Ces bourgs aménagés permettent une halte sûre à proximité de la route.",
-    "attitude": "Sortir au jalonnement indiqué pour faire halte. Ne jamais s'arrêter sur la chaussée ni sur la bande d'arrêt d'urgence."
+    "attitude": "Sortir au jalonnement indiqué pour faire halte. Ne jamais s'arrêter sur la chaussée ni sur la bande d'arrêt d'urgence.",
+    "statut": "documente"
   },
   {
     "code": "D46a",
     "nom": "Présignalisation d'une aire de repos",
     "description": "Annonce une aire de repos ou de service à 2000 m, le nom de l'aire étant écrit en italique sur fond bleu. La distance annoncée permet de préparer la sortie sans freiner brutalement.",
-    "attitude": "Décider à distance d'y faire halte et rejoindre la voie de décélération à l'approche de l'aire."
+    "attitude": "Décider à distance d'y faire halte et rejoindre la voie de décélération à l'approche de l'aire.",
+    "statut": "documente"
   },
   {
     "code": "D47a",
     "nom": "Présignalisation d'une section à péage",
     "description": "Avertit qu'une section de route à péage commence à 1500 m. La distance donnée permet de préparer son titre de paiement avant l'entrée.",
-    "attitude": "Préparer son moyen de paiement et aborder la section à une allure régulière. Respecter la barrière à l'approche."
+    "attitude": "Préparer son moyen de paiement et aborder la section à une allure régulière. Respecter la barrière à l'approche.",
+    "statut": "documente"
   },
   {
     "code": "D47c",
     "nom": "Présignalisation d'une gare de péage",
     "description": "Annonce une gare de péage à 1000 m. La distance permet de ralentir progressivement avant les barrières.",
-    "attitude": "Lever le pied dès l'annonce et se placer dans la voie de péage adaptée. Respecter la barrière levée ou abaissée."
+    "attitude": "Lever le pied dès l'annonce et se placer dans la voie de péage adaptée. Respecter la barrière levée ou abaissée.",
+    "statut": "documente"
   },
   {
     "code": "D51c",
     "nom": "Présignalisation d'une sortie",
     "description": "Annonce à 2000 m une sortie desservant la route dont le numéro figure dans le cartouche. Le schéma du poteau branché indique que la sortie quitte l'itinéraire principal sur la droite.",
-    "attitude": "Repérer sa sortie à distance et se rabattre progressivement sur la voie de droite. Emprunter la voie de décélération pour quitter la chaussée."
+    "attitude": "Repérer sa sortie à distance et se rabattre progressivement sur la voie de droite. Emprunter la voie de décélération pour quitter la chaussée.",
+    "statut": "complementaire"
   },
   {
     "code": "D51d",
     "nom": "Présignalisation d'une sortie desservant deux routes",
     "description": "Même présignalisation de sortie à 2000 m, mais le cartouche annonce deux numéros de routes. La sortie dessert donc deux itinéraires au même carrefour.",
-    "attitude": "Vérifier que sa route figure bien dans le cartouche avant de sortir. Se placer à droite dès l'annonce."
+    "attitude": "Vérifier que sa route figure bien dans le cartouche avant de sortir. Se placer à droite dès l'annonce.",
+    "statut": "complementaire"
   },
   {
     "code": "D52A",
     "nom": "Présignalisation d'un échangeur autoroutier",
     "description": "Annonce à 2000 m un échangeur où se séparent deux autoroutes, ici l'une vers Bordeaux et l'autre vers Nantes. La flèche en T figure la séparation des deux branches.",
-    "attitude": "Choisir son autoroute avant l'échangeur et rejoindre la branche correspondante sans ralentir inutilement."
+    "attitude": "Choisir son autoroute avant l'échangeur et rejoindre la branche correspondante sans ralentir inutilement.",
+    "statut": "complementaire"
   },
   {
     "code": "D61A",
     "nom": "Confirmation de direction avec distances",
     "description": "Implanté après un carrefour, ce panneau confirme l'itinéraire suivi : numéro de route en tête, destinations et distances kilométriques restantes. Il permet de vérifier immédiatement que la bonne direction a été prise.",
-    "attitude": "Contrôler sa destination dès le passage du carrefour. En cas d'erreur, faire demi-tour seulement aux emplacements autorisés."
+    "attitude": "Contrôler sa destination dès le passage du carrefour. En cas d'erreur, faire demi-tour seulement aux emplacements autorisés.",
+    "statut": "complementaire"
   },
   {
     "code": "D62A",
     "nom": "Confirmation avec numéro de route",
     "description": "Rappelle le numéro de la route empruntée, en cartouche en tête, et les destinations à poursuivre sur cet axe. Il rassure le conducteur entre deux carrefours.",
-    "attitude": "Continuer tout droit tant que sa destination figure sur le panneau. Rester attentif aux prochaines présignalisations."
+    "attitude": "Continuer tout droit tant que sa destination figure sur le panneau. Rester attentif aux prochaines présignalisations.",
+    "statut": "complementaire"
   },
   {
     "code": "D69A",
     "nom": "Présignalisation d'un échangeur à 3000 m",
     "description": "Le pictogramme d'échangeur, accompagné des numéros des routes qu'il relie, annonce une bifurcation importante à 3000 m. La distance permet d'anticiper largement la manœuvre.",
-    "attitude": "Anticiper le choix de branche dès l'annonce et se placer sur la voie adaptée avant la fin de la présignalisation."
+    "attitude": "Anticiper le choix de branche dès l'annonce et se placer sur la voie adaptée avant la fin de la présignalisation.",
+    "statut": "complementaire"
   },
   {
     "code": "D71",
     "nom": "Prochaine sortie",
     "description": "Annonce la prochaine sortie desservant une localité ou un équipement, ici une gendarmerie. Précieux sur les routes à accès limité où l'arrêt n'est possible qu'aux sorties aménagées.",
-    "attitude": "Attendre la sortie annoncée pour quitter la route. Ne jamais s'arrêter ailleurs sur une chaussée à accès réglementé."
+    "attitude": "Attendre la sortie annoncée pour quitter la route. Ne jamais s'arrêter ailleurs sur une chaussée à accès réglementé.",
+    "statut": "complementaire"
   },
   {
     "code": "DA31A",
     "nom": "Présignalisation éloignée de direction",
     "description": "Implanté loin du carrefour, souvent à l'entrée du tronçon, il confirme l'itinéraire à suivre : destinations, numéro de route et flèche dirigée vers le bas. C'est la première annonce d'une succession de panneaux.",
-    "attitude": "Mémoriser l'itinéraire annoncé dès ce premier panneau et rester sur l'axe indiqué."
+    "attitude": "Mémoriser l'itinéraire annoncé dès ce premier panneau et rester sur l'axe indiqué.",
+    "statut": "complementaire"
   },
   {
     "code": "DA32A",
     "nom": "Présignalisation éloignée d'une aire",
     "description": "Annonce à distance l'aire de repos ou de service accessible plus loin, la flèche vers le bas confirmant l'axe à suivre. La halte se prépare dès cette première annonce.",
-    "attitude": "Décider de sa halte à ce stade et surveiller les panneaux suivants jusqu'à la sortie de l'aire."
+    "attitude": "Décider de sa halte à ce stade et surveiller les panneaux suivants jusqu'à la sortie de l'aire.",
+    "statut": "complementaire"
   },
   {
     "code": "DA41A",
     "nom": "Présignalisation rapprochée à 600 m",
     "description": "Reprend l'itinéraire confirmé en l'accompagnant de la distance restante, ici 600 m, avant le carrefour. Le conducteur sait exactement quand agir.",
-    "attitude": "Préparer la manœuvre à cette distance et signaler son intention aux autres usagers."
+    "attitude": "Préparer la manœuvre à cette distance et signaler son intention aux autres usagers.",
+    "statut": "complementaire"
   },
   {
     "code": "DA41C",
     "nom": "Présignalisation rapprochée sur autoroute",
     "description": "À fond bleu, elle annonce à 500 m la répartition des destinations entre les branches, flèches vers le bas à l'appui. Chaque branche du carrefour reçoit sa destination propre.",
-    "attitude": "Choisir sa voie très en amont et ne plus changer de file à l'approche du carrefour."
+    "attitude": "Choisir sa voie très en amont et ne plus changer de file à l'approche du carrefour.",
+    "statut": "complementaire"
   },
   {
     "code": "DA52a",
     "nom": "Présignalisation d'un échangeur à 1000 m",
     "description": "Annonce un échangeur à 1000 m où les itinéraires se séparent, chacun vers sa destination propre. Le schéma du poteau branché figure la séparation des deux axes.",
-    "attitude": "Prendre sa décision avant l'échangeur et rejoindre la branche correspondante à allure stable."
+    "attitude": "Prendre sa décision avant l'échangeur et rejoindre la branche correspondante à allure stable.",
+    "statut": "complementaire"
   },
   {
     "code": "Dp2a",
     "nom": "Sortie de secours",
     "description": "Panneau vert jalonnant une issue de secours à 100 m, avec le pictogramme d'une personne en mouvement vers une porte. Il est implanté dans les tunnels et les grands ouvrages pour guider une évacuation.",
-    "attitude": "En cas d'incident, rejoindre calmement la sortie de secours indiquée. Suivre les consignes d'évacuation et laisser la priorité aux secours."
+    "attitude": "En cas d'incident, rejoindre calmement la sortie de secours indiquée. Suivre les consignes d'évacuation et laisser la priorité aux secours.",
+    "statut": "complementaire"
   },
   {
     "code": "Dv11",
     "nom": "Balise d'itinéraire cyclable",
     "description": "Carré vert au pictogramme de cycliste, il marque le parcours d'un itinéraire cyclable balisé. Les cyclistes y reconnaissent le jalonnement de leur circuit.",
-    "attitude": "Suivre le balisage vert pour rester sur l'itinéraire cyclable. Rester attentif aux carrefours traversés."
+    "attitude": "Suivre le balisage vert pour rester sur l'itinéraire cyclable. Rester attentif aux carrefours traversés.",
+    "statut": "complementaire"
   },
   {
     "code": "Dv21b",
     "nom": "Flèche directionnelle d'itinéraire cyclable",
     "description": "Panneau fléché vert donnant la direction de l'itinéraire cyclable, avec la destination et le pictogramme de cycliste. Il guide le cycliste à chaque changement de direction du parcours.",
-    "attitude": "S'engager dans la direction de la flèche après avoir contrôlé les véhicules croisés. Signaler son changement de direction du bras."
+    "attitude": "S'engager dans la direction de la flèche après avoir contrôlé les véhicules croisés. Signaler son changement de direction du bras.",
+    "statut": "complementaire"
   },
   {
     "code": "Dv42a",
     "nom": "Schéma de carrefour d'itinéraire cyclable",
     "description": "Reproduit le carrefour à 50 m avec la branche à prendre pour chaque destination de l'itinéraire cyclable. Le cycliste anticipe ainsi son engagement.",
-    "attitude": "Lire le schéma avant le carrefour et se placer correctement. Céder le passage selon les règles applicables au carrefour."
+    "attitude": "Lire le schéma avant le carrefour et se placer correctement. Céder le passage selon les règles applicables au carrefour.",
+    "statut": "complementaire"
   },
   {
     "code": "Dv44",
     "nom": "Confirmation d'itinéraire cyclable",
     "description": "Confirme au cycliste qu'il suit le bon itinéraire : destination et pictogramme de cycliste sur fond vert après un carrefour. Il complète le jalonnement du parcours.",
-    "attitude": "Poursuivre sur l'itinéraire confirmé. Rester vigilant face aux conflits possibles avec les autres usagers."
+    "attitude": "Poursuivre sur l'itinéraire confirmé. Rester vigilant face aux conflits possibles avec les autres usagers.",
+    "statut": "complementaire"
   },
   {
     "code": "E31a",
     "nom": "Localisation d'un lieu-dit",
     "description": "Plaque à fond noir et texte blanc portant le nom d'un lieu-dit, d'un site ou d'une forêt traversée, parfois accompagnée d'un logo. Elle situe le conducteur sans commander aucun comportement.",
-    "attitude": "Utiliser ces repères pour se situer sur son itinéraire ou sur une carte. Aucune manœuvre n'est imposée."
+    "attitude": "Utiliser ces repères pour se situer sur son itinéraire ou sur une carte. Aucune manœuvre n'est imposée.",
+    "statut": "complementaire"
   },
   {
     "code": "E31b",
     "nom": "Localisation d'un cours d'eau",
     "description": "Plaque de localisation dont le nom est précédé de vagues : elle signale un cours d'eau, le plus souvent au droit d'un pont. Utile pour se repérer et anticiper le franchissement de l'ouvrage.",
-    "attitude": "Se repérer sur le cours d'eau annoncé et adapter son allure à l'entrée du pont si la chaussée est étroite."
+    "attitude": "Se repérer sur le cours d'eau annoncé et adapter son allure à l'entrée du pont si la chaussée est étroite.",
+    "statut": "complementaire"
   },
   {
     "code": "E32",
     "nom": "Information du concessionnaire d'autoroute",
     "description": "Panneaux bleus du gestionnaire d'autoroute souhaitant la bienvenue à l'entrée du réseau et un bon voyage, puis au revoir à la sortie. Ils portent le logo du concessionnaire et ne comportent aucune prescription.",
-    "attitude": "Les lire pour situer le réseau parcouru. Aucune manœuvre particulière n'est demandée."
+    "attitude": "Les lire pour situer le réseau parcouru. Aucune manœuvre particulière n'est demandée.",
+    "statut": "complementaire"
   },
   {
     "code": "E33b",
     "nom": "Commune d'un parc naturel régional",
     "description": "Panneau à fond brun portant le logo du parc et la mention de la commune qui y adhère. Il signale l'entrée dans un territoire protégé où prudence et respect des lieux s'imposent.",
-    "attitude": "Adapter sa conduite à un environnement rural partagé : faune, piétons, circulation locale. Respecter les aménagements du parc."
+    "attitude": "Adapter sa conduite à un environnement rural partagé : faune, piétons, circulation locale. Respecter les aménagements du parc.",
+    "statut": "complementaire"
   },
   {
     "code": "E34A",
     "nom": "Localisation d'une aire de repos",
     "description": "Panneau de localisation d'une aire de repos ou de service hors autoroute : nom de l'aire en italique sur fond noir, sans cartouche de route. Il confirme l'arrivée dans l'aire.",
-    "attitude": "Circuler à faible vitesse dans l'aire et se garer dans les emplacements prévus."
+    "attitude": "Circuler à faible vitesse dans l'aire et se garer dans les emplacements prévus.",
+    "statut": "complementaire"
   },
   {
     "code": "E34B",
     "nom": "Fin de localisation d'une aire de repos",
     "description": "Le nom de l'aire est barré d'une oblique rouge : la localisation est terminée et l'accès à l'aire est dépassé. Un cartouche de route peut l'accompagner.",
-    "attitude": "Ne pas freiner brutalement pour revenir sur une aire dépassée. Continuer jusqu'à la prochaine aire ou sortie."
+    "attitude": "Ne pas freiner brutalement pour revenir sur une aire dépassée. Continuer jusqu'à la prochaine aire ou sortie.",
+    "statut": "complementaire"
   },
   {
     "code": "E35A",
     "nom": "Localisation d'une aire sur autoroute",
     "description": "Version autoroutière de la localisation d'aire : le nom en italique sur fond bleu. Il confirme l'entrée dans l'aire au droit de la sortie.",
-    "attitude": "Suivre la voie de décélération et circuler doucement dans l'aire. Se garer aux emplacements prévus."
+    "attitude": "Suivre la voie de décélération et circuler doucement dans l'aire. Se garer aux emplacements prévus.",
+    "statut": "complementaire"
   },
   {
     "code": "E35B",
     "nom": "Fin de localisation d'une aire sur autoroute",
     "description": "Nom de l'aire autoroutière barré d'une oblique rouge, avec le cartouche de l'autoroute : la localisation est passée. Aucun arrêt ni demi-tour n'est possible à ce niveau.",
-    "attitude": "Ne pas tenter d'arrêt ni de demi-tour après ce panneau. Attendre la prochaine aire ou la prochaine sortie."
+    "attitude": "Ne pas tenter d'arrêt ni de demi-tour après ce panneau. Attendre la prochaine aire ou la prochaine sortie.",
+    "statut": "complementaire"
   },
   {
     "code": "E36a-exemple",
     "nom": "Localisation d'un département",
     "description": "Panneau à fond bleu clair portant le nom et le logo du département traversé. Il marque l'entrée dans un nouveau département et complète le repérage géographique.",
-    "attitude": "S'en servir pour suivre sa progression sur l'itinéraire. Aucune manœuvre n'est requise."
+    "attitude": "S'en servir pour suivre sa progression sur l'itinéraire. Aucune manœuvre n'est requise.",
+    "statut": "complementaire"
   },
   {
     "code": "E36b-exemple",
     "nom": "Localisation d'une région",
     "description": "Même principe au niveau régional : fond bleu clair, nom et logo de la région traversée. Il situe le conducteur à l'échelle des grands trajets.",
-    "attitude": "Utiliser ce repère pour confirmer sa route lors des longs trajets. Aucune prescription n'en découle."
+    "attitude": "Utiliser ce repère pour confirmer sa route lors des longs trajets. Aucune prescription n'en découle.",
+    "statut": "complementaire"
   },
   {
     "code": "E37a",
     "nom": "Localisation d'une œuvre d'art",
     "description": "Plaque à fond noir donnant le nom d'une œuvre artistique et celui de son auteur, implantée au bord de la route. Elle signale un point d'intérêt du parcours artistique routier.",
-    "attitude": "Admirer l'œuvre seulement à l'arrêt complet dans un emplacement autorisé. Ne jamais ralentir sur la chaussée pour observer."
+    "attitude": "Admirer l'œuvre seulement à l'arrêt complet dans un emplacement autorisé. Ne jamais ralentir sur la chaussée pour observer.",
+    "statut": "complementaire"
   },
   {
     "code": "E37b",
     "nom": "Localisation d'une œuvre d'art (auteur)",
     "description": "Variante de la localisation artistique mettant en avant le sculpteur de l'œuvre. Le fond noir et le texte blanc rappellent la famille des panneaux de localisation.",
-    "attitude": "Garder sa trajectoire et son allure en passant devant. Prévoir un arrêt hors chaussée si l'on souhaite s'y attarder."
+    "attitude": "Garder sa trajectoire et son allure en passant devant. Prévoir un arrêt hors chaussée si l'on souhaite s'y attarder.",
+    "statut": "complementaire"
   },
   {
     "code": "E39",
     "nom": "Plaque Europe",
     "description": "Plaque bleue aux étoiles du drapeau européen portant le nom du pays traversé, ici la France. Elle est implantée sur les grands itinéraires européens, notamment au passage des frontières.",
-    "attitude": "Se situer sur le réseau européen parcouru. Anticiper les règles locales et les contrôles au passage de la frontière."
+    "attitude": "Se situer sur le réseau européen parcouru. Anticiper les règles locales et les contrôles au passage de la frontière.",
+    "statut": "complementaire"
   },
   {
     "code": "E41-42-43-44-45",
     "nom": "Cartouches de numérotation des routes",
     "description": "Petites plaques donnant le type et le numéro de la route parcourue : réseau européen, national, autoroute, départemental, communal, rural ou forestier. La couleur du cartouche suffit à identifier la hiérarchie du réseau.",
-    "attitude": "Repérer le cartouche pour suivre son itinéraire ou localiser précisément un incident pour les secours. Aucune manœuvre n'en découle."
+    "attitude": "Repérer le cartouche pour suivre son itinéraire ou localiser précisément un incident pour les secours. Aucune manœuvre n'en découle.",
+    "statut": "complementaire"
   },
   {
     "code": "E51",
     "nom": "Repère de position kilométrique",
     "description": "Plaque blanche portant le point de repère kilométrique de la route, avec sa décimale. Elle sert au repérage fin du tracé, notamment pour annoncer un incident aux secours.",
-    "attitude": "Noter ce repère en cas d'incident pour localiser exactement son véhicule. Ne s'arrêter qu'en cas de nécessité réelle."
+    "attitude": "Noter ce repère en cas d'incident pour localiser exactement son véhicule. Ne s'arrêter qu'en cas de nécessité réelle.",
+    "statut": "complementaire"
   },
   {
     "code": "EB10",
     "nom": "Entrée d'agglomération",
     "description": "Panneau au liseré rouge portant le nom de la localité, parfois surmonté du numéro de la route ou accompagné de la commune d'appartenance. Son franchissement marque l'entrée en agglomération et l'application de ses règles, notamment la limitation de vitesse.",
-    "attitude": "Adapter immédiatement son allure aux règles d'agglomération. Redoubler d'attention face aux piétons, cyclistes et intersections."
+    "attitude": "Adapter immédiatement son allure aux règles d'agglomération. Redoubler d'attention face aux piétons, cyclistes et intersections.",
+    "statut": "complementaire"
   },
   {
     "code": "EB20",
     "nom": "Sortie d'agglomération",
     "description": "Le nom de la localité est barré d'une oblique rouge : l'agglomération est quittée et ses règles cessent avec elle. La limitation propre à l'agglomération n'est plus applicable, sans autoriser des vitesses supérieures aux limitations générales.",
-    "attitude": "Ne réaccélérer qu'après le panneau et si les conditions le permettent. Rester prudent face aux sorties de propriétés et aux usagers résiduels."
+    "attitude": "Ne réaccélérer qu'après le panneau et si les conditions le permettent. Rester prudent face aux sorties de propriétés et aux usagers résiduels.",
+    "statut": "complementaire"
   },
   {
     "code": "B1",
     "nom": "Sens interdit",
     "description": "Interdit à tout véhicule d'engager ou de circuler sur la voie signalée dans le sens indiqué par le panneau. La circulation dans le sens contraire reste autorisée : la voie est à sens unique.",
-    "attitude": "Ne jamais s'engager sur la voie signalée, même pour un court trajet. Poursuivre en empruntant un itinéraire qui respecte le sens de circulation."
+    "attitude": "Ne jamais s'engager sur la voie signalée, même pour un court trajet. Poursuivre en empruntant un itinéraire qui respecte le sens de circulation.",
+    "statut": "documente"
   },
   {
     "code": "B2a",
     "nom": "Interdiction de tourner à gauche",
     "description": "Interdit aux véhicules de tourner à gauche à l'intersection signalée. Les mouvements vers la droite et la poursuite en face restent possibles selon la configuration des lieux.",
-    "attitude": "Préparer son itinéraire avant le carrefour et signaler toute intention de changement de direction. Si sa route impose la gauche, chercher plus loin un itinéraire de remplacement autorisé."
+    "attitude": "Préparer son itinéraire avant le carrefour et signaler toute intention de changement de direction. Si sa route impose la gauche, chercher plus loin un itinéraire de remplacement autorisé.",
+    "statut": "documente"
   },
   {
     "code": "B2b",
     "nom": "Interdiction de tourner à droite",
     "description": "Interdit aux véhicules de tourner à droite à l'intersection signalée. Les autres mouvements, notamment la poursuite en face et le virage à gauche, restent soumis aux seuls panneaux qui les concernent.",
-    "attitude": "Franchir le carrefour sans engager le virage à droite. Anticiper son itinéraire et emprunter plus loin une direction autorisée si la droite est imposée."
+    "attitude": "Franchir le carrefour sans engager le virage à droite. Anticiper son itinéraire et emprunter plus loin une direction autorisée si la droite est imposée.",
+    "statut": "documente"
   },
   {
     "code": "B2c",
     "nom": "Interdiction de faire un demi-tour",
     "description": "Interdit d'effectuer un demi-tour à l'endroit signalé, cette manœuvre présentant un danger pour la circulation venant en sens inverse. Les virages à gauche ou à droite restent autorisés si aucun autre panneau ne les interdit.",
-    "attitude": "Poursuivre sa route jusqu'à un endroit sûr et autorisé pour se retourner. Ne jamais tenter la manœuvre, même si la circulation semble momentanément libre."
+    "attitude": "Poursuivre sa route jusqu'à un endroit sûr et autorisé pour se retourner. Ne jamais tenter la manœuvre, même si la circulation semble momentanément libre.",
+    "statut": "documente"
   },
   {
     "code": "B3",
     "nom": "Interdiction de dépasser",
     "description": "Interdit de dépasser tout véhicule en circulation sur la section de route signalée. La prescription vaut pour tous les conducteurs jusqu'au panneau de fin d'interdiction correspondant.",
-    "attitude": "Rester derrière le véhicule qui précède, même s'il roule lentement. Reprendre les dépassements seulement après avoir franchi le panneau de fin d'interdiction."
+    "attitude": "Rester derrière le véhicule qui précède, même s'il roule lentement. Reprendre les dépassements seulement après avoir franchi le panneau de fin d'interdiction.",
+    "statut": "documente"
   },
   {
     "code": "B3a",
     "nom": "Interdiction de dépasser pour les poids lourds",
     "description": "Interdit aux véhicules de transport en commun et de transport de marchandises de dépasser tout autre véhicule sur la section signalée. Les véhicules légers ne sont pas concernés par la prescription.",
-    "attitude": "Les conducteurs de poids lourds garderont leur place dans la file jusqu'à la fin de la prescription. Les conducteurs de véhicules légers resteront vigilants face aux véhicules lents qui les précèdent."
+    "attitude": "Les conducteurs de poids lourds garderont leur place dans la file jusqu'à la fin de la prescription. Les conducteurs de véhicules légers resteront vigilants face aux véhicules lents qui les précèdent.",
+    "statut": "documente"
   },
   {
     "code": "B4",
     "nom": "Douane",
     "description": "Signale un poste de douane installé sur la voie : l'arrêt y est imposé à tout conducteur pour le contrôle des marchandises et des voyageurs. L'arrêt s'effectue à l'emplacement indiqué par les agents ou par la barrière du poste.",
-    "attitude": "Arrêter complètement le véhicule au poste et se soumettre au contrôle douanier. Ne repartir qu'après l'autorisation des agents."
+    "attitude": "Arrêter complètement le véhicule au poste et se soumettre au contrôle douanier. Ne repartir qu'après l'autorisation des agents.",
+    "statut": "documente"
   },
   {
     "code": "B5a",
     "nom": "Halte gendarmerie",
     "description": "Impose l'arrêt du véhicule à l'approche d'un poste de gendarmerie signalé sur la voie. L'arrêt s'effectue à l'endroit indiqué et le conducteur se conforme aux instructions des autorités.",
-    "attitude": "Arrêter complètement le véhicule au poste signalé. Obéir aux instructions des autorités avant de poursuivre sa route."
+    "attitude": "Arrêter complètement le véhicule au poste signalé. Obéir aux instructions des autorités avant de poursuivre sa route.",
+    "statut": "complementaire"
   },
   {
     "code": "B5c",
     "nom": "Halte péage",
     "description": "Impose l'arrêt au point de péage pour acquitter le droit de passage prélevé sur la voie signalée. L'arrêt est obligatoire pour tous les véhicules qui empruntent la voie concédée.",
-    "attitude": "S'arrêter à la barrière et acquitter le péage exigé. Ne franchir la barrière qu'une fois le passage payé."
+    "attitude": "S'arrêter à la barrière et acquitter le péage exigé. Ne franchir la barrière qu'une fois le passage payé.",
+    "statut": "documente"
   },
   {
     "code": "B6a1",
     "nom": "Arrêt et stationnement interdit",
     "description": "Interdit à tout véhicule de s'arrêter, même momentanément, et de stationner sur la section signalée. L'interdiction vaut pour tous les véhicules, en tout temps, tant que la prescription est en vigueur.",
-    "attitude": "Ne jamais immobiliser le véhicule sur la section, ni pour déposer un passager ni pour attendre. Continuer jusqu'à un lieu d'arrêt autorisé."
+    "attitude": "Ne jamais immobiliser le véhicule sur la section, ni pour déposer un passager ni pour attendre. Continuer jusqu'à un lieu d'arrêt autorisé.",
+    "statut": "documente"
   },
   {
     "code": "B6d",
     "nom": "Stationnement interdit",
     "description": "Interdit le stationnement des véhicules sur la section signalée : immobiliser un véhicule au-delà du temps nécessaire à un arrêt momentané est prohibé. Le conducteur doit rester à proximité de son véhicule pour pouvoir le déplacer immédiatement.",
-    "attitude": "Ne stationner que le temps d'un arrêt bref, en restant au volant ou à côté du véhicule. Chercher un emplacement autorisé pour tout arrêt prolongé."
+    "attitude": "Ne stationner que le temps d'un arrêt bref, en restant au volant ou à côté du véhicule. Chercher un emplacement autorisé pour tout arrêt prolongé.",
+    "statut": "documente"
   },
   {
     "code": "B8",
     "nom": "Accès interdit aux véhicules de transport de marchandises",
     "description": "Interdit l'accès de la voie signalée aux véhicules automobiles de transport de marchandises (camions). Les autres catégories d'usagers restent autorisées à circuler.",
-    "attitude": "Les conducteurs de camions emprunteront un autre itinéraire. Ne pas s'engager sur la voie, quel que soit le motif du déplacement."
+    "attitude": "Les conducteurs de camions emprunteront un autre itinéraire. Ne pas s'engager sur la voie, quel que soit le motif du déplacement.",
+    "statut": "documente"
   },
   {
     "code": "B14_50",
     "nom": "Limitation de vitesse à 50 km/h",
     "description": "Interdit de circuler à une vitesse supérieure à 50 km/h sur la section signalée. La limitation s'applique à tous les véhicules jusqu'au panneau de fin de limitation.",
-    "attitude": "Adapter immédiatement son allure, sans freiner brutalement. Ne jamais dépasser 50 km/h tant qu'un panneau de fin n'a pas été rencontré."
+    "attitude": "Adapter immédiatement son allure, sans freiner brutalement. Ne jamais dépasser 50 km/h tant qu'un panneau de fin n'a pas été rencontré.",
+    "statut": "documente"
   },
   {
     "code": "B15",
     "nom": "Cédez le passage à la circulation venant en sens inverse",
     "description": "Sur le passage étroit signalé, le croisement des véhicules est difficile voire impossible : le conducteur qui rencontre ce panneau doit céder le passage aux véhicules venant en sens inverse. La flèche rouge figure son propre sens, tenu d'attendre ; la flèche noire figure le sens prioritaire.",
-    "attitude": "Attendre devant le rétrécissement tant qu'un véhicule est engagé en sens inverse. Ne s'engager qu'une fois la voie totalement dégagée."
+    "attitude": "Attendre devant le rétrécissement tant qu'un véhicule est engagé en sens inverse. Ne s'engager qu'une fois la voie totalement dégagée.",
+    "statut": "documente"
   },
   {
     "code": "B16",
     "nom": "Usage de l'avertisseur sonore interdit",
     "description": "Interdit l'usage de l'avertisseur sonore (klaxon) sur la section signalée, afin de préserver le calme et le repos des riverains. Seule l'alerte destinée à éviter un accident immédiat reste tolérée.",
-    "attitude": "Rouler en silence et ne pas sonner par impatience. N'utiliser l'avertisseur qu'en cas de danger imminent."
+    "attitude": "Rouler en silence et ne pas sonner par impatience. N'utiliser l'avertisseur qu'en cas de danger imminent.",
+    "statut": "documente"
   },
   {
     "code": "B19",
     "nom": "Interdit aux troupeaux",
     "description": "Interdit aux conducteurs de troupeaux d'engager ou de faire circuler leurs animaux sur la voie signalée. La prescription protège la sécurité des animaux, des conducteurs de bêtes et des véhicules sur une route à trafic rapide.",
-    "attitude": "Emprunter avec les troupeaux un itinéraire de déviation ou une voie de parcours autorisée. Ne jamais faire traverser ou cheminer les animaux sur la section interdite."
+    "attitude": "Emprunter avec les troupeaux un itinéraire de déviation ou une voie de parcours autorisée. Ne jamais faire traverser ou cheminer les animaux sur la section interdite.",
+    "statut": "documente"
   },
   {
     "code": "B21-1",
     "nom": "Direction obligatoire à droite",
     "description": "Oblige les conducteurs à suivre la direction indiquée par la flèche : tout véhicule doit se diriger vers la droite à l'intersection signalée. Toute autre direction est interdite à ce carrefour.",
-    "attitude": "S'engager dans la direction imposée par la flèche. Ralentir avant le carrefour et signaler son intention en temps utile."
+    "attitude": "S'engager dans la direction imposée par la flèche. Ralentir avant le carrefour et signaler son intention en temps utile.",
+    "statut": "documente"
   },
   {
     "code": "B21-2",
     "nom": "Direction obligatoire à gauche",
     "description": "Oblige les conducteurs à suivre la direction indiquée par la flèche : tout véhicule doit se diriger vers la gauche à l'intersection signalée. Toute autre direction est interdite à ce carrefour.",
-    "attitude": "S'engager dans la direction imposée par la flèche. Ralentir avant le carrefour et signaler son intention en temps utile."
+    "attitude": "S'engager dans la direction imposée par la flèche. Ralentir avant le carrefour et signaler son intention en temps utile.",
+    "statut": "documente"
   },
   {
     "code": "B21b",
     "nom": "Direction obligatoire : tout droit",
     "description": "Oblige les conducteurs à poursuivre tout droit à l'intersection signalée. Les virages à gauche comme à droite sont interdits à ce carrefour.",
-    "attitude": "Franchir le carrefour en gardant sa file. Renoncer à toute manœuvre de changement de direction."
+    "attitude": "Franchir le carrefour en gardant sa file. Renoncer à toute manœuvre de changement de direction.",
+    "statut": "documente"
   },
   {
     "code": "B22a",
     "nom": "Passage obligatoire pour les cyclistes",
     "description": "Réserve le passage signalé aux cycles et oblige les cyclistes à l'emprunter. La prescription guide les deux-roues sur un itinéraire adapté, à l'écart du flux général des véhicules.",
-    "attitude": "Emprunter obligatoirement ce passage si l'on conduit un cycle. Les autres conducteurs s'abstenir d'y circuler et rester attentifs aux cyclistes."
+    "attitude": "Emprunter obligatoirement ce passage si l'on conduit un cycle. Les autres conducteurs s'abstenir d'y circuler et rester attentifs aux cyclistes.",
+    "statut": "complementaire"
   },
   {
     "code": "B22b",
     "nom": "Passage obligatoire pour les piétons",
     "description": "Réserve aux piétons le passage signalé et leur impose de l'emprunter à l'endroit indiqué. Il canalise les déplacements des personnes, notamment aux abords des zones à forte circulation.",
-    "attitude": "Les piétons traverseront ou chemineront uniquement par ce passage. Les conducteurs redoubleront de vigilance à l'approche et s'attendront à rencontrer des piétons."
+    "attitude": "Les piétons traverseront ou chemineront uniquement par ce passage. Les conducteurs redoubleront de vigilance à l'approche et s'attendront à rencontrer des piétons.",
+    "statut": "complementaire"
   },
   {
     "code": "B30",
     "nom": "Zone 30",
     "description": "Annonce l'entrée d'une zone dans laquelle la vitesse est limitée à 30 km/h sur l'ensemble des voies comprises dans le périmètre signalé. La prescription s'applique jusqu'au panneau de fin de zone.",
-    "attitude": "Rouler à 30 km/h ou moins dès l'entrée dans la zone. Redoubler de prudence face aux piétons et aux cyclistes qui y circulent."
+    "attitude": "Rouler à 30 km/h ou moins dès l'entrée dans la zone. Redoubler de prudence face aux piétons et aux cyclistes qui y circulent.",
+    "statut": "documente"
   },
   {
     "code": "B31",
     "nom": "Fin de toutes les interdictions précédemment signalées",
     "description": "Annonce la fin de toutes les interdictions en vigueur jusqu'à ce point, signalées par des panneaux à cercle rouge. Chaque usager reprend les règles générales de circulation applicables à la voie.",
-    "attitude": "Reprendre une allure et des manœuvres conformes aux règles générales. Rester prudent : la fin d'une interdiction n'est pas une invitation à la témérité."
+    "attitude": "Reprendre une allure et des manœuvres conformes aux règles générales. Rester prudent : la fin d'une interdiction n'est pas une invitation à la témérité.",
+    "statut": "documente"
   },
   {
     "code": "B33_110",
     "nom": "Fin de la limitation de vitesse à 110 km/h",
     "description": "Annonce la fin de l'interdiction de dépasser la vitesse limitée à 110 km/h signalée en amont de la section. Au-delà du panneau, l'allure choisie doit rester adaptée à la route, au trafic et aux conditions.",
-    "attitude": "Adapter sa vitesse aux circonstances dès la fin de la section limitée. Respecter en tout état de cause les limites générales applicables au type de voie."
+    "attitude": "Adapter sa vitesse aux circonstances dès la fin de la section limitée. Respecter en tout état de cause les limites générales applicables au type de voie.",
+    "statut": "documente"
   },
   {
     "code": "B34",
     "nom": "Fin de l'interdiction de dépasser",
     "description": "Annonce la fin de l'interdiction de dépasser signalée par le panneau correspondant en amont. Les dépassements redeviennent possibles dans les conditions habituelles de sécurité et de visibilité.",
-    "attitude": "Ne dépasser qu'après s'être assuré que la manœuvre est sûre : visibilité totale, vitesse adaptée, aucun véhicule en approche. S'abstenir de tout dépassement risqué."
+    "attitude": "Ne dépasser qu'après s'être assuré que la manœuvre est sûre : visibilité totale, vitesse adaptée, aucun véhicule en approche. S'abstenir de tout dépassement risqué.",
+    "statut": "documente"
   },
   {
     "code": "B34a",
     "nom": "Fin de l'interdiction de dépasser pour les poids lourds",
     "description": "Annonce la fin de l'interdiction de dépasser qui concernait les véhicules de transport en commun et de transport de marchandises. Les conducteurs de poids lourds reprennent les règles ordinaires de dépassement.",
-    "attitude": "Les poids lourds ne dépasser qu'avec une visibilité complète et un dégagement total de la voie. Les autres usagers anticiper le retour des dépassements de véhicules lents."
+    "attitude": "Les poids lourds ne dépasser qu'avec une visibilité complète et un dégagement total de la voie. Les autres usagers anticiper le retour des dépassements de véhicules lents.",
+    "statut": "documente"
   },
   {
     "code": "ID1a",
     "nom": "Parking",
     "description": "Indique un parc de stationnement ouvert au public, où les véhicules peuvent s'arrêter et stationner le temps nécessaire. Le panneau guide les conducteurs vers un emplacement autorisé en bordure ou hors de la chaussée.",
-    "attitude": "Entrer dans le parc à faible vitesse et garer le véhicule dans les emplacements prévus. Respecter le sens de circulation et les places réservées."
+    "attitude": "Entrer dans le parc à faible vitesse et garer le véhicule dans les emplacements prévus. Respecter le sens de circulation et les places réservées.",
+    "statut": "complementaire"
   },
   {
     "code": "ID2",
     "nom": "Aérodrome ou aéroport",
     "description": "Signale la proximité d'un aérodrome ou d'un aéroport desservi par la voie signalée. Il permet aux usagers de repérer l'accès aux installations aéronautiques et aux navettes qui les desservent.",
-    "attitude": "S'attendre à une circulation renforcée aux abords de l'aérodrome. Suivre la signalisation directionnelle vers l'aéroport si c'est sa destination."
+    "attitude": "S'attendre à une circulation renforcée aux abords de l'aérodrome. Suivre la signalisation directionnelle vers l'aéroport si c'est sa destination.",
+    "statut": "complementaire"
   },
   {
     "code": "ID4",
     "nom": "Hôpital",
     "description": "Signale un établissement hospitalier à proximité immédiate de la route. La signalisation aide les usagers, notamment en cas d'urgence médicale, à localiser rapidement l'établissement.",
-    "attitude": "Rester calme et courtois aux abords de l'hôpital. En cas d'urgence, y conduire le blessé ou le malade sans délai."
+    "attitude": "Rester calme et courtois aux abords de l'hôpital. En cas d'urgence, y conduire le blessé ou le malade sans délai.",
+    "statut": "complementaire"
   },
   {
     "code": "ID5a",
     "nom": "Poste d'appel d'urgence S.O.S.",
     "description": "Signale un poste d'appel d'urgence permettant de joindre rapidement les secours depuis la route. Ces postes sont implantés le long des axes où l'assistance doit pouvoir être appelée sans délai.",
-    "attitude": "Utiliser le poste en cas d'accident, de panne ou de danger. Indiquer clairement le lieu et la nature de l'incident aux secours appelés."
+    "attitude": "Utiliser le poste en cas d'accident, de panne ou de danger. Indiquer clairement le lieu et la nature de l'incident aux secours appelés.",
+    "statut": "complementaire"
   },
   {
     "code": "ID6",
     "nom": "Point d'information",
     "description": "Signale un bureau d'information ou d'accueil où les usagers peuvent obtenir des renseignements sur la route, la région ou les services locaux. Il est implanté à l'entrée des localités ou des sites touristiques.",
-    "attitude": "S'y arrêter pour obtenir renseignements et cartes si nécessaire. Garer le véhicule sans gêner la circulation."
+    "attitude": "S'y arrêter pour obtenir renseignements et cartes si nécessaire. Garer le véhicule sans gêner la circulation.",
+    "statut": "complementaire"
   },
   {
     "code": "ID7",
     "nom": "Accès aux personnes handicapées",
     "description": "Signale un lieu ou un service aménagé pour l'accès des personnes handicapées ou à mobilité réduite. L'idéogramme guide ces usagers vers les installations adaptées à leurs besoins.",
-    "attitude": "Laisser libres les accès signalés et ne jamais y stationner. Faciliter le passage des personnes à mobilité réduite."
+    "attitude": "Laisser libres les accès signalés et ne jamais y stationner. Faciliter le passage des personnes à mobilité réduite.",
+    "statut": "complementaire"
   },
   {
     "code": "ID8",
     "nom": "Camping",
     "description": "Signale un terrain de camping aménagé pour recevoir tentes, caravanes et équipements de campement. L'idéogramme est implanté aux abords du site, souvent accompagné d'un panneau de direction.",
-    "attitude": "Suivre la direction indiquée pour rejoindre le camping. Garer son véhicule aux emplacements prévus par l'aménagement."
+    "attitude": "Suivre la direction indiquée pour rejoindre le camping. Garer son véhicule aux emplacements prévus par l'aménagement.",
+    "statut": "complementaire"
   },
   {
     "code": "ID12a",
     "nom": "Gare ferroviaire",
     "description": "Signale une gare ferroviaire desservie par la route signalée. L'idéogramme permet aux voyageurs de repérer l'accès aux trains depuis la route.",
-    "attitude": "Suivre la signalisation vers la gare et garer le véhicule aux emplacements prévus. Rester attentif aux voyageurs piétons aux abords."
+    "attitude": "Suivre la signalisation vers la gare et garer le véhicule aux emplacements prévus. Rester attentif aux voyageurs piétons aux abords.",
+    "statut": "complementaire"
   },
   {
     "code": "ID13a",
     "nom": "Traversée par bac",
     "description": "Signale un embarcadère où un bac transporte les véhicules et les voyageurs d'une rive à l'autre. L'idéogramme annonce la fin de la route et la traversée d'un cours d'eau par navette.",
-    "attitude": "Rejoindre la file d'attente de l'embarcadère et attendre les consignes d'embarquement. Embarquer et débarquer lentement, en suivant les instructions du personnel du bac."
+    "attitude": "Rejoindre la file d'attente de l'embarcadère et attendre les consignes d'embarquement. Embarquer et débarquer lentement, en suivant les instructions du personnel du bac.",
+    "statut": "complementaire"
   },
   {
     "code": "ID14a",
     "nom": "Station-service",
     "description": "Signale une station-service où les véhicules peuvent s'approvisionner en carburant et effectuer les menues opérations d'entretien. Elle peut offrir d'autres services selon l'aménagement du site.",
-    "attitude": "Ralentir avant d'entrer et circuler à petite vitesse dans la station. Respecter l'interdiction de fumer et les consignes de sécurité pendant le ravitaillement."
+    "attitude": "Ralentir avant d'entrer et circuler à petite vitesse dans la station. Respecter l'interdiction de fumer et les consignes de sécurité pendant le ravitaillement.",
+    "statut": "complementaire"
   },
   {
     "code": "ID18",
     "nom": "Hôtel",
     "description": "Signale un hôtel, établissement offrant hébergement et services aux voyageurs. L'idéogramme est implanté aux abords de l'établissement ou aux entrées des localités touristiques.",
-    "attitude": "Suivre la direction indiquée et garer le véhicule aux emplacements de l'hôtel. Manœuvrer sans gêner la circulation locale."
+    "attitude": "Suivre la direction indiquée et garer le véhicule aux emplacements de l'hôtel. Manœuvrer sans gêner la circulation locale.",
+    "statut": "complementaire"
   },
   {
     "code": "ID26a",
     "nom": "Restaurant",
     "description": "Signale un restaurant ouvert aux usagers de la route, à proximité immédiate de la voie. L'idéogramme facilite les haltes repas lors des longs trajets.",
-    "attitude": "Sortir de la voie et garer le véhicule dans l'aire prévue avant de s'arrêter. Reprendre la route après un repos suffisant."
+    "attitude": "Sortir de la voie et garer le véhicule dans l'aire prévue avant de s'arrêter. Reprendre la route après un repos suffisant.",
+    "statut": "complementaire"
   },
   {
     "code": "ID31",
     "nom": "Toilettes",
     "description": "Signale des installations sanitaires accessibles aux usagers, souvent dans une aire de repos ou un lieu de service. L'idéogramme distingue les accès réservés à chaque sexe.",
-    "attitude": "Garer le véhicule correctement avant d'utiliser les installations. Laisser les lieux propres à l'usage des suivants."
+    "attitude": "Garer le véhicule correctement avant d'utiliser les installations. Laisser les lieux propres à l'usage des suivants.",
+    "statut": "complementaire"
   },
   {
     "code": "J3",
     "nom": "Balise de position d'intersection",
     "description": "Balise cylindrique blanche portant une bande réfléchissante rouge, implantée pour matérialiser la position d'une intersection de routes. Elle rend le carrefour visible de loin, de jour comme de nuit.",
-    "attitude": "Repérer le carrefour dès l'apparition des balises et redoubler d'attention. Ralentir et préparer la règle de priorité applicable au croisement."
+    "attitude": "Repérer le carrefour dès l'apparition des balises et redoubler d'attention. Ralentir et préparer la règle de priorité applicable au croisement.",
+    "statut": "documente"
   },
   {
     "code": "J4-d",
     "nom": "Balise de virage à chevrons à droite",
     "description": "Panneau de balisage à chevrons blancs sur fond bleu, implanté aux virages pour renforcer l'alerte et matérialiser le tracé extérieur du virage vers la droite. Les chevrons indiquent le sens du contournement.",
-    "attitude": "Suivre la direction indiquée par les chevrons sans couper le virage. Réduire la vitesse avant le virage et rester dans sa voie."
+    "attitude": "Suivre la direction indiquée par les chevrons sans couper le virage. Réduire la vitesse avant le virage et rester dans sa voie.",
+    "statut": "documente"
   },
   {
     "code": "J4-g",
     "nom": "Balise de virage à chevrons à gauche",
     "description": "Panneau de balisage à chevrons blancs sur fond bleu, implanté aux virages pour renforcer l'alerte et matérialiser le tracé extérieur du virage vers la gauche. Les chevrons indiquent le sens du contournement.",
-    "attitude": "Suivre la direction indiquée par les chevrons sans couper le virage. Réduire la vitesse avant le virage et rester dans sa voie."
+    "attitude": "Suivre la direction indiquée par les chevrons sans couper le virage. Réduire la vitesse avant le virage et rester dans sa voie.",
+    "statut": "documente"
   },
   {
     "code": "J5",
     "nom": "Balise de nez d'îlot séparateur",
     "description": "Balise carrée à flèche blanche coudée sur fond bleu, implantée sur le nez d'un îlot séparateur ou à l'origine d'un terre-plein central. Elle signale un obstacle fixe que l'on doit contourner dans le sens de la flèche.",
-    "attitude": "Contourner l'îlot en suivant la flèche, sans en franchir le nez. Réduire la vitesse et garder sa droite au passage."
+    "attitude": "Contourner l'îlot en suivant la flèche, sans en franchir le nez. Réduire la vitesse et garder sa droite au passage.",
+    "statut": "complementaire"
   },
   {
     "code": "J10-d",
     "nom": "Balise de présignalisation d'un passage à niveau",
     "description": "Balise blanche à bandes rouges obliques, implantée en approche d'un passage à niveau : le nombre de bandes, qui se réduit à mesure que l'on approche, indique la distance restant à parcourir. La dernière balise annonce le passage à niveau immédiat.",
-    "attitude": "Réduire l'allure dès la première balise et observer la voie ferrée. Ne s'engager sur le passage qu'après s'être assuré qu'aucun train n'approche."
+    "attitude": "Réduire l'allure dès la première balise et observer la voie ferrée. Ne s'engager sur le passage qu'après s'être assuré qu'aucun train n'approche.",
+    "statut": "complementaire"
   },
   {
     "code": "J13",
     "nom": "Balise de signalisation d'obstacle",
     "description": "Balise trapézoïdale à bandes obliques bleues et blanches, implantée pour signaler un obstacle fixe voisin de la chaussée : pilier de pont, mur, ouvrage d'art ou installation de passage à niveau. Les bandes rendent l'obstacle perceptible de jour comme de nuit.",
-    "attitude": "Écarter légèrement et prudemment la trajectoire de l'obstacle balisé. Maintenir une vitesse permettant d'éviter toute approche latérale dangereuse."
+    "attitude": "Écarter légèrement et prudemment la trajectoire de l'obstacle balisé. Maintenir une vitesse permettant d'éviter toute approche latérale dangereuse.",
+    "statut": "complementaire"
   },
   {
     "code": "J14a",
     "nom": "Balise de musoir",
     "description": "Balise portant deux flèches blanches sur fond vert, implantée au musoir qui sépare deux voies qui divergent. Elle guide chaque courant de circulation vers sa propre chaussée au point de séparation.",
-    "attitude": "Suivre les flèches en se rangeant tôt dans la voie qui correspond à sa direction. Ne jamais franchir le musoir ni couper la séparation des voies."
+    "attitude": "Suivre les flèches en se rangeant tôt dans la voie qui correspond à sa direction. Ne jamais franchir le musoir ni couper la séparation des voies.",
+    "statut": "complementaire"
   }
 ]

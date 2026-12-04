@@ -42,7 +42,11 @@ function ApprentissageContent() {
     return FICHES.filter((fiche) => inFamily.has(fiche.code))
       .map((fiche) => ({ fiche, panneau: CATALOGUE.find((p) => p.code === fiche.code) }))
       .filter((item): item is { fiche: Fiche; panneau: (typeof CATALOGUE)[number] } => Boolean(item.panneau))
-      .sort((a, b) => a.fiche.code.localeCompare(b.fiche.code, "fr", { numeric: true }));
+      .sort(
+        (a, b) =>
+          Number(b.fiche.statut === "documente") - Number(a.fiche.statut === "documente") ||
+          a.fiche.code.localeCompare(b.fiche.code, "fr", { numeric: true })
+      );
   }, [familleActive]);
 
   return (
@@ -113,6 +117,11 @@ function ApprentissageContent() {
                             <h2 className="font-title text-base sm:text-lg font-bold" style={{ color: "var(--ink)" }}>
                               {fiche.nom}
                             </h2>
+                            {fiche.statut === "documente" && (
+                              <span className="stamp" style={{ color: "var(--ink-soft)", boxShadow: "inset 0 0 0 1.5px var(--ink-soft)" }}>
+                                Manuel Bénin
+                              </span>
+                            )}
                           </div>
                           <p className="mt-2 text-sm sm:text-base leading-relaxed" style={{ color: "var(--ink)" }}>
                             {fiche.description}

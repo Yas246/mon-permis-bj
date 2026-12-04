@@ -14,6 +14,8 @@ export interface Fiche {
   description: string;
   /** Ce que le conducteur doit faire en le rencontrant. */
   attitude?: string;
+  /** « documente » : le code figure dans le manuel béninois (manuel2.pdf). */
+  statut?: string;
 }
 
 /** L'introduction rédigée de chaque famille (forme, couleur, règle générale). */
