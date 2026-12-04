@@ -1,0 +1,730 @@
+[
+  {
+    "id": 103,
+    "image": "/images_extraites/page_16_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB2.svg",
+    "note": "Triangle flèche barrée (code livre AB2) : pictogramme identique au SVG AB2 (flèche verticale, barre horizontale, encoche)."
+  },
+  {
+    "id": 104,
+    "image": "/images_extraites/page_16_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB4.svg",
+    "note": "STOP octogonal rouge, lettrage blanc identique au SVG AB4."
+  },
+  {
+    "id": 106,
+    "image": "/images_extraites/page_16_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB4.svg",
+    "note": "STOP octogonal rouge, lettrage blanc identique au SVG AB4."
+  },
+  {
+    "id": 107,
+    "image": "/images_extraites/page_16_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "Cédez le passage : triangle pointe en bas + panonceau «CÉDEZ LE PASSAGE», les deux éléments figurent dans le SVG AB3a."
+  },
+  {
+    "id": 108,
+    "image": "/images_extraites/page_16_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B7b.svg",
+    "note": "Accès interdit (auto + vélomoteur + motocyclette) : pictogrammes identiques au SVG B7b."
+  },
+  {
+    "id": 109,
+    "image": "/images_extraites/page_17_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B6d.svg",
+    "note": "Arrêt et stationnement interdits (disque bleu, croix rouge) identique au SVG B6d."
+  },
+  {
+    "id": 110,
+    "image": "/images_extraites/page_17_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B9c.svg",
+    "note": "Accès interdit aux véhicules à traction animale (cheval + charrette) identique au SVG B9c."
+  },
+  {
+    "id": 111,
+    "image": "/images_extraites/page_17_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+    "note": "Fin de limitation 30 (disque bleu, 30 barré rouge) identique au SVG B43."
+  },
+  {
+    "id": 112,
+    "image": "/images_extraites/page_17_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+    "note": "Fin de limitation 30 (disque bleu, 30 barré rouge) identique au SVG B43."
+  },
+  {
+    "id": 114,
+    "image": "/images_extraites/page_17_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B2c.svg",
+    "note": "Interdiction de faire demi-tour identique au SVG B2c."
+  },
+  {
+    "id": 115,
+    "image": "/images_extraites/page_17_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B6a1.svg",
+    "note": "Stationnement interdit (disque bleu, une barre rouge) identique au SVG B6a1."
+  },
+  {
+    "id": 116,
+    "image": "/images_extraites/page_18_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Obligation/B21b.svg",
+    "note": "Sens obligatoire tout droit (flèche blanche sur bleu) identique au SVG B21b."
+  },
+  {
+    "id": 117,
+    "image": "/images_extraites/page_18_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+    "note": "Fin de limitation 30 identique au SVG B43."
+  },
+  {
+    "id": 118,
+    "image": "/panneaux/interdiction/C12.svg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/interdiction/C12.svg",
+    "note": "L’image de la question est déjà le SVG du catalogue (C12, sens obligatoire tout droit en sens inverse)."
+  },
+  {
+    "id": 119,
+    "image": "/images_extraites/page_18_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A21.svg",
+    "note": "Passage de cyclistes : pictogramme cycliste identique au SVG A21 (code livre A21b, code catalogue A21)."
+  },
+  {
+    "id": 121,
+    "image": "/images_extraites/page_18_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+    "note": "Limitation de vitesse 50 identique au SVG B14_50."
+  },
+  {
+    "id": 122,
+    "image": "/images_extraites/page_19_image_4.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Limitation 60 avec panneau additionnel motocyclette : B14_60 absent du catalogue (B14 disponibles : 30/50/70/90/110/130) et panneau additionnel moto inexistant."
+  },
+  {
+    "id": 123,
+    "image": "/images_extraites/page_19_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B3.svg",
+    "note": "Interdiction de dépasser (voiture rouge + voiture noire) identique au SVG B3."
+  },
+  {
+    "id": 123,
+    "image": "/images_extraites/page_19_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_interdiction/B31.svg",
+    "note": "Fin de toutes les interdictions (disque blanc, barre noire) identique au SVG B31."
+  },
+  {
+    "id": 123,
+    "image": "/images_extraites/page_19_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_interdiction/B34a.svg",
+    "note": "Fin d’interdiction de dépasser pour camions (camion + voiture, deux barres noires) identique au SVG B34a."
+  },
+  {
+    "id": 123,
+    "image": "/images_extraites/page_19_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_interdiction/B34.svg",
+    "note": "Fin d’interdiction de dépasser (deux voitures, deux barres noires) identique au SVG B34."
+  },
+  {
+    "id": 123,
+    "image": "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Cartouche de route «RIE» + panneau de localité «DASSA» barré d’une diagonale : signal de localisation/agglomération absent du catalogue."
+  },
+  {
+    "id": 127,
+    "image": "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png",
+    "verdict": "image-multi",
+    "svg": "/panneaux/danger/A18.svg",
+    "note": "A18 (double sens, pictogramme identique) + panonceau «150m» ; le panonceau n’existe pas dans le catalogue."
+  },
+  {
+    "id": 128,
+    "image": "/images_extraites/page_20_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B6a1.svg",
+    "note": "Stationnement interdit identique au SVG B6a1."
+  },
+  {
+    "id": 129,
+    "image": "/images_extraites/page_20_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/balises/Balises_J/J3.svg",
+    "note": "Balise de rive à anneau rouge (sommet pointu + bande rouge) identique au SVG J3."
+  },
+  {
+    "id": 130,
+    "image": "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Cartouche de route «RIE» + panneau de localité «SAVE» : signal de localisation absent du catalogue."
+  },
+  {
+    "id": 131,
+    "image": "/images_extraites/page_20_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_interdiction/B31.svg",
+    "note": "Fin de toutes les interdictions identique au SVG B31."
+  },
+  {
+    "id": 132,
+    "image": "/images_extraites/page_20_image_6.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A1c.svg",
+    "note": "Virages successifs, premier à droite : zigzag identique au SVG A1c (queue de flèche en bas à gauche, pointe en haut à droite)."
+  },
+  {
+    "id": 135,
+    "image": "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png",
+    "verdict": "image-multi",
+    "svg": "/panneaux/danger/A7.svg",
+    "note": "A7 (passage à niveau, pictogramme barrières identique) + panonceau «SIGNAL AUTOMATIQUE» ; le panonceau n’existe pas dans le catalogue (code livre A7-1)."
+  },
+  {
+    "id": 136,
+    "image": "/images_extraites/page_21_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_interdiction/B31.svg",
+    "note": "Fin de toutes les interdictions identique au SVG B31."
+  },
+  {
+    "id": 137,
+    "image": "/images_extraites/page_21_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB2.svg",
+    "note": "Triangle flèche barrée (AB2 livre) identique au SVG AB2."
+  },
+  {
+    "id": 138,
+    "image": "/images_extraites/page_21_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB7.svg",
+    "note": "Balise de passage à niveau (croix de Saint-André à bandes jaunes) identique au SVG AB7."
+  },
+  {
+    "id": 139,
+    "image": "/images_extraites/page_21_image_6.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB1.svg",
+    "note": "Intersection avec route non prioritaire (croix de Saint-André) identique au SVG AB1."
+  },
+  {
+    "id": 140,
+    "image": "/images_extraites/page_22_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB2.svg",
+    "note": "Triangle flèche barrée identique au SVG AB2."
+  },
+  {
+    "id": 141,
+    "image": "/images_extraites/page_22_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB2.svg",
+    "note": "Triangle flèche barrée identique au SVG AB2."
+  },
+  {
+    "id": 143,
+    "image": "/images_extraites/page_22_image_6.jpeg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/divers/Signaux_AK/AK22.svg",
+    "note": "Projections de gravillons (triangle jaune) identique au SVG AK22 ; la mention «AK22» imprimée sous le panneau fait partie du scan du livre."
+  },
+  {
+    "id": 144,
+    "image": "/images_extraites/page_22_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B5c.svg",
+    "note": "Arrêt obligatoire poste de péage «HALTE PÉAGE» identique au SVG B5c."
+  },
+  {
+    "id": 145,
+    "image": "/images_extraites/page_22_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+    "note": "Limitation 50 identique au SVG B14_50."
+  },
+  {
+    "id": 145,
+    "image": "/images_extraites/page_22_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Obligation/B25-30.svg",
+    "note": "Vitesse minimale obligatoire 30 (disque bleu) identique au SVG B25-30."
+  },
+  {
+    "id": 146,
+    "image": "/images_extraites/page_23_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B1.svg",
+    "note": "Sens interdit (barre blanche horizontale) identique au SVG B1."
+  },
+  {
+    "id": 147,
+    "image": "/images_extraites/page_23_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A13b.svg",
+    "note": "Passage pour piétons (piéton sur passage zébré) identique au SVG A13b."
+  },
+  {
+    "id": 148,
+    "image": "/images_extraites/page_23_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Obligation/B26.svg",
+    "note": "Chaînes à neige obligatoires (pneu chaîné sur bleu) identique au SVG B26."
+  },
+  {
+    "id": 149,
+    "image": "/images_extraites/page_23_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+    "note": "Limitation 50 identique au SVG B14_50."
+  },
+  {
+    "id": 150,
+    "image": "/images_extraites/page_23_image_6.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A15a1.svg",
+    "note": "Passage d’animaux domestiques (vache) identique au SVG A15a1."
+  },
+  {
+    "id": 151,
+    "image": "/images_extraites/page_23_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+    "note": "Fin de limitation 30 identique au SVG B43."
+  },
+  {
+    "id": 155,
+    "image": "/images_extraites/page_24_image_2.jpeg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/divers/Signaux_AK/AK5.svg",
+    "note": "Travaux (triangle jaune, ouvreur) identique au SVG AK5 ; la mention «AK5» imprimée sous le panneau fait partie du scan."
+  },
+  {
+    "id": 156,
+    "image": "/images_extraites/page_24_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A1d.svg",
+    "note": "Virages successifs, premier à gauche : zigzag identique au SVG A1d (queue en bas à droite, pointe en haut à gauche)."
+  },
+  {
+    "id": 157,
+    "image": "/images_extraites/page_24_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Obligation/B21c2.svg",
+    "note": "Direction obligatoire : tourner à gauche identique au SVG B21c2."
+  },
+  {
+    "id": 159,
+    "image": "/images_extraites/page_25_image_1.jpeg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/divers/Signaux_AK/AK5.svg",
+    "note": "Travaux identique au SVG AK5 (mention «AK5» du scan sous le panneau)."
+  },
+  {
+    "id": 160,
+    "image": "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png",
+    "verdict": "image-multi",
+    "svg": "/panneaux/danger/A1d.svg",
+    "note": "A1d (virages successifs premier à gauche, pictogramme identique) + panonceau «500m» ; le panonceau n’existe pas dans le catalogue."
+  },
+  {
+    "id": 161,
+    "image": "/images_extraites/page_25_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A14.svg",
+    "note": "Autre danger (point d’exclamation) identique au SVG A14."
+  },
+  {
+    "id": 165,
+    "image": "/images_spe/{6372ACD6-2DA8-44A3-A7FB-F88EFBFD9A61}.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/balises/Balises_J/J1.svg",
+    "note": "Balise de rive blanche à sommet pointu, sans bande, identique au SVG J1."
+  },
+  {
+    "id": 165,
+    "image": "/images_spe/{1B4B9938-3399-487A-9EF5-CE0134A6F606}.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/balises/Balises_J/J6.svg",
+    "note": "Balise de virage : drapeau incliné noir à carré blanc identique aux fanions du SVG J6 (le SVG du catalogue montre les deux fanions sans le poteau)."
+  },
+  {
+    "id": 165,
+    "image": "/images_spe/{F9D7F8DE-1B92-4AF1-BC17-530303C297AC}.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/balises/Balises_J/J3.svg",
+    "note": "Balise de rive à anneau rouge identique au SVG J3."
+  },
+  {
+    "id": 165,
+    "image": "/images_spe/{905A45C3-1EC7-40AF-8D5B-4D280057960F}.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/balises/Balises_J/J1_bis.svg",
+    "note": "Balise à tête rouge (sommet pointu rouge, fût blanc) identique au SVG J1_bis."
+  },
+  {
+    "id": 167,
+    "image": "/images_extraites/page_26_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B6a1.svg",
+    "note": "Stationnement interdit identique au SVG B6a1."
+  },
+  {
+    "id": 168,
+    "image": "/images_extraites/page_26_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène illustrée (voiture devant ligne d’annonce zigzag et arrêt de bus) : marquage au sol, aucun panneau isolable du catalogue."
+  },
+  {
+    "id": 170,
+    "image": "/images_extraites/page_27_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène illustrée (voiture bleue le long d’une ligne jaune discontinue en bordure de trottoir) : marquage au sol, pas de panneau du catalogue."
+  },
+  {
+    "id": 171,
+    "image": "/images_extraites/page_27_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène illustrée (voiture bleue le long d’une ligne jaune discontinue en bordure de trottoir) : marquage au sol, pas de panneau du catalogue."
+  },
+  {
+    "id": 172,
+    "image": "/images_extraites/page_27_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène illustrée (intersection avec feu tricolore) : aucun panneau isolable du catalogue."
+  },
+  {
+    "id": 173,
+    "image": "/images_extraites/page_28_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection illustrée (véhicule rouge, panneau cédez-le-passage dessiné dans la scène) : illustration de priorité, pas un panneau isolé."
+  },
+  {
+    "id": 174,
+    "image": "/images_extraites/page_28_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection illustrée (véhicule rouge, panneau cédez-le-passage dessiné dans la scène) : illustration de priorité, pas un panneau isolé."
+  },
+  {
+    "id": 179,
+    "image": "/images_extraites/page_29_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Obligation/B22a.svg",
+    "note": "Voie réservée aux cycles (vélo sur disque bleu) identique au SVG B22a."
+  },
+  {
+    "id": 180,
+    "image": "/images_extraites/page_29_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B2b.svg",
+    "note": "Interdiction de tourner à droite identique au SVG B2b (scan sombre mais pictogramme identique)."
+  },
+  {
+    "id": 181,
+    "image": "/images_extraites/page_29_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+    "note": "Limitation 50 identique au SVG B14_50."
+  },
+  {
+    "id": 182,
+    "image": "/images_extraites/page_29_image_4.jpeg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/divers/Signaux_AK/AK4.svg",
+    "note": "Chaussée glissante (triangle jaune, voiture dérapante) identique au SVG AK4."
+  },
+  {
+    "id": 183,
+    "image": "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png",
+    "verdict": "image-multi",
+    "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+    "note": "B14 limité à 50 (panneau identique) + panonceau «300m» à double flèche ; le panonceau n’existe pas dans le catalogue."
+  },
+  {
+    "id": 190,
+    "image": "/images_extraites/page_30_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+    "note": "Limitation 50 identique au SVG B14_50."
+  },
+  {
+    "id": 190,
+    "image": "/images_extraites/page_30_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B8.svg",
+    "note": "Accès interdit aux véhicules de transport de marchandises (camion) identique au SVG B8."
+  },
+  {
+    "id": 191,
+    "image": "/images_extraites/page_31_image_2.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A18.svg",
+    "note": "Double sens de circulation (flèches opposées) identique au SVG A18."
+  },
+  {
+    "id": 192,
+    "image": "/images_extraites/page_31_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A13a.svg",
+    "note": "Passage d’enfants (deux enfants qui se donnent la main) identique au SVG A13a."
+  },
+  {
+    "id": 193,
+    "image": "/images_extraites/page_31_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger/A13b.svg",
+    "note": "Passage pour piétons identique au SVG A13b."
+  },
+  {
+    "id": 194,
+    "image": "/panneaux/interdiction/C12.svg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/interdiction/C12.svg",
+    "note": "L’image de la question est déjà le SVG du catalogue (C12, sens obligatoire tout droit en sens inverse)."
+  },
+  {
+    "id": 195,
+    "image": "/images_extraites/page_31_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B7a.svg",
+    "note": "Accès interdit aux automobiles et motocyclettes (voiture + moto) identique au SVG B7a."
+  },
+  {
+    "id": 198,
+    "image": "/images_extraites/page_32_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B6d.svg",
+    "note": "Arrêt et stationnement interdits (croix rouge) identique au SVG B6d."
+  },
+  {
+    "id": 199,
+    "image": "/images_extraites/page_32_image_1.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B6d.svg",
+    "note": "Arrêt et stationnement interdits (croix rouge) identique au SVG B6d."
+  },
+  {
+    "id": 200,
+    "image": "/images_extraites/page_32_image_3.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B2b.svg",
+    "note": "Interdiction de tourner à droite identique au SVG B2b."
+  },
+  {
+    "id": 201,
+    "image": "/images_extraites/page_32_image_4.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/priorite/Interdiction/B2a.svg",
+    "note": "Interdiction de tourner à gauche identique au SVG B2a."
+  },
+  {
+    "id": 205,
+    "image": "/panneaux/interdiction/C26a.svg",
+    "verdict": "match-exact",
+    "svg": "/panneaux/interdiction/C26a.svg",
+    "note": "L’image de la question est déjà le SVG du catalogue (C26a, aiguillage avec balise)."
+  },
+  {
+    "id": 218,
+    "image": "/images_extraites/page_35_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 220,
+    "image": "/images_extraites/page_36_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 225,
+    "image": "/images_extraites/page_37_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 226,
+    "image": "/images_extraites/page_37_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 227,
+    "image": "/images_extraites/page_38_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 228,
+    "image": "/images_extraites/page_38_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 229,
+    "image": "/images_extraites/page_38_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 230,
+    "image": "/images_extraites/page_39_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 231,
+    "image": "/images_extraites/page_39_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 233,
+    "image": "/images_extraites/page_40_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 234,
+    "image": "/images_extraites/page_40_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 235,
+    "image": "/images_extraites/page_41_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 236,
+    "image": "/images_extraites/page_41_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 237,
+    "image": "/images_extraites/page_41_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 238,
+    "image": "/images_extraites/page_42_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 240,
+    "image": "/images_extraites/page_42_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 241,
+    "image": "/images_extraites/page_43_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 242,
+    "image": "/images_extraites/page_43_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 244,
+    "image": "/images_extraites/page_44_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 245,
+    "image": "/images_extraites/page_44_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 246,
+    "image": "/images_extraites/page_45_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 247,
+    "image": "/images_extraites/page_45_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 248,
+    "image": "/images_extraites/page_45_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 249,
+    "image": "/images_extraites/page_46_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  },
+  {
+    "id": 250,
+    "image": "/images_extraites/page_46_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "Scène d’intersection / passage illustrée (véhicules et panneaux dessinés dans le décor) : illustration de situation, aucun panneau isolé à extraire du catalogue."
+  }
+]

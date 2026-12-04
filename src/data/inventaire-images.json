@@ -1,0 +1,5889 @@
+[
+ {
+  "id": 15,
+  "texte": "A la vue du panneau C13",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je suis sur un chemin sans issue.",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je suis prioritaire à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je dois aller tout droit seulement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/panneaux/interdiction/C13a.svg"
+  ]
+ },
+ {
+  "id": 16,
+  "texte": "A la rencontre du panneau \"STOP\" que dois-je faire ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite et à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je m’arrête avant le panneau et je cède le passage aux usagers venant de ma droite et de ma gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je m’arrête après le panneau et je cède le passage aux usagers venant de ma gauche et de ma droite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_3_image_2.png"
+  ]
+ },
+ {
+  "id": 17,
+  "texte": "Que signifie le panneau A15 c ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Voie réservée aux chevaux",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Endroits fréquentés par les animaux domestiques",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Passage de cavaliers.",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_3_image_7.png"
+  ]
+ },
+ {
+  "id": 18,
+  "texte": "Que m’indique le panneau A19 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Chute de grêle",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Chute de neige",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Risque de chute de pierres sur la chaussée.",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Présence de pierres sur la chaussée",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_3_image_3.png"
+  ]
+ },
+ {
+  "id": 19,
+  "texte": "Que signifie le panneau A21a ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Voie réservée aux cyclistes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché de cyclistes ou cyclomotoristes venant de droite ou de gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché de cyclistes ou de cyclomotoristes venant de droite seulement.",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_3_image_4.png"
+  ]
+ },
+ {
+  "id": 20,
+  "texte": "Devant le panneau triangulaire pointe en bas, que dois-je faire ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite et à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite seulement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je passe",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_3_image_5.png"
+  ]
+ },
+ {
+  "id": 21,
+  "texte": "Qu’indique le panneau triangulaire portant une flèche barrée ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Arrêt obligatoire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Priorité à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Priorité de passage",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_3_image_6.png"
+  ]
+ },
+ {
+  "id": 22,
+  "texte": "A la vue du panneau AB6 que dois-je faire à la prochaine intersection ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je m’arrête",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je passe",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à gauche",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_4_image_2.png"
+  ]
+ },
+ {
+  "id": 23,
+  "texte": "Que m’indique le panneau A1d1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Succession de virage dont le 1er est à droite à 5 km",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Succession de virage sur 5 km dont le 1er est à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Succession de virage sur 5 km dont le 1er est à droite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_4_image_3.png"
+  ]
+ },
+ {
+  "id": 24,
+  "texte": "Que signifie le panneau A3a1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Chaussée rétrécie par la gauche à 200m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Chaussée rétrécie par la droite sur 200m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Chaussée rétrécie par la gauche sur 200m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Chaussée rétrécie par la droite à 200m",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_4_image_4.png"
+  ]
+ },
+ {
+  "id": 25,
+  "texte": "A la vue du panneau triangulaire pointe en bas à une intersection, quel genre de panneau peuvent rencontrer les usagers venant de gauche et de droite ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Panneau \"STOP\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau losange fond jaune barré",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau flèche barrée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau losange fond jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_4_image_1.png"
+  ]
+ },
+ {
+  "id": 28,
+  "texte": "Que dois-je faire devant un panneau de danger ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Augmenter ma vitesse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Réduire ma vitesse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Maintenir ma vitesse",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_1.png"
+  ]
+ },
+ {
+  "id": 29,
+  "texte": "Devant un panneau de danger :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux marquer un arrêt",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux ni m’arrêter ni stationner",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_2.png"
+  ]
+ },
+ {
+  "id": 30,
+  "texte": "Quel danger signale le panneau A21b ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Voie réservée aux cyclistes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Voie interdite aux cyclistes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché de cyclistes venant de gauche seulement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché de cyclistes venant de gauche ou de droite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_1.png"
+  ]
+ },
+ {
+  "id": 31,
+  "texte": "Quel danger signale le panneau A20 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Débouché sur un pont mobile",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché sur un quai ou une berge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Descente dangereuse",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_2.png"
+  ]
+ },
+ {
+  "id": 32,
+  "texte": "Quel danger signale le panneau A16 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Débouché sur un quai ou une berge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Descente dangereuse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché sur un pont mobile",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché sur un quai ou une berge",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_3.png"
+  ]
+ },
+ {
+  "id": 33,
+  "texte": "Quel danger signale le panneau A6 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Descente dangereuse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché sur un pont mobile",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché sur un quai ou une berge",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_4.png"
+  ]
+ },
+ {
+  "id": 34,
+  "texte": "Que signifie le panneau B6a1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Stationnement interdit avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Arrêt et stationnement interdits",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Stationnement interdit à partir du panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_5_image_5.png"
+  ]
+ },
+ {
+  "id": 35,
+  "texte": "A la vue du panneau B6a1 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux m'arrêter avant ou après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner avant le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_7.png"
+  ]
+ },
+ {
+  "id": 36,
+  "texte": "A la vue du panneau B6b1",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux stationner dans la première rue à droite après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner dans la rue où se trouve le panneau mais à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux stationner nulle part dans la rue où se trouve le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_1.png"
+  ]
+ },
+ {
+  "id": 37,
+  "texte": "Le panneau B0",
+  "choix": [
+   {
+    "type": "text",
+    "content": "M’interdit de circuler dans les deux sens",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "M’interdit quelque chose qui sera indiqué après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "M’oblige à faire demi-tour si possible",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_2.png"
+  ]
+ },
+ {
+  "id": 38,
+  "texte": "Le panneau B7a :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit aux motocyclistes de dépasser les voitures",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l’accès aux autos et aux motos",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l’accès aux deux roues",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_3.png"
+  ]
+ },
+ {
+  "id": 39,
+  "texte": "A la vue du panneau B25 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux rouler à 25km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à 40km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je dois rouler au moins à 30 km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_4.png"
+  ]
+ },
+ {
+  "id": 40,
+  "texte": "Le panneau B21-1 m’oblige à :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Tourner à droite à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Tourner à droite avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Tourner à droite après le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_5.png"
+  ]
+ },
+ {
+  "id": 41,
+  "texte": "La balise J4 annonce :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Un virage très dangereux",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Une déviation prochaine",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Un rétrécissement de la chaussée",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_6_image_6.png"
+  ]
+ },
+ {
+  "id": 43,
+  "texte": "Le panneau A25 signifie :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Carrefour à sens giratoire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Terre-plein à contourner par la droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Céder le passage aux usagers venant de droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Céder le passage aux usagers venant de gauche",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_7_image_5.png"
+  ]
+ },
+ {
+  "id": 44,
+  "texte": "Que signifie le panneau B15 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Chaussée à double sens",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Céder le passage aux usagers venant en sens inverse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Circulation à sens unique",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_7_image_1.png"
+  ]
+ },
+ {
+  "id": 45,
+  "texte": "Quel danger signale le panneau A18 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Céder le passage aux usagers venant en sens inverse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Circulation dangereuse dans les deux sens",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Chaussée rétrécie dans les deux sens",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_7_image_2.png"
+  ]
+ },
+ {
+  "id": 46,
+  "texte": "A quelle distance du danger est implanté le panneau A18 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "150m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "50m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "0m",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_7_image_2.png"
+  ]
+ },
+ {
+  "id": 47,
+  "texte": "A la rencontre du panneau B15, quel panneau l’usager venant en sens inverse aurait rencontré ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le panneau \"sens interdit\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le panneau \"chaussée rétrécie\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le panneau \"priorité par rapport à la circulation venant en sens inverse\"",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_7_image_3.png"
+  ]
+ },
+ {
+  "id": 48,
+  "texte": "A la vue du panneau B1, quel panneau l'usager venant en sens inverse aurait rencontré ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le panneau \"priorité par rapport à la circulation venant en sens inverse\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le panneau \"céder le passage à la circulation venant en sens inverse\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le panneau \"circulation à sens unique\"",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_7_image_4.png"
+  ]
+ },
+ {
+  "id": 49,
+  "texte": "Que signifie le panneau B8 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Voie réservée aux véhicules de transport de marchandises",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Voie réservée aux véhicules de transport en commun de personnes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules de transport de marchandises",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_8_image_1.png"
+  ]
+ },
+ {
+  "id": 50,
+  "texte": "Que signifie le panneau B18a",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules transportant des produits explosifs ou facilement inflammables",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules transportant des produits de nature à polluer les eaux",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules transportant des matières dangereuses",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_8_image_2.png"
+  ]
+ },
+ {
+  "id": 51,
+  "texte": "A la vue du panneau A1c, je ralentis",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Avant chaque virage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Dans chaque virage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Après chaque virage",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_8_image_3.png"
+  ]
+ },
+ {
+  "id": 53,
+  "texte": "Que signifie le panneau B12(1)",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit à 10km au véhicule dont la hauteur avec ou sans chargement dépasse 3,5m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit sur 10km au véhicule dont la hauteur avec ou sans chargement dépasse 3,5m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit au véhicule dont la hauteur avec ou sans chargement dépasse 3,5m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Vitesse limitée à 10km/h aux véhicules dont la hauteur avec ou sans chargement dépasse 3,5m",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_8_image_5.png"
+  ]
+ },
+ {
+  "id": 54,
+  "texte": "Que signifie le panneau B34a",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Dépassement interdit aux camions",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Fin d’interdiction de dépasser aux véhicules de transport de marchandise dont le PTAC excède 3,5T",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdiction de dépasser tout véhicule",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Fin d’interdiction de dépasser",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_8_image_4.png"
+  ]
+ },
+ {
+  "id": 55,
+  "texte": "Que signifie le panneau B45",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules de transport en commun de personnes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Stationnement interdit aux véhicules de transport en commun de personnes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Fin de voie réservée aux véhicules de transport en commun de personnes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Arrêt interdit aux véhicules de transport en commun de personnes",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_9_image_1.png"
+  ]
+ },
+ {
+  "id": 56,
+  "texte": "Que signifie le panneau B27",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Arrêt d'autobus",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Parking réservé aux autobus",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Voie réservée aux véhicules de transport en commun de personnes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Arrêt obligatoire aux autobus",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_9_image_6.png"
+  ]
+ },
+ {
+  "id": 57,
+  "texte": "Que signifie le panneau B9g ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux cyclomoteurs",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux motocyclistes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux cyclomoteurs et aux motocyclistes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Voie réservée aux cyclomoteurs",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_9_image_2.png"
+  ]
+ },
+ {
+  "id": 58,
+  "texte": "Que signifie le panneau B10a ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules dont la longueur dépasse 10m avec ou sans chargement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit uniquement aux véhicules de transport de marchandises dont la longueur dépasse 10m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit uniquement aux véhicules de transport en commun de personnes dont la longueur dépasse 10m",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_9_image_3.png"
+  ]
+ },
+ {
+  "id": 59,
+  "texte": "Que signifie le panneau B14(3) ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Vitesse limitée à 60km/h pour les deux roues",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Vitesse limitée à 60km/h pour les cyclomoteurs",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Vitesse limitée à 60km/h pour les motocyclettes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Vitesse limitée à 60km/h pour les cyclomoteurs et les motocyclettes",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_9_image_4.jpeg"
+  ]
+ },
+ {
+  "id": 60,
+  "texte": "Le panneau B29(2) :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Ne concerne pas les motocyclettes roulant à moins de 60km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Concerne tout véhicule à moteur roulant à moins de 60km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Concerne seulement les véhicules automobiles roulant à moins de 60km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_9_image_5.jpeg"
+  ]
+ },
+ {
+  "id": 61,
+  "texte": "Le panneau B8 interdit l’accès :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A tout véhicule de transport de marchandises",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Aux véhicules de transport de marchandises dont le PTAC est supérieur à 3,5T",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A tout véhicule de transport",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_10_image_1.png"
+  ]
+ },
+ {
+  "id": 62,
+  "texte": "Que signifie le panneau B13 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules pesant 5,5T",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules pesant plus de 5,5T",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules pesant moins de 5,5T",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_10_image_2.png"
+  ]
+ },
+ {
+  "id": 63,
+  "texte": "Le panneau B14(4) concerne",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Les véhicules de transport en commun de personnes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Les véhicules de transport de marchandises",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Tout véhicule de transport",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Tout véhicule de tourisme",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_10_image_4.png"
+  ]
+ },
+ {
+  "id": 65,
+  "texte": "A la rencontre du panneau A7, que dois-je faire ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accélérer et passer",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Ralentir, serrer ma droite et passer avec prudence",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Ralentir, serrer ma droite et klaxonner",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_10_image_3.png"
+  ]
+ },
+ {
+  "id": 66,
+  "texte": "A quoi peut-on s’attendre à la vue du panneau A7 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A voir les rails uniquement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A voir une barrière et des rails",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A voir une barrière automatique",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_10_image_3.png"
+  ]
+ },
+ {
+  "id": 67,
+  "texte": "A quoi peut-on s’attendre après le panneau A8",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A voir des rails et une barrière",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A voir un panneau de position uniquement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A voir un panneau de position et des rails",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_1.png"
+  ]
+ },
+ {
+  "id": 68,
+  "texte": "Que doit-on faire à la vue du panneau A8",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accélérer et passer en vérifiant la gauche et la droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Ralentir, regarder à gauche et à droite avant de traverser les rails",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accélérer et passer tout simplement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_2.png"
+  ]
+ },
+ {
+  "id": 69,
+  "texte": "Que doit-on faire à la rencontre du panneau A13a ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Passer en utilisant son avertisseur sonore pour faire dégager les enfants qui se trouveraient sur la route",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Ralentir, faire attention aux enfants et s’arrêter au besoin pour les laisser passer",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Klaxonner et passer rapidement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_3.png"
+  ]
+ },
+ {
+  "id": 70,
+  "texte": "A la rencontre du panneau A3, que faire lorsqu’un véhicule arrive en sens inverse ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "S’arrêter et laisser le véhicule passer",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Poursuivre sa route",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Serrer sa droite, s’arrêter et laisser le véhicule passer",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_4.png"
+  ]
+ },
+ {
+  "id": 71,
+  "texte": "Que peut-on faire à la vue du panneau B1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Poursuivre sa route en ralentissant",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Garer son véhicule",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Changer de direction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Faire demi-tour",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_5.png"
+  ]
+ },
+ {
+  "id": 72,
+  "texte": "A la vue du panneau B3 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Un véhicule peut dépasser un autre véhicule",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Une voiture peut dépasser un camion",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Un camion peut dépasser un autre camion",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Aucun dépassement n’est autorisé",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_6.png"
+  ]
+ },
+ {
+  "id": 73,
+  "texte": "A la rencontre du panneau B33, il est interdit",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A un véhicule poids lourd, de dépasser une voiture",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A un véhicule poids lourd, de dépasser un autre véhicule poids lourd",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A un petit véhicule de dépasser un véhicule poids lourd",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A un véhicule poids lourd de croiser un véhicule léger",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_11_image_7.png"
+  ]
+ },
+ {
+  "id": 74,
+  "texte": "A quelle vitesse peut-on rouler à la vue du panneau B14 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A moins de 50km /h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A plus de 50km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_1.png"
+  ]
+ },
+ {
+  "id": 75,
+  "texte": "Que doit-on faire à la vue du panneau B15 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Passer sans prendre en compte, l’usager venant en sens inverse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Passer en serrant sa droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "S’arrêter pour laisser l’usager venant en sens inverse",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_7.png"
+  ]
+ },
+ {
+  "id": 76,
+  "texte": "Que doit-on faire à la vue du panneau B21c1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Tourner immédiatement à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Tourner à droite à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Tourner à droite avant le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_2.png"
+  ]
+ },
+ {
+  "id": 77,
+  "texte": "A quelle vitesse peut-on rouler à la vue du panneau B25 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A moins de 30km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A la vitesse voulue",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A 30km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A plus de 30km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_3.png"
+  ]
+ },
+ {
+  "id": 78,
+  "texte": "Que m’indique le panneau B31 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "La fin de toutes les intersections sauf le panneau \"STOP\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La fin de tous les panneaux",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La fin de tous les panneaux d’interdiction sauf ceux de stationnement et d’arrêt interdit",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_4.png"
+  ]
+ },
+ {
+  "id": 79,
+  "texte": "A quelle vitesse peut-on rouler à la vue du panneau B33 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A n’importe quelle vitesse tout en respectant la règlementation en vigueur",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A moins de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A plus de 50km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_5.png"
+  ]
+ },
+ {
+  "id": 80,
+  "texte": "Qu’indique le panneau B34 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le dépassement est interdit à tous véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Il est mis fin à l’interdiction de dépasser à tout véhicule",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Il est mis fin à l’interdiction aux petits véhicules seuls de se dépasser",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_12_image_6.png"
+  ]
+ },
+ {
+  "id": 81,
+  "texte": "Que doit-on faire à la rencontre du panneau G1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Passer les rails très rapidement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Ralentir pour passer les rails",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Ralentir, s’assurer qu’aucun train n’arrive ni de droite ni de gauche sur les rails avant de passer",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_13_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 103,
+  "texte": "Le panneau triangle – flèche barrée (AB2) annonce que :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Les usagers venant de gauche et de droite ont la priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Les usagers arrivant de gauche ou de droite perdent la priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Seuls les usagers arrivant de gauche perdent la priorité",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_16_image_1.png"
+  ]
+ },
+ {
+  "id": 104,
+  "texte": "A la vue de la signalisation «STOP\" (AB4), le conducteur doit :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Marquer un arrêt et céder le passage à gauche et à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Céder le passage à droite seulement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Marquer l’arrêt après le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_16_image_2.png"
+  ]
+ },
+ {
+  "id": 106,
+  "texte": "A la vue du panneau \"STOP\" ‘AB4), que dois-je faire ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite et à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je m’arrête et je cède le passage aux usagers venant de ma droite et de ma gauche",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_16_image_2.png"
+  ]
+ },
+ {
+  "id": 107,
+  "texte": "A la vue du panneau triangle pointe en bas (AB3a), que dois-je faire ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je passe",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite seulement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je cède le passage à droite et à gauche",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_16_image_3.png"
+  ]
+ },
+ {
+  "id": 108,
+  "texte": "Le panneau B7b :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit le stationnement à tout véhicule à moteur sauf les camions",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l’accès à tous les véhicules à moteur",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l’accès à tous les véhicules sauf les camions",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_16_image_4.png"
+  ]
+ },
+ {
+  "id": 109,
+  "texte": "A la vue du panneau B6d :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je ne peux pas m’arrêter",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux pas m’arrêter mais je peux stationner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux ni m’arrêter ni stationner",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_17_image_1.png"
+  ]
+ },
+ {
+  "id": 110,
+  "texte": "Que signifie le panneau B9c ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux chevaux",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules agricoles à moteur",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules à traction animal",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_17_image_2.png"
+  ]
+ },
+ {
+  "id": 111,
+  "texte": "A quelle vitesse peut-on rouler à la vue du panneau B43 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A plus de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A la vitesse réglementaire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A moins de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Rien de tout ce qui précède",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_17_image_3.png"
+  ]
+ },
+ {
+  "id": 112,
+  "texte": "A la vue du panneau B43 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je respecte une vitesse de 30 km/h obligatoirement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux faire plus de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux faire moins de 30 km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_17_image_3.png"
+  ]
+ },
+ {
+  "id": 114,
+  "texte": "Que signifie le panneau B2c ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdiction de tourner à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdiction de faire marche arrière",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdiction de faire demi-tour jusqu'à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdiction de faire marche arrière jusqu'à la prochaine intersection incluse",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_17_image_4.png"
+  ]
+ },
+ {
+  "id": 115,
+  "texte": "A la vue du panneau B6a1 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux stationner avant ou après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux stationner ni avant ni après le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_17_image_5.png"
+  ]
+ },
+ {
+  "id": 116,
+  "texte": "A la vue du panneau B21b :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux tourner à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux tourner à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je vais tout droit à la prochaine intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_18_image_2.png"
+  ]
+ },
+ {
+  "id": 117,
+  "texte": "Que signifie le panneau B43",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Stationnement interdit à 30m devant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Stationnement interdit à 30m après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Fin de vitesse minimale obligatoire",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_18_image_1.png"
+  ]
+ },
+ {
+  "id": 118,
+  "texte": "Que signifie le panneau C12 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Obligation d'aller tout droit après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Obligation d'aller tout droit jusqu'à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Circulation à sens unique",
+    "image": null
+   }
+  ],
+  "images": [
+   "/panneaux/interdiction/C12.svg"
+  ]
+ },
+ {
+  "id": 119,
+  "texte": "Que signifie le panneau A21b ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Voie réservée au cycliste",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Voie interdite au cycliste",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Débouché de cycliste venant de gauche seulement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_18_image_4.png"
+  ]
+ },
+ {
+  "id": 121,
+  "texte": "A la vue du panneau B14 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux rouler à plus de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je peux rouler à moins de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à 50km/h strictement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne suis pas concerner pas cette signalisation",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_18_image_5.png"
+  ]
+ },
+ {
+  "id": 122,
+  "texte": "En voiture à la vue du panneau B14 (3) hors agglomération :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux rouler à plus de 60km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à moins de 60km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à 60km/h strictement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne suis pas concerné par cette signalisation",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_19_image_4.jpeg"
+  ]
+ },
+ {
+  "id": 123,
+  "texte": "Quels sont les panneaux qui mettent fin à ce panneau (B3) ?",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_19_image_1.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_19_image_2.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_19_image_3.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_19_image_5.png",
+   "/images_extraites/page_19_image_1.png",
+   "/images_extraites/page_19_image_2.png",
+   "/images_extraites/page_19_image_3.png",
+   "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png"
+  ]
+ },
+ {
+  "id": 127,
+  "texte": "A la vue du panneau A18-1 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "La circulation est alternée à 150m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La circulation est alternée sur 150m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Circulation à double sens à 150m",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png"
+  ]
+ },
+ {
+  "id": 128,
+  "texte": "A la vue du panneau B6a1 il est interdit :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "de s’arrêter avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "de stationner avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "de s’arrêter après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "de stationner après le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_20_image_2.png"
+  ]
+ },
+ {
+  "id": 129,
+  "texte": "Les balises (J3) à anneau rouge :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Indiquent le régime de priorité à appliquer",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Précisent la position d’une intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Délimitent la chaussée",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_20_image_5.png"
+  ]
+ },
+ {
+  "id": 130,
+  "texte": "Cette signalisation indique :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "une entrée d'agglomération",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "une fin d'interdiction de klaxonner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "une limitation de vitesse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "une interdiction de klaxonner",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png"
+  ]
+ },
+ {
+  "id": 131,
+  "texte": "Le panneau (B31) peut mettre fin à une interdiction :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "de dépasser",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "de s’arrêter",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "de stationner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "de rouler à plus de 70km",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_20_image_1.png"
+  ]
+ },
+ {
+  "id": 132,
+  "texte": "A la vue de ce panneau A 1c:",
+  "choix": [
+   {
+    "type": "text",
+    "content": "je vais aborder une succession de virage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je dois accélérer pour réduire les effets de la force centrifuge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je dois réduire ma vitesse avant le premier virage pour diminuer les effets de la force centrifuge",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_20_image_6.png"
+  ]
+ },
+ {
+  "id": 135,
+  "texte": "A la vue du panneau A7-1 je dois rencontrer un passage à niveau équipé de :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "deux barrières à fonctionnement manuel",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "deux demi – barrière à fonctionnement automatique",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "deux demi – barrière à fonctionnement automatique avec feux clignotant",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png"
+  ]
+ },
+ {
+  "id": 136,
+  "texte": "Le panneau B31 peut signaler la fin :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "d’une route à caractère prioritaire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "d’une limitation de vitesse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "d’une interdiction de stationnement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "d’une interdiction d’arrêter",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_21_image_1.png"
+  ]
+ },
+ {
+  "id": 137,
+  "texte": "A la vue du panneau AB2, j’ai la priorité :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "a la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A toutes les intersections",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Seulement avant la prochaine intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_21_image_4.png"
+  ]
+ },
+ {
+  "id": 138,
+  "texte": "A la vue du panneau AB7, je peux rencontrer un panneau :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Cédez le passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Stop",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Sens interdit",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "D’intersection de routes de même nature",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_21_image_5.png"
+  ]
+ },
+ {
+  "id": 139,
+  "texte": "En rase campagne, le panneau AB1 est implanté à quelle distance de l’intersection ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "0m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "30m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "50m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "150m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Rien de tout ce qui précède",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_21_image_6.png"
+  ]
+ },
+ {
+  "id": 140,
+  "texte": "En rase campagne, le panneau AB2 est implanté à combien de mètre environ de l’intersection :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "100 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "50 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "150 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "0 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Rien de tout ce qui précède",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_22_image_1.png"
+  ]
+ },
+ {
+  "id": 141,
+  "texte": "En agglomération, le panneau AB2 est implanté à combien de mètre environ de l’intersection :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "100 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "50 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "150 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "0 mètre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A proximité de l’intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_22_image_2.png"
+  ]
+ },
+ {
+  "id": 143,
+  "texte": "A la vue de ce panneau (AK 22), je ralentis car :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "je risque de déraper",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je risque de projeter des gravillons sur les autres véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "c’est un danger permanent",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_22_image_6.jpeg"
+  ]
+ },
+ {
+  "id": 144,
+  "texte": "A la vue de cette signalisation (B5c)",
+  "choix": [
+   {
+    "type": "text",
+    "content": "je m’arrête à la hauteur du panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je ralentis et poursuis ma route",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je ralentis et je m’arrête au poste de péage",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_22_image_3.png"
+  ]
+ },
+ {
+  "id": 145,
+  "texte": "A la vue de cette signalisation (B14 et B25) je peux rouler à :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "20km/",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "40km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "80km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_22_image_4.png",
+   "/images_extraites/page_22_image_5.png"
+  ]
+ },
+ {
+  "id": 146,
+  "texte": "Ce panneau (B1) indique que :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "L’accès est interdit à tous les véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "L’accès est interdit aux véhicules à moteur seulement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La rue en sens inverse est à sens unique",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_23_image_3.png"
+  ]
+ },
+ {
+  "id": 147,
+  "texte": "Ce panneau (A13b) indique :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "un passage pour piétons",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "l’obligation aux piétons d’emprunter la voie réservée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "un seul passage pour piétons",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "plusieurs passages aux piétons sur 100m",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_23_image_4.png"
+  ]
+ },
+ {
+  "id": 148,
+  "texte": "La signalisation (B26) m’oblige à mettre les chaines à neige au moins sur les deux roues motrices :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "oui",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "non",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_23_image_5.png"
+  ]
+ },
+ {
+  "id": 149,
+  "texte": "A la vue de ce panneau (B14) la limitation de vitesse concerne :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "tous les véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "pas tous les véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "elle commence à hauteur du panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "elle commence après le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_23_image_2.png"
+  ]
+ },
+ {
+  "id": 150,
+  "texte": "A la vue de ce panneau A15a1,",
+  "choix": [
+   {
+    "type": "text",
+    "content": "je peux rencontrer des animaux sauvages",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je peux rencontrer des animaux domestiques",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je ralentis",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_23_image_6.png"
+  ]
+ },
+ {
+  "id": 151,
+  "texte": "A partir de ce panneau (B43), je peux rouler à :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "plus de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "moins de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "la vitesse voulue, en respectant la règlementation en vigueur",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_23_image_1.png"
+  ]
+ },
+ {
+  "id": 155,
+  "texte": "Ce panneau (AK5):",
+  "choix": [
+   {
+    "type": "text",
+    "content": "est permanent",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "est temporaire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "impose un ralentissement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "n’impose pas un ralentissement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_24_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 156,
+  "texte": "Ce panneau (A1d) indique :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "deux ou trois virages maximum",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "plusieurs virages",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "un virage",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_24_image_1.png"
+  ]
+ },
+ {
+  "id": 157,
+  "texte": "A la vue du panneau B21c2, que faire à la prochaine intersection ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "je peux tourner à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je dois tourner à gauche",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_24_image_3.png"
+  ]
+ },
+ {
+  "id": 159,
+  "texte": "Ce panneau (AK5) annonce des travaux :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "oui",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "non",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "c’est un signal avancé",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "c’est un signal de position",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_25_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 160,
+  "texte": "Ce panneau indique :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "que le premier virage est à 150m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "plusieurs virages à 500m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "plusieurs virages sur 500m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Un ralentissement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png"
+  ]
+ },
+ {
+  "id": 161,
+  "texte": "Ce signal annonce :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "un danger particulier",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "la pluie",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "que je dois ralentir et passer",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_25_image_3.png"
+  ]
+ },
+ {
+  "id": 165,
+  "texte": "Les balises qui positionnent un virage sont :",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_spe/{6372ACD6-2DA8-44A3-A7FB-F88EFBFD9A61}.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_spe/{1B4B9938-3399-487A-9EF5-CE0134A6F606}.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_spe/{F9D7F8DE-1B92-4AF1-BC17-530303C297AC}.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_spe/{905A45C3-1EC7-40AF-8D5B-4D280057960F}.png"
+   }
+  ],
+  "images": [
+   "/images_spe/{6372ACD6-2DA8-44A3-A7FB-F88EFBFD9A61}.png",
+   "/images_spe/{1B4B9938-3399-487A-9EF5-CE0134A6F606}.png",
+   "/images_spe/{F9D7F8DE-1B92-4AF1-BC17-530303C297AC}.png",
+   "/images_spe/{905A45C3-1EC7-40AF-8D5B-4D280057960F}.png"
+  ]
+ },
+ {
+  "id": 167,
+  "texte": "Ce panneau B6a1-1 indique que le stationnement est :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Limité à 1h30, payant",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Gratuit, à durée limitée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Payant, à durée illimitée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Payant, à durée limitée",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_26_image_1.png"
+  ]
+ },
+ {
+  "id": 168,
+  "texte": "A cette image Im1 P64, sur la ligne brisée à bord de ce véhicule, je peux :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "m’arrêter",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "stationner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "circuler",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_26_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 170,
+  "texte": "Sur cette image Im2 P64, la ligne jaune discontinue en bordure du trottoir :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit l’arrêt",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Autorise l’arrêt",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit le stationnement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Autorise le stationnement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_27_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 171,
+  "texte": "Sur cette image Im2 P64 à bord de ce véhicule, je peux",
+  "choix": [
+   {
+    "type": "text",
+    "content": "m’arrêter",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "stationner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "circuler",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_27_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 172,
+  "texte": "Sur cette image Im3 P64 à bord de ce véhicule je peux :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "avancer à la limite de la ligne transversale",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "avancer à la limite de la chaussée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Franchir la ligne transversale",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_27_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 173,
+  "texte": "Sur cette image Im4 P64 à bord de ce véhicule je peux:",
+  "choix": [
+   {
+    "type": "text",
+    "content": "m’arrêter à la limite de la ligne transversale",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "franchir la ligne transversale avant de céder le passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "franchir la ligne transversale en l’absence de tout véhicule",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_28_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 174,
+  "texte": "Sur cette image Im4 P64 à bord de ce véhicule, je peux :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "m’arrêter immédiatement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "avancer à la limite de la ligne transversale",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "avancer à la limite de la chaussée abordée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Franchir la ligne transversale",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_28_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 179,
+  "texte": "Ce panneau (B 22a) indique une voie réservée :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "aux cycles uniquement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "aux cyclistes et cyclomotoristes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "à tous les véhicules",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_29_image_2.png"
+  ]
+ },
+ {
+  "id": 180,
+  "texte": "L’interdiction de tourner à droite concerne :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "tous les véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "tous les véhicules affectés au transport de marchandises de plus de 6T",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "les véhicules affectés au transport de marchandises dont le PTAC est supérieur à 3,5T",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_29_image_3.png"
+  ]
+ },
+ {
+  "id": 181,
+  "texte": "La limitation de vitesse:",
+  "choix": [
+   {
+    "type": "text",
+    "content": "commence à la hauteur du panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "commence à 150m du panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "commence à 50m du panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "concerne tous les véhicules",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_29_image_1.png"
+  ]
+ },
+ {
+  "id": 182,
+  "texte": "Ce panneau (AK4) indique une chaussée glissante",
+  "choix": [
+   {
+    "type": "text",
+    "content": "temporaire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "permanente",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "concerne tous les véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "il faut ralentir",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_29_image_4.jpeg"
+  ]
+ },
+ {
+  "id": 183,
+  "texte": "La limitation de vitesse :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "commence au panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "commence à 300 mètres",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "s'étend sur 300 mètres",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png"
+  ]
+ },
+ {
+  "id": 190,
+  "texte": "Cette signalisation :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "impose une limitation de vitesse aux transports de marchandises",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "interdit accès à tous véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "interdit l'accès aux véhicules de transport de marchandises",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "impose la limitation de vitesse à tous véhicules",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_30_image_1.png",
+   "/images_extraites/page_30_image_2.png"
+  ]
+ },
+ {
+  "id": 191,
+  "texte": "Ce panneau A18 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "signale une circulation alternée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "signale une circulation dans les deux sens",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "prend effet à 150 mètres environ",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "prend effet à partir du panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_31_image_2.png"
+  ]
+ },
+ {
+  "id": 192,
+  "texte": "Ce panneau A 13a indique :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "la proximité d’une école",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "un endroit fréquenté par les enfants",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "un terrain de jeu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "un marché",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_31_image_1.png"
+  ]
+ },
+ {
+  "id": 193,
+  "texte": "A la vue du panneau A13b",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je passe derrière le piéton en laissant un intervalle d’au moins 1m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je passe devant le piéton qui me voit bien, en laissant un intervalle d’au moins 1m",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je klaxonne pour obliger le piéton à vite traverser",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je m’arrête pour laisser passer le piéton",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_31_image_3.png"
+  ]
+ },
+ {
+  "id": 194,
+  "texte": "A la vue du panneau C12 quel panneau l’usager venant en sens inverse doit voir à l’autre bout de la chaussée?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le panneau \"priorité par rapport à la circulation venant en sens inverse\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le panneau \"céder le passage à la circulation venant en sens inverse\"",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le panneau \"sens interdit\"",
+    "image": null
+   }
+  ],
+  "images": [
+   "/panneaux/interdiction/C12.svg"
+  ]
+ },
+ {
+  "id": 195,
+  "texte": "Le panneau B7a :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit le stationnement à tout véhicule léger et aux motocyclettes",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l'accès aux véhicules à moteur à l'exception des cyclomoteurs",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit le stationnement à tout véhicule sauf les motocycles et les véhicules légers.",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_31_image_5.png"
+  ]
+ },
+ {
+  "id": 198,
+  "texte": "A la rencontre du panneau \"arrêt et stationnement interdits\", l’interdiction finit",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A partir du panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "15 mètres après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A la prochaine intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_32_image_1.png"
+  ]
+ },
+ {
+  "id": 199,
+  "texte": "A la rencontre du panneau \"arrêt et stationnement interdits\", l'interdiction finit :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Avant la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "30 mètres après l'intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_32_image_1.png"
+  ]
+ },
+ {
+  "id": 200,
+  "texte": "Le panneau B2b :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit de tourner à gauche à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit de tourner à droite à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Oblige à tourner à droite à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Oblige à tourner à gauche à la prochaine intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_32_image_3.png"
+  ]
+ },
+ {
+  "id": 201,
+  "texte": "Le panneau B2a",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit de tourner à gauche à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit de tourner à gauche dans cette rue",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Oblige à tourner à gauche à la prochaine intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_32_image_4.png"
+  ]
+ },
+ {
+  "id": 205,
+  "texte": "Ce panneau signale :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "une voie de détresse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "une rue à sens unique",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "une voie sans issue",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "un parc de stationnement",
+    "image": null
+   }
+  ],
+  "images": [
+   "/panneaux/interdiction/C26a.svg"
+  ]
+ },
+ {
+  "id": 218,
+  "texte": "A cette intersection I17, quel doit être l’ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Jaune – vert – bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Bleu – vert – jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Rien de tout ce qui précède",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_35_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 220,
+  "texte": "A cette intersection I14, quel doit être l’ordre de passage des véhicules?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1. le véhicule bleu démarre, fait ¼ de tour et s’arrête 2. le véhicule rouge passe ensuite 3. le véhicule jaune passe 4. le véhicule bleu après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1. le véhicule bleu démarre, fait ¼ de tour et s’arrête 2. le véhicule jaune passe, 3. le véhicule rouge passe ensuite 4. le véhicule bleu passe après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_36_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 225,
+  "texte": "Quel doit être l’ordre de passage des véhicules à cette intersection I3 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule rouge, le véhicule jaune et le véhicule bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu, le véhicule jaune et le véhicule rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Les véhicules jaune, rouge et bleu",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_37_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 226,
+  "texte": "A cette intersection I7 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Il faut appliquer la règle de la priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Il faut appliquer la règle de courtoisie",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La voiture jaune doit céder le passage à la rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La voiture rouge doit céder le passage à la jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_37_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 227,
+  "texte": "A l’intersection I9 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule jaune peut tourner immédiatement à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune peut tourner immédiatement à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune peut aller immédiatement tout droit",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_38_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 228,
+  "texte": "A cette intersection I7, en agglomération, le véhicule rouge est sur la chaussée revêtue et le véhicule jaune est sur la chaussée en terre, quelle est la règle de priorité à observer ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "La règle de courtoisie",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La règle de la priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La règle de la perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La règle de la priorité de passage",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_38_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 229,
+  "texte": "A cette intersection I7, hors agglomération, le véhicule rouge est sur la chaussée revêtue et le véhicule jaune est sur la chaussée en terre, quelle est la règle de priorité à appliquer ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "La priorité de passage par le véhicule rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La perte de priorité par le véhicule jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La priorité à droite par les deux véhicules",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "La règle de courtoisie par les deux véhicules",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_38_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 230,
+  "texte": "A cette intersection I8, quel doit être l’ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1. les véhicules, jaune, bleu et la moto passent simultanément 2. le véhicule rouge passe après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1. les véhicules jaune et bleu passent 2. le véhicule rouge passe 3. la moto passe après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_39_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 231,
+  "texte": "A cette intersection I9, qui passera définitivement le premier ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "la moto",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_39_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 233,
+  "texte": "A cette intersection I10, quel doit être l'ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1. la moto, 2. le véhicule jaune ensuite, 3. le véhicule bleu après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1. le véhicule jaune, 2. le véhicule bleu ensuite, 3. la moto après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_40_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 234,
+  "texte": "A cette intersection I12, quel doit être l'ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "le véhicule bleu, le véhicule rouge et le véhicule vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule vert démarre, fait ¼ de tour et s'arrête, le véhicule bleu tourne, le véhicule rouge passe et le vert continue",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule rouge avance en suivant le véhicule bleu qui tourne puis le véhicule vert tourne après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_40_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 235,
+  "texte": "A cette intersection I18, quel doit être l’ordre de passage des véhicules?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "- le véhicule orange marque un arrêt - les véhicules jaune, rouge et vert passent simultanément - le véhicule orange laisse passer les piétons et passera au feu vert.",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "– les véhicules jaune, rouge et vert passent simultanément - le véhicule orange qui a vu la flèche verte tourne à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "- véhicule orange tourne immédiatement - les véhicules jaune, rouge et vert passent simultanément",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_41_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 236,
+  "texte": "Avant cette intersection I6, quel panneau ont rencontré les véhicules jaune et rouge ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "panneau indiquant l’intersection d’une route à grande circulation",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "panneau indiquant le caractère prioritaire de la route",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_41_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 237,
+  "texte": "A cette intersection I17, quel sera l'ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "le véhicule jaune, le véhicule vert et le véhicule bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule bleu, le véhicule vert et le véhicule jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule bleu passe derrière le véhicule jaune et le véhicule vert après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_41_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 238,
+  "texte": "A cette intersection I22, quel sera l'ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Les véhicules jaune et bleu passent simultanément le véhicule rouge laisse passer les piétons et tourne à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule rouge tourne immédiatement à droite et les véhicules jaune et bleu passent après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Pendant que les véhicules jaune et bleu passent simultanément, le véhicule rouge tourne à droite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_42_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 240,
+  "texte": "Sur cette image PN1, le véhicule bleu doit :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "S’arrêter devant la demi-barrière et attendre le passage du train",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Attendre que la demi-barrière s’élève et que le feu rouge s’éteigne avant de démarrer",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Pouvoir se faufiler entre les demi-barrières pour partir après le passage du train",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_42_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 241,
+  "texte": "Sur cette image PN3, les véhicules rouge et bleu doivent :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Passer",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Attendre devant le premier panneau de signalisation et passer après l’avion",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Attendre devant le deuxième panneau d e signalisation et ne passer qu’après l’extinction du feu",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_43_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 242,
+  "texte": "Sur cette image PN1, le véhicule jaune se situe à :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "150m environ du passage à niveau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "100m environ du passage à niveau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "50m environ du passage à niveau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_43_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 244,
+  "texte": "A cette intersection I11, quel sera l'ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1- la moto, 2-le véhicule jaune ensuite, 3-le véhicule rouge après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- le véhicule jaune, 2-le véhicule rouge ensuite, 3-la moto après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_44_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 245,
+  "texte": "A cette intersection I12, quel est le véhicule qui passera définitivement le premier ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "le véhicule rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule vert",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_44_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 246,
+  "texte": "A cette intersection I24, quel sera l’ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1- le véhicule bleu 2- le véhicule rouge ensuite 3- le véhicule vert après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- le véhicule vert 2- le véhicule bleu ensuite 3- le véhicule rouge après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_45_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 247,
+  "texte": "A cette intersection I26, quel est le véhicule qui passera le premier ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule Jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule Rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_45_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 248,
+  "texte": "Quel panneau verra le véhicule jaune à cette intersection I3 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Panneau d'intersection de deux routes de même nature",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau indiquant le caractère prioritaire d'une route",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Aucun panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_45_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 249,
+  "texte": "A cette intersection I14, quel est le véhicule qui passera définitivement le premier ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule Rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_46_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 250,
+  "texte": "A cette intersection I1, quel est l’ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1- Le véhicule jaune 2- Le véhicule rouge 3- Le véhicule vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- Le véhicule rouge 2- Les véhicules jaune et vert ensuite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_46_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 251,
+  "texte": "A cette intersection I5, quel sera l'ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1-le véhicule vert marque un arrêt, 2-les véhicules rouge et jaune passent ensuite, 3-enfin le véhicule vert passe",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- le véhicule rouge passe, 2-le véhicule vert passe, 3-le véhicule jaune passe après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_47_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 252,
+  "texte": "A cette intersection I14, quel sera l’ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1- le véhicule bleu passe 2- le véhicule jaune passe ensuite 3- Enfin le véhicule rouge passe",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1-le véhicule bleu démarre, fait un quart de tour et s’arrête 2- le véhicule rouge passe 3- le véhicule bleu passe ensuite 4- enfin le véhicule jaune passe",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- le véhicule bleu démarre fait un quart de tour et s’arrête 2- le véhicule jaune passe 3- le véhicule rouge passe ensuite 4 – enfin le véhicule bleu passe",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_47_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 253,
+  "texte": "A cette intersection I23, quel sera l'ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1- les véhicules vert et rouge passent, 2-les véhicules jaune et bleu passent après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- les véhicules jaune et bleu s'arrêtent, 2-les véhicules vert et rouge passent, 3-le véhicule bleu tourne",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- le véhicule bleu tourne, 2-les véhicules vert et rouge passent, 3-le véhicule jaune passe au feu vert",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_48_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 254,
+  "texte": "A cette intersection I 26, quel sera l’ordre de passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "1- les véhicules jaune et vert passent 2- le véhicule bleu et le véhicule rouge marque un arrêt",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "1- les véhicules jaune, bleu et vert marquent un arrêt 2- le véhicule rouge passe 3- les véhicules qui auront le feu vert passeront après le véhicule rouge",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_48_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 255,
+  "texte": "Quel panneau le conducteur du véhicule vert peut rencontrer à cette intersection I15 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Panneau d’intersection de deux routes de même nature",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau d’intersection d’une route à grande circulation et d’une route secondaire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau indiquant le caractère prioritaire d’une route",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Panneau indiquant la fin du caractère prioritaire d’une route",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_49_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 256,
+  "texte": "A cette intersection I23, quel est le véhicule qui passera le dernier ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule Bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Les véhicules Jaune et bleu",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_49_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 257,
+  "texte": "A cette intersection I20, quel est le véhicule qui peut passer immédiatement ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert qui a sa droite libre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Aucun véhicule",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Les véhicules vert et jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_49_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 272,
+  "texte": "A la vue de ce panneau B3 je peux dépasser :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Tous véhicules à moteur qui me précèdent",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Un motocycliste sans side-car",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Un véhicule à traction animale",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Un cyclomotoriste sans side-car",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_52_image_1.png"
+  ]
+ },
+ {
+  "id": 273,
+  "texte": "A la vue du panneau B3 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "J’accélère et je passe",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne dois pas dépasser",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je dois dépasser par la droite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_52_image_1.png"
+  ]
+ },
+ {
+  "id": 287,
+  "texte": "Sur cette image D9",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule bleu est en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu effectue une bonne manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu n’est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu effectue une mauvaise manœuvre",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_54_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 288,
+  "texte": "Sur cette chaussée D10 à trois voies et à double sens de circulation :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule jaune est en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune n’est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune effectue une bonne manoeuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune effectue une mauvaise manoeuvre",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_54_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 289,
+  "texte": "Sur cette image D11",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule jaune effectue une bonne manoeuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune n'est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune effectue une mauvaise manoeuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune est en infraction",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_55_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 290,
+  "texte": "Sur cette image D12",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule vert est en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert effectue une bonne manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert n’est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert effectue une mauvaise manœuvre",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_55_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 291,
+  "texte": "Sur cette chaussée D13 à quatre voies et à double sens de circulation,",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule vert n'est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert effectue une bonne manoeuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert effectue une mauvaise manoeuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert est en infraction",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_56_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 292,
+  "texte": "Sur cette chaussée D13 à quatre voies et à sens unique :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule vert n’est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert effectue une bonne manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert effectue une mauvaise manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule vert est en infraction",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_56_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 293,
+  "texte": "Sur cette image D9 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule bleu est en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu n’est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu effectue une mauvaise manoeuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu effectue une bonne manoeuvre",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_56_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 294,
+  "texte": "Sur cette chaussée D10 à trois voies et à sens unique de circulation",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule jaune est en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune effectue une bonne manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune effectue une mauvaise manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule jaune n’est pas en infraction",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_57_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 295,
+  "texte": "Sur cette image D4",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Le véhicule bleu est en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu n’est pas en infraction",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu effectue une bonne manœuvre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Le véhicule bleu effectue une mauvaise manœuvre",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_57_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 319,
+  "texte": "A cette intersection Im4 ; P55, l’usager se trouvant dans la voie du milieu peut :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "tourner à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "tourner à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "continuer tout droit",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_61_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 320,
+  "texte": "A cette intersection (Im5 ; P55) le véhicule bleu passe :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "avant le véhicule blanc",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "après le véhicule blanc",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le dernier",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_61_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 321,
+  "texte": "A cette intersection (Im6 ; P65) quel est le véhicule qui passe le premier ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "le rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le bleu",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_62_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 322,
+  "texte": "A cette intersection Im7 ; P65, quel est le véhicule qui peut passer immédiatement ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "le bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le vert",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_62_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 323,
+  "texte": "A cette intersection Im8 P55 le véhicule vert peut :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "tourner immédiatement à droit",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "continuer tout droit",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "ne peut tourner immédiatement à droite",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_62_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 333,
+  "texte": "Sur cette image Im 3 quel est l'ordre de passage des voitures",
+  "choix": [
+   {
+    "type": "text",
+    "content": "rouge d'abord, bleue ensuite et enfin vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleue d'abord puis vert et rouge simultanément, vert d'abord, bleue ensuite et rouge en fin",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_64_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 334,
+  "texte": "Donnez la règle à appliquer et l’ordre de passage des véhicules :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "rouge, bleu, jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu, jaune, rouge",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_64_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 335,
+  "texte": "Sur cette image Im2 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   {
+    "type": "text",
+    "content": "priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "jaune et bleu simultanément puis rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "rouge, jaune, bleu",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_65_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 336,
+  "texte": "Sur cette image Im3 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   {
+    "type": "text",
+    "content": "priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "jaune, bleu, rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu, rouge, jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_65_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 337,
+  "texte": "Sur cette image Im4 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "courtoisie",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "jaune et rouge simultanément puis bleu et blanc après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Bleu et blanc simultanément puis rouge et jaune après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_65_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 338,
+  "texte": "Sur cette image Im5 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleue, rouge, jaune",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu et jaune simultanément puis rouge après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_66_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 339,
+  "texte": "Sur cette image Im6 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   {
+    "type": "text",
+    "content": "priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "rouge d’abord, puis bleu et jaune après",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu, rouge et jaune",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_66_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 340,
+  "texte": "Sur cette image Im7 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   {
+    "type": "text",
+    "content": "perte de priorité",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "priorité de passage",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "la priorité à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu, jaune, rouge",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu et rouge simultanément, puis jaune après",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_67_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 341,
+  "texte": "Sur cette image Im1 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_67_image_3.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_67_image_4.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_67_image_5.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_67_image_6.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_67_image_7.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_67_image_2.jpeg",
+   "/images_extraites/page_67_image_3.png",
+   "/images_extraites/page_67_image_4.png",
+   "/images_extraites/page_67_image_5.png",
+   "/images_extraites/page_67_image_6.png",
+   "/images_extraites/page_67_image_7.png"
+  ]
+ },
+ {
+  "id": 342,
+  "texte": "Sur cette image Im2 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_13.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_14.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_2.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_19.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_21.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_68_image_12.jpeg",
+   "/images_extraites/page_68_image_13.png",
+   "/images_extraites/page_68_image_14.png",
+   "/images_extraites/page_68_image_2.png",
+   "/images_extraites/page_68_image_19.png",
+   "/images_extraites/page_68_image_21.png"
+  ]
+ },
+ {
+  "id": 343,
+  "texte": "Sur cette image Im3 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_17.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_18.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_14.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_2.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_19.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_68_image_16.jpeg",
+   "/images_extraites/page_68_image_17.png",
+   "/images_extraites/page_68_image_18.png",
+   "/images_extraites/page_68_image_14.png",
+   "/images_extraites/page_68_image_2.png",
+   "/images_extraites/page_68_image_19.png"
+  ]
+ },
+ {
+  "id": 344,
+  "texte": "Sur cette image, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_17.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_13.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_2.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_19.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_68_image_21.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_68_image_20.jpeg",
+   "/images_extraites/page_68_image_17.png",
+   "/images_extraites/page_68_image_13.png",
+   "/images_extraites/page_68_image_2.png",
+   "/images_extraites/page_68_image_19.png",
+   "/images_extraites/page_68_image_21.png"
+  ]
+ },
+ {
+  "id": 345,
+  "texte": "Sur cette image Im5 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_12.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_13.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_5.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_6.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_69_image_11.jpeg",
+   "/images_extraites/page_69_image_12.png",
+   "/images_extraites/page_69_image_13.png",
+   "/images_extraites/page_69_image_5.png",
+   "/images_extraites/page_69_image_6.png",
+   "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png"
+  ]
+ },
+ {
+  "id": 346,
+  "texte": "Sur cette image Im6 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_12.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_13.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_15.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_16.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_69_image_1.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_69_image_14.jpeg",
+   "/images_extraites/page_69_image_12.png",
+   "/images_extraites/page_69_image_13.png",
+   "/images_extraites/page_69_image_15.png",
+   "/images_extraites/page_69_image_16.png",
+   "/images_extraites/page_69_image_1.png"
+  ]
+ },
+ {
+  "id": 347,
+  "texte": "Sur cette image Im7 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_18.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_1.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_20.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_3.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_21.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_69_image_17.jpeg",
+   "/images_extraites/page_70_image_18.png",
+   "/images_extraites/page_70_image_1.png",
+   "/images_extraites/page_70_image_20.png",
+   "/images_extraites/page_70_image_3.png",
+   "/images_extraites/page_70_image_21.png"
+  ]
+ },
+ {
+  "id": 348,
+  "texte": "Sur cette image Im8 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_4.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_9.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_3.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_21.png"
+   },
+   {
+    "type": "image",
+    "content": "",
+    "image": "/images_extraites/page_70_image_19.png"
+   }
+  ],
+  "images": [
+   "/images_extraites/page_70_image_22.jpeg",
+   "/images_extraites/page_70_image_4.png",
+   "/images_extraites/page_70_image_9.png",
+   "/images_extraites/page_70_image_3.png",
+   "/images_extraites/page_70_image_21.png",
+   "/images_extraites/page_70_image_19.png"
+  ]
+ },
+ {
+  "id": 349,
+  "texte": "Sur cette image Im N°1 P60:",
+  "choix": [
+   {
+    "type": "text",
+    "content": "nous sommes en présence d’une ligne d’avertissement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule bleu peut dépasser",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le véhicule rouge peut s’arrêter sur la chaussée",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "la ligne de rive peut être franchie",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_70_image_23.jpeg"
+  ]
+ },
+ {
+  "id": 350,
+  "texte": "Sur cette image (Im 1 p57), quelle est la position de l'agent qui vous autorise le passage ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Position a",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Position b",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Position c",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_71_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 351,
+  "texte": "Quel est l’ordre de passage des véhicules à cette intersection (Im 2)",
+  "choix": [
+   {
+    "type": "text",
+    "content": "rouge- jaune – bleu – blanc",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "rouge et bleu simultanément puis blanc et jaune sur ordre de l’agent",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "jaune et blanc simultanément puis bleu et rouge sur ordre de l’agent",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_71_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 352,
+  "texte": "A cette intersection In 3, quel sera l’ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "rouge – blanc- jaune –vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu et rouge simultanément puis bleu et vert au feu vert a b c",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu et vert simultanément puis rouge et jaune sur l’ordre de l’agent",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_71_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 353,
+  "texte": "Sur cette image (Im5) que signifie le geste de l'agent N°1 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "passer rapidement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "ralentir",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "s'arrêter",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/image.png"
+  ]
+ },
+ {
+  "id": 354,
+  "texte": "Sur cette image Im 5 que signifie le geste de l'agent N°2 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "passer rapidement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "ralentir",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "s'arrêter",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/image.png"
+  ]
+ },
+ {
+  "id": 355,
+  "texte": "Sur cette image Im 5 que signifie la position de l'agent N°3 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "passer rapidement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "ralentir",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "s'arrêter",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png"
+  ]
+ },
+ {
+  "id": 356,
+  "texte": "A cette intersection Im 6 quel sera l'ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "jaune-rouge-bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleu et jaune simultanément puis rouge dès que la chaussée abordée par lui sera libre",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "vert, jaune et rouge, bleu sur l'ordre de l'agent",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png"
+  ]
+ },
+ {
+  "id": 357,
+  "texte": "A cette image Im 7 quel sera l'ordre de passage des véhicules ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "vert et jaune, puis rouge et bleu",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "rouge et bleu puis le jaune et vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "vert et jaune, puis rouge et bleu sur ordre de l'agent",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_74_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 358,
+  "texte": "Sur cette image Im 1 quel est l'ordre de passage des voitures :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "rouge et jaune simultanément puis bleue au feu vert",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "bleue puis rouge et jaune simultanément",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "jaune d'abord, bleue ensuite et enfin rouge",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_74_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 413,
+  "texte": "Le panneau B7b :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit le stationnement à tout véhicule à moteur sauf les camions",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l’accès à tous les véhicules à moteur",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit l’accès à tous les véhicules sauf les camions",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_83_image_4.png"
+  ]
+ },
+ {
+  "id": 414,
+  "texte": "A la vue du panneau B6d :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je ne peux pas m’arrêter",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux pas m’arrêter mais je peux stationner",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux ni m’arrêter ni stationner",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_83_image_3.png"
+  ]
+ },
+ {
+  "id": 416,
+  "texte": "Que signifie le panneau B9c ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Accès interdit aux chevaux",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules agricoles à moteur",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Accès interdit aux véhicules à traction animale",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_83_image_1.png"
+  ]
+ },
+ {
+  "id": 427,
+  "texte": "A quelle vitesse peut-on rouler à la vue du panneau B43 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "A 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A plus de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A la vitesse réglementaire",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "A moins de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Rien de tout ce qui précède",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_83_image_2.png"
+  ]
+ },
+ {
+  "id": 452,
+  "texte": "A la vue du panneau B43 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je respecte une vitesse de 30 km/h obligatoirement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux faire plus de 30 km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux faire moins de 30 km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_87_image_3.png"
+  ]
+ },
+ {
+  "id": 454,
+  "texte": "Que signifie le panneau B2c ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Interdit de tourner à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit de faire marche arrière",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit de faire demi-tour jusqu'à la prochaine intersection incluse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Interdit de faire marche arrière jusqu'à la prochaine intersection incluse",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_87_image_1.png"
+  ]
+ },
+ {
+  "id": 455,
+  "texte": "A la vue du panneau B6a1 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux stationner avant ou après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux stationner avant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux stationner ni avant ni après le panneau",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_87_image_2.png"
+  ]
+ },
+ {
+  "id": 456,
+  "texte": "A la vue du panneau B21b :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux tourner à droite",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux tourner à gauche",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux faire demi-tour",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je vais tout droit à la prochaine intersection",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_87_image_4.png"
+  ]
+ },
+ {
+  "id": 457,
+  "texte": "Que signifie le panneau B43",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Stationnement interdit à 30m devant le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Stationnement interdit à 30m après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Fin de vitesse minimale obligatoire",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_88_image_1.png"
+  ]
+ },
+ {
+  "id": 468,
+  "texte": "Que signifie le panneau C12 ?",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Obligation d'aller tout droit après le panneau",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Obligation d'aller tout droit jusqu'à la prochaine intersection",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Circulation à sens unique",
+    "image": null
+   }
+  ],
+  "images": [
+   "/panneaux/interdiction/C12.svg"
+  ]
+ },
+ {
+  "id": 626,
+  "texte": "Les mains sur le volant sont placées correctement sur le dessin :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Dessin a",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Dessin b",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Dessin c",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Dessin d",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_113_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 682,
+  "texte": "A la vue du panneau B14 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux rouler à plus de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne peux pas rouler à moins de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à 50km/h strictement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne suis pas concerné pas cette signalisation",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à moins de 50km/h",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_117_image_1.png"
+  ]
+ },
+ {
+  "id": 687,
+  "texte": "A la vue du panneau B14 :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Je peux rouler à plus de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "je peux rouler à moins de 50km/h",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je peux rouler à 50km/h strictement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Je ne suis pas concerné pas cette signalisation",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_118_image_1.png"
+  ]
+ },
+ {
+  "id": 912,
+  "texte": "La liaison entre le moteur et les roues est établie sur le schéma :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "Schéma a",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Schéma b",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "Schéma c",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_135_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 919,
+  "texte": "Le conducteur doit intervenir le plus rapidement possible si l’un de ces voyants s’allume :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "en circulation",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "alors qu’il met le contact",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_extraites/page_136_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 924,
+  "texte": "La pré-signalisation doit être indiquée par :",
+  "choix": [
+   {
+    "type": "text",
+    "content": "les plaques d'immatriculation",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "les feux de croisement",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le signal de détresse",
+    "image": null
+   },
+   {
+    "type": "text",
+    "content": "le triangle de pré-signalisation",
+    "image": null
+   }
+  ],
+  "images": [
+   "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png"
+  ]
+ }
+]

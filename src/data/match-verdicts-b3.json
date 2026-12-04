@@ -1,0 +1,737 @@
+[
+ {
+  "id": 251,
+  "image": "/images_extraites/page_47_image_2.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène photo I5 : losange route prioritaire (AB6) en bas à gauche + losange vu de dos en haut à droite"
+ },
+ {
+  "id": 252,
+  "image": "/images_extraites/page_47_image_1.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène I14 : un seul panneau visible, triangle « priorité à droite » (AB1) en bas à gauche"
+ },
+ {
+  "id": 253,
+  "image": "/images_extraites/page_48_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de nuit avec feux tricolores, aucun panneau"
+ },
+ {
+  "id": 254,
+  "image": "/images_extraites/page_48_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de nuit avec feux tricolores et camion de pompiers, aucun panneau"
+ },
+ {
+  "id": 255,
+  "image": "/images_extraites/page_49_image_2.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène I15 : deux cédez le passage nus (≈ AB3a sans panneau-texte)"
+ },
+ {
+  "id": 256,
+  "image": "/images_extraites/page_49_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de nuit avec feux tricolores, aucun panneau"
+ },
+ {
+  "id": 257,
+  "image": "/images_extraites/page_49_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de nuit avec feux tricolores, aucun panneau"
+ },
+ {
+  "id": 272,
+  "image": "/images_extraites/page_52_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B3.svg",
+  "note": "panneau « interdiction de dépasser » identique au SVG B3"
+ },
+ {
+  "id": 273,
+  "image": "/images_extraites/page_52_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B3.svg",
+  "note": "panneau « interdiction de dépasser » identique au SVG B3"
+ },
+ {
+  "id": 287,
+  "image": "/images_extraites/page_54_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D9), aucun panneau"
+ },
+ {
+  "id": 288,
+  "image": "/images_extraites/page_54_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D10), aucun panneau"
+ },
+ {
+  "id": 289,
+  "image": "/images_extraites/page_55_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D11), aucun panneau"
+ },
+ {
+  "id": 290,
+  "image": "/images_extraites/page_55_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D12), aucun panneau"
+ },
+ {
+  "id": 291,
+  "image": "/images_extraites/page_56_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D13), aucun panneau"
+ },
+ {
+  "id": 292,
+  "image": "/images_extraites/page_56_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D13), aucun panneau"
+ },
+ {
+  "id": 293,
+  "image": "/images_extraites/page_56_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D9), aucun panneau"
+ },
+ {
+  "id": 294,
+  "image": "/images_extraites/page_57_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D10), aucun panneau"
+ },
+ {
+  "id": 295,
+  "image": "/images_extraites/page_57_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (D4), aucun panneau"
+ },
+ {
+  "id": 319,
+  "image": "/images_extraites/page_61_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schéma d'intersection avec feux tricolores, aucun panneau"
+ },
+ {
+  "id": 320,
+  "image": "/images_extraites/page_61_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schéma d'intersection avec feux tricolores, aucun panneau"
+ },
+ {
+  "id": 321,
+  "image": "/images_extraites/page_62_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schéma d'intersection avec feux tricolores, aucun panneau"
+ },
+ {
+  "id": 322,
+  "image": "/images_extraites/page_62_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schéma d'intersection avec feux tricolores et piéton, aucun panneau"
+ },
+ {
+  "id": 323,
+  "image": "/images_extraites/page_62_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schéma d'intersection avec potences de feux tricolores, aucun panneau"
+ },
+ {
+  "id": 333,
+  "image": "/images_extraites/page_64_image_2.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "schéma Im3 : feux tricolores + losange route prioritaire (AB6) près du véhicule rouge"
+ },
+ {
+  "id": 334,
+  "image": "/images_extraites/page_64_image_1.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "schéma Im3 : un seul panneau visible, triangle « priorité à droite » (AB1) en bas à droite"
+ },
+ {
+  "id": 335,
+  "image": "/images_extraites/page_65_image_1.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im2 : cédez le passage nu + cédez le passage avec panneau « 150 m » (AB3b)"
+ },
+ {
+  "id": 336,
+  "image": "/images_extraites/page_65_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène d'intersection sans panneau identifiable (extraction partielle)"
+ },
+ {
+  "id": 337,
+  "image": "/images_extraites/page_65_image_3.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im4 : cédez le passage sur potence + losange route prioritaire (AB6) en bas à droite"
+ },
+ {
+  "id": 338,
+  "image": "/images_extraites/page_66_image_1.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im5 : cédez le passage sur potence + triangle annonce intersection avec barre (AB2) en bas à droite"
+ },
+ {
+  "id": 339,
+  "image": "/images_extraites/page_66_image_2.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im6 : cédez le passage sur potence + losange route prioritaire (AB6) en bas à droite"
+ },
+ {
+  "id": 340,
+  "image": "/images_extraites/page_67_image_1.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im7 : STOP (AB4) + cédez le passage + panneau « STOP 150 m » (AB5) + losange à barres jaunes avec « 200 m » (AB7)"
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_2.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im1 P49 : plaque « ? » + triangle « priorité à droite » (AB1)"
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_3.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB1.svg",
+  "note": "triangle « priorité à droite » identique au SVG AB1"
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_4.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_5.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "cédez le passage nu absent du catalogue : AB3a = avec panneau « CÉDEZ LE PASSAGE », AB3b = avec « 150 m »"
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_6.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_7.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB7.svg",
+  "note": "losange pré-signalisation fin de priorité identique au SVG AB7"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_12.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im2 P49 : plaque « ? » + triangle annonce d'intersection (AB2) à droite"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_13.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_14.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "cédez le passage nu absent du catalogue : AB3a = avec panneau « CÉDEZ LE PASSAGE », AB3b = avec « 150 m »"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_2.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_19.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB6.svg",
+  "note": "losange route prioritaire identique au SVG AB6"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_21.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB7.svg",
+  "note": "losange pré-signalisation fin de priorité identique au SVG AB7"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_16.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im3 P49 : plaque « ? » + cédez le passage + cédez avec « 150 m » (AB3b)"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_17.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB1.svg",
+  "note": "triangle « priorité à droite » identique au SVG AB1"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_18.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_14.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "cédez le passage nu absent du catalogue : AB3a = avec panneau « CÉDEZ LE PASSAGE », AB3b = avec « 150 m »"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_2.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_19.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB6.svg",
+  "note": "losange route prioritaire identique au SVG AB6"
+ },
+ {
+  "id": 344,
+  "image": "/images_extraites/page_68_image_20.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène : plaque « ? » + losanges route prioritaire (AB6) + cédez avec « 150 m » (AB3b)"
+ },
+ {
+  "id": 344,
+  "image": "/images_extraites/page_68_image_17.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB1.svg",
+  "note": "triangle « priorité à droite » identique au SVG AB1"
+ },
+ {
+  "id": 344,
+  "image": "/images_extraites/page_68_image_13.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 344,
+  "image": "/images_extraites/page_68_image_2.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 344,
+  "image": "/images_extraites/page_68_image_19.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB6.svg",
+  "note": "losange route prioritaire identique au SVG AB6"
+ },
+ {
+  "id": 344,
+  "image": "/images_extraites/page_68_image_21.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB7.svg",
+  "note": "losange pré-signalisation fin de priorité identique au SVG AB7"
+ },
+ {
+  "id": 345,
+  "image": "/images_extraites/page_69_image_11.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im5 P49 : plaque « ? » + cédez le passage (≈ AB3a sans panneau-texte)"
+ },
+ {
+  "id": 345,
+  "image": "/images_extraites/page_69_image_12.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB1.svg",
+  "note": "triangle « priorité à droite » identique au SVG AB1"
+ },
+ {
+  "id": 345,
+  "image": "/images_extraites/page_69_image_13.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 345,
+  "image": "/images_extraites/page_69_image_5.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB6.svg",
+  "note": "losange route prioritaire identique au SVG AB6"
+ },
+ {
+  "id": 345,
+  "image": "/images_extraites/page_69_image_6.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB7.svg",
+  "note": "losange pré-signalisation fin de priorité identique au SVG AB7"
+ },
+ {
+  "id": 345,
+  "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "fragment recadré d'une scène (cédez + « 150 m », ≈ AB3b) : panneau incomplet"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_14.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im6 P49 : plaque « ? » + STOP (AB4)"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_12.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB1.svg",
+  "note": "triangle « priorité à droite » identique au SVG AB1"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_13.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_15.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB5.svg",
+  "note": "pré-signalisation STOP « 150 m » identique au SVG AB5"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_16.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "cédez le passage nu absent du catalogue : AB3a = avec panneau « CÉDEZ LE PASSAGE », AB3b = avec « 150 m »"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_69_image_17.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im7 P49 : plaque « ? » + losange route prioritaire (AB6)"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_70_image_18.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "cédez le passage nu absent du catalogue : AB3a = avec panneau « CÉDEZ LE PASSAGE », AB3b = avec « 150 m »"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_70_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_70_image_20.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB5.svg",
+  "note": "pré-signalisation STOP « 150 m » identique au SVG AB5"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_70_image_3.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB6.svg",
+  "note": "losange route prioritaire identique au SVG AB6"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_70_image_21.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB7.svg",
+  "note": "losange pré-signalisation fin de priorité identique au SVG AB7"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_22.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im8 P49 : plaque « ? » + STOP (AB4) + cédez avec « STOP 150 m » (AB5)"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_4.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB2.svg",
+  "note": "triangle annonce d'intersection identique au SVG AB2"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_9.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "cédez le passage nu absent du catalogue : AB3a = avec panneau « CÉDEZ LE PASSAGE », AB3b = avec « 150 m »"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_3.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB6.svg",
+  "note": "losange route prioritaire identique au SVG AB6"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_21.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB7.svg",
+  "note": "losange pré-signalisation fin de priorité identique au SVG AB7"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_19.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB4.svg",
+  "note": "octogone STOP identique au SVG AB4"
+ },
+ {
+  "id": 349,
+  "image": "/images_extraites/page_70_image_23.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène de marquage au sol (ligne d'avertissement), aucun panneau"
+ },
+ {
+  "id": 350,
+  "image": "/images_extraites/page_71_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "trois positions d'agent, aucun panneau"
+ },
+ {
+  "id": 351,
+  "image": "/images_extraites/page_71_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène d'intersection avec agent, aucun panneau"
+ },
+ {
+  "id": 352,
+  "image": "/images_extraites/page_71_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "scène d'intersection avec agent et feux, aucun panneau"
+ },
+ {
+  "id": 353,
+  "image": "/images_spe/image.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "gestes d'agent (balle jaune / rouge), aucun panneau"
+ },
+ {
+  "id": 354,
+  "image": "/images_spe/image.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "gestes d'agent (balle jaune / rouge), aucun panneau"
+ },
+ {
+  "id": 355,
+  "image": "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "positions d'agent, aucun panneau"
+ },
+ {
+  "id": 356,
+  "image": "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im6 : agent + cédez le passage + cédez « 150 m » (AB3b) + losange (AB6)"
+ },
+ {
+  "id": 357,
+  "image": "/images_extraites/page_74_image_1.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im7 : agent + feux + losange route prioritaire (AB6)"
+ },
+ {
+  "id": 358,
+  "image": "/images_extraites/page_74_image_2.jpeg",
+  "verdict": "image-multi",
+  "svg": null,
+  "note": "scène Im1 : feux tricolores + losange route prioritaire (AB6)"
+ },
+ {
+  "id": 413,
+  "image": "/images_extraites/page_83_image_4.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B7b.svg",
+  "note": "accès interdit (voiture + moto + side-car) identique au SVG B7b"
+ },
+ {
+  "id": 414,
+  "image": "/images_extraites/page_83_image_3.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B6d.svg",
+  "note": "arrêt et stationnement interdits identiques au SVG B6d"
+ },
+ {
+  "id": 416,
+  "image": "/images_extraites/page_83_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B9c.svg",
+  "note": "accès interdit aux véhicules à traction animale identique au SVG B9c"
+ },
+ {
+  "id": 427,
+  "image": "/images_extraites/page_83_image_2.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+  "note": "fin de vitesse minimale 30 km/h identique au SVG B43"
+ },
+ {
+  "id": 452,
+  "image": "/images_extraites/page_87_image_3.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+  "note": "fin de vitesse minimale 30 km/h identique au SVG B43"
+ },
+ {
+  "id": 454,
+  "image": "/images_extraites/page_87_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B2c.svg",
+  "note": "demi-tour interdit identique au SVG B2c"
+ },
+ {
+  "id": 455,
+  "image": "/images_extraites/page_87_image_2.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B6a1.svg",
+  "note": "stationnement interdit identique au SVG B6a1"
+ },
+ {
+  "id": 456,
+  "image": "/images_extraites/page_87_image_4.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Obligation/B21b.svg",
+  "note": "obligation tout droit identique au SVG B21b"
+ },
+ {
+  "id": 457,
+  "image": "/images_extraites/page_88_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Fin_obligation/B43.svg",
+  "note": "fin de vitesse minimale 30 km/h identique au SVG B43"
+ },
+ {
+  "id": 468,
+  "image": "/panneaux/interdiction/C12.svg",
+  "verdict": "match-exact",
+  "svg": "/panneaux/interdiction/C12.svg",
+  "note": "l'image est déjà le SVG C12 du catalogue (sens unique / obligation tout droit)"
+ },
+ {
+  "id": 626,
+  "image": "/images_extraites/page_113_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "quatre dessins de volants avec placement des mains, aucun panneau"
+ },
+ {
+  "id": 682,
+  "image": "/images_extraites/page_117_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+  "note": "vitesse limitée à 50 km/h identique au SVG B14_50"
+ },
+ {
+  "id": 687,
+  "image": "/images_extraites/page_118_image_1.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+  "note": "vitesse limitée à 50 km/h identique au SVG B14_50"
+ },
+ {
+  "id": 912,
+  "image": "/images_extraites/page_135_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schémas techniques de transmission, aucun panneau"
+ },
+ {
+  "id": 919,
+  "image": "/images_extraites/page_136_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "voyants du tableau de bord (batterie, liquide, huile, frein), aucun panneau"
+ },
+ {
+  "id": 924,
+  "image": "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "schéma d'une remorque/attelage, aucun panneau"
+ }
+]
