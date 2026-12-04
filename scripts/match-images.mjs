@@ -34,7 +34,7 @@ for (const question of questions) {
 async function aHash(filePath, { density } = {}) {
   try {
     let pipeline = sharp(filePath, { density: density ?? 72 });
-    const { width, height } = await pipeline.metadata();
+    const { width } = await pipeline.metadata();
     if (width === undefined) return null;
     pipeline = pipeline.flatten({ background: "#ffffff" }).grayscale().resize(8, 8, { fit: "fill" });
     const { data } = await pipeline.raw().toBuffer({ resolveWithObject: true });

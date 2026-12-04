@@ -43,7 +43,7 @@ for (let sheet = 0; sheet < sheetCount; sheet += 1) {
     const row = sheetRows[rowIndex];
     const y = 10 + rowIndex * rowHeight;
     const cells = [{ url: row.url, label: `Q${row.questions.join(",")} (original)`, dist: 0 }];
-    row.candidats.forEach((c, i) => {
+    row.candidats.forEach((c) => {
       cells.push({ url: c.svg, label: c.svg.replace("/panneaux/", "").replace(".svg", ""), dist: c.distance });
     });
     for (let col = 0; col < cols; col += 1) {
