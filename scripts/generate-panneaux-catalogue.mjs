@@ -12,14 +12,15 @@ const ASSETS = path.join(ROOT, "public", "panneaux");
 /** Métadonnées des familles : préfixe de code, nom, encre d'intercalaire. */
 const FAMILIES = [
   { dir: "danger-ab", prefix: /^AB/i, name: "Intersections (danger)", ink: "--grenat" },
-  { dir: "danger", prefix: /^A/i, name: "Panneaux de danger", ink: "--grenat" },
-  { dir: "priorite", prefix: /^B/i, name: "Priorité et arrêt", ink: "--outremer" },
-  { dir: "interdiction", prefix: /^C/i, name: "Panneaux d'interdiction", ink: "--grenat" },
-  { dir: "obligation", prefix: /^D/i, name: "Panneaux d'obligation", ink: "--outremer" },
-  { dir: "indication", prefix: /^E/i, name: "Panneaux d'indication", ink: "--foret" },
+  { dir: "danger", prefix: /^A(?!K)/i, name: "Panneaux de danger", ink: "--grenat" },
+  { dir: "divers", prefix: /^AK/i, name: "Autres signaux", ink: "--ink-soft" },
+  { dir: "priorite", prefix: /^B/i, name: "Priorité, obligations et fins", ink: "--outremer" },
+  { dir: "interdiction", prefix: /^C/i, name: "Interdictions et indications", ink: "--grenat" },
+  { dir: "obligation", prefix: /^D/i, name: "Direction et guidage", ink: "--outremer" },
+  { dir: "indication", prefix: /^E/i, name: "Localisation", ink: "--foret" },
   { dir: "ideogrammes", prefix: /^ID/i, name: "Idéogrammes", ink: "--brule" },
   { dir: "balises", prefix: /^J/i, name: "Balises J", ink: "--foret" },
-  { dir: "divers", prefix: /.*/, name: "Autres signaux", ink: "--ink-soft" },
+  { dir: "divers", prefix: /./, name: "Autres signaux", ink: "--ink-soft" },
 ];
 
 function scan(dir, famille) {

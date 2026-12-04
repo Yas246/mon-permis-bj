@@ -58,3 +58,6 @@ questions_to_review.json
 /public/worker-*.js
 /public/fallback-*.js
 __pycache__/
+.playwright-mcp/
+.impeccable/
+PRODUCT.md

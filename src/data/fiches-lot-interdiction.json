@@ -1,0 +1,302 @@
+[
+  {
+    "code": "C1a",
+    "nom": "Lieu aménagé pour le stationnement",
+    "description": "Indique un emplacement aménagé où le stationnement est autorisé, hors de la chaussée ou dans des places délimitées par un marquage. La possibilité de stationner s'applique à partir du lieu signalé par le panneau.",
+    "attitude": "Garer son véhicule uniquement dans les emplacements prévus et respecter le marquage au sol. Effectuer la manoeuvre sans gêner la circulation ni les autres usagers."
+  },
+  {
+    "code": "C1b",
+    "nom": "Stationnement gratuit à durée limitée",
+    "description": "Indique un lieu de stationnement gratuit dont la durée est limitée et contrôlée par disque réglementaire. La limitation s'applique dès que le véhicule est arrêté sur l'emplacement signalé.",
+    "attitude": "Régler le disque de stationnement à l'heure d'arrivée et le placer en évidence derrière le pare-brise. Respecter la durée autorisée et déplacer son véhicule à son terme."
+  },
+  {
+    "code": "C1c",
+    "nom": "Stationnement payant",
+    "description": "Indique un lieu de stationnement aménagé où le stationnement est soumis à une redevance auprès d'un horodateur ou d'un distributeur. Le paiement est dû pendant toute la durée d'occupation de la place.",
+    "attitude": "Acquitter le stationnement avant de quitter le véhicule et placer le ticket visible derrière le pare-brise. Vérifier la durée payée et libérer la place à son échéance."
+  },
+  {
+    "code": "C3",
+    "nom": "Risque d'incendie",
+    "description": "Signale un secteur exposé au risque d'incendie où toute flamme, feu ou étincelle est dangereuse. L'avertissement concerne la zone abordée à partir du panneau.",
+    "attitude": "Ne jamais jeter de mégots ni allumer de feu dans la zone signalée. Éviter toute opération générant des étincelles et signaler immédiatement tout départ de feu."
+  },
+  {
+    "code": "C4a_30",
+    "nom": "Vitesse conseillée à 30 km/h",
+    "description": "Indique l'allure à laquelle il est conseillé de circuler, ici 30 km/h, lorsque les circonstances le permettent : cette valeur ne constitue pas une obligation. Le conseil s'applique à partir du panneau jusqu'au prochain changement ou au panneau de fin.",
+    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées."
+  },
+  {
+    "code": "C4a_60",
+    "nom": "Vitesse conseillée à 60 km/h",
+    "description": "Indique l'allure à laquelle il est conseillé de circuler, ici 60 km/h, lorsque les circonstances le permettent : cette valeur ne constitue pas une obligation. Le conseil s'applique à partir du panneau jusqu'au prochain changement ou au panneau de fin.",
+    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées."
+  },
+  {
+    "code": "C4a_70",
+    "nom": "Vitesse conseillée à 70 km/h",
+    "description": "Indique l'allure à laquelle il est conseillé de circuler, ici 70 km/h, lorsque les circonstances le permettent : cette valeur ne constitue pas une obligation. Le conseil s'applique à partir du panneau jusqu'au prochain changement ou au panneau de fin.",
+    "attitude": "Adapter son allure à la valeur conseillée tant que la situation le permet. Rester maître de sa vitesse et respecter les limites obligatoires rencontrées."
+  },
+  {
+    "code": "C5",
+    "nom": "Station de taxis",
+    "description": "Indique une station où l'arrêt et le stationnement sont réservés aux taxis en service, sur l'étendue signalée par le marquage au sol. La réservation s'applique en permanence sur la zone matérialisée.",
+    "attitude": "Ne jamais s'arrêter ni stationner sur l'emplacement réservé aux taxis. Libérer immédiatement la place si son véhicule s'y trouve."
+  },
+  {
+    "code": "C6",
+    "nom": "Arrêt d'autobus",
+    "description": "Indique un arrêt d'autobus : l'arrêt et le stationnement des autres véhicules y sont interdits sur l'étendue signalée par le marquage. L'interdiction vaut tant que la zone de l'arrêt est matérialisée.",
+    "attitude": "Ne pas s'arrêter ni stationner sur la zone de l'arrêt, même quelques instants. Ralentir et surveiller les piétons qui montent ou descendent de l'autobus."
+  },
+  {
+    "code": "C8",
+    "nom": "Emplacement d'arrêt d'urgence",
+    "description": "Indique un aménagement ponctuel de l'accotement réservé aux arrêts d'urgence, annoncé par le panneau. La réservation s'applique à l'emplacement signalé, à partir de son entrée.",
+    "attitude": "Réserver cet emplacement aux arrêts d'urgence réels et ne jamais y stationner pour se reposer. En cas de panne, y immobiliser son véhicule hors de la chaussée et sécuriser les lieux."
+  },
+  {
+    "code": "C12",
+    "nom": "Circulation à sens unique",
+    "description": "Indique que la chaussée est réservée à la circulation dans un seul sens, celui de la flèche. La règle s'applique sur toute la section jusqu'à une signalisation contraire.",
+    "attitude": "Circuler uniquement dans le sens indiqué par la flèche. Ne jamais emprunter la rue en sens inverse, même sur une courte distance."
+  },
+  {
+    "code": "C13a",
+    "nom": "Impasse",
+    "description": "Signale une voie sans issue pour les véhicules : la route se termine au lieu signalé, sans débouché. L'annonce s'applique à partir de ce panneau.",
+    "attitude": "Ne pas s'engager si l'on n'a pas à desservir cette voie. Prévoir le demi-tour en un point adapté sans gêner les riverains."
+  },
+  {
+    "code": "C13b",
+    "nom": "Présignalisation d'une impasse",
+    "description": "Annonce une voie sans issue sur la branche indiquée par le pictogramme. L'impasse sera confirmée plus loin par le panneau implanté à son entrée.",
+    "attitude": "Éviter de s'engager dans la branche signalée si ce n'est pas la destination recherchée. Adapter son allure pour manœuvrer ou faire demi-tour en sécurité."
+  },
+  {
+    "code": "C13c",
+    "nom": "Impasse avec issue pour les piétons",
+    "description": "Signale une voie sans issue pour les véhicules qui conserve une sortie praticable à pied pour les piétons. La signalisation s'applique à la voie abordée à partir de son implantation.",
+    "attitude": "Circuler au pas jusqu'au fond de la voie et surveiller les piétons qui utilisent l'issue. Ne jamais obstruer la sortie réservée aux piétons."
+  },
+  {
+    "code": "C13d",
+    "nom": "Impasse avec issue pour les piétons et les cyclistes",
+    "description": "Signale une voie sans issue pour les véhicules motorisés, qui conserve une sortie réservée aux piétons et aux cyclistes. L'annonce s'applique à partir de l'entrée de la voie signalée.",
+    "attitude": "Laisser libre en permanence l'issue aménagée pour les piétons et les cycles. Manœuvrer avec prudence en comptant sur le passage de cyclistes au débouché."
+  },
+  {
+    "code": "C18",
+    "nom": "Priorité par rapport à la circulation venant en sens inverse",
+    "description": "Indique que, sur une section étroite, on dispose de la priorité sur les véhicules venant en sens inverse, qui doivent attendre. La règle s'applique sur toute la section où le croisement est difficile, à partir du panneau.",
+    "attitude": "Franchir la section étroite d'un pas ferme en conservant une allure adaptée. Surveiller néanmoins l'usager d'en face, qui doit s'arrêter et céder le passage."
+  },
+  {
+    "code": "C20a",
+    "nom": "Passage pour piétons",
+    "description": "Indique l'emplacement d'un passage réservé à la traversée des piétons, matérialisé par un marquage sur la chaussée. Le passage commence à partir du lieu signalé par le panneau.",
+    "attitude": "Ralentir à l'approche et s'arrêter dès qu'un piéton s'engage sur le passage. Ne pas stationner sur le passage ni masquer la visibilité des autres usagers."
+  },
+  {
+    "code": "C26a",
+    "nom": "Voie de détresse à droite",
+    "description": "Annonce une voie de détresse aménagée à droite, destinée à arrêter les véhicules dont le freinage est défaillant dans une descente. Le panneau est implanté à l'approche de la rampe de détresse.",
+    "attitude": "Repérer la sortie dès l'annonce et la laisser libre en permanence. En cas de freinage défaillant, s'y engager sans hésiter en rétrogradant et en freinant."
+  },
+  {
+    "code": "C26b",
+    "nom": "Voie de détresse à gauche",
+    "description": "Annonce une voie de détresse aménagée à gauche pour arrêter un véhicule dont les freins sont défaillants en descente. Le panneau est implanté à l'approche de la rampe de détresse.",
+    "attitude": "Mémoriser la position de la rampe dès l'annonce et ne jamais y stationner. En cas d'urgence, s'y engager franchement en évitant les balisages latéraux."
+  },
+  {
+    "code": "C27",
+    "nom": "Surélévation de chaussée",
+    "description": "Indique une section de chaussée surélevée en forme de plateau, qui impose de réduire l'allure. La surélévation s'applique à partir de l'aménagement signalé par le panneau.",
+    "attitude": "Réduire la vitesse avant d'aborder la surélévation et la franchir au pas. Surveiller les piétons qui traversent à hauteur du plateau."
+  },
+  {
+    "code": "C29a",
+    "nom": "Présignalisation d'un créneau de dépassement",
+    "description": "Annonce une section à chaussées séparées ou un créneau de dépassement : le nombre de flèches dans chaque sens indique les voies affectées à chaque direction. L'annonce est valable à l'approche de la section.",
+    "attitude": "Choisir la voie correspondant à son itinéraire dès l'entrée dans la section. Ne dépasser que si la visibilité et la configuration des voies le permettent."
+  },
+  {
+    "code": "C29b",
+    "nom": "Créneau de dépassement à trois voies, deux dans un sens",
+    "description": "Indique une section à trois voies où deux voies sont affectées au sens du panneau et une seule voie au sens inverse. L'affectation s'applique sur toute la longueur du créneau.",
+    "attitude": "Utiliser la voie de gauche uniquement pour dépasser puis se rabattre dès que possible. Surveiller la voie opposée, dont les usagers ne peuvent pas dépasser."
+  },
+  {
+    "code": "C29c",
+    "nom": "Créneau de dépassement à trois voies, une voie dans un sens",
+    "description": "Indique une section à trois voies où une seule voie est affectée au sens du panneau et deux voies au sens inverse. L'affectation s'applique sur toute la longueur de la section.",
+    "attitude": "Rester sur la voie de droite de son sens et renoncer au dépassement. Laisser aux usagers d'en face l'usage des deux voies qui leur sont affectées."
+  },
+  {
+    "code": "C30",
+    "nom": "Fin d'un créneau de dépassement à trois voies",
+    "description": "Annonce la fin de la section à trois voies : la voie supplémentaire se termine et chaque sens retrouve une voie unique. La fin s'applique à partir du panneau.",
+    "attitude": "Se rabattre à temps sur la voie qui continue sans forcer le passage. Adapter son allure au flux des véhicules qui fusionnent."
+  },
+  {
+    "code": "C50",
+    "nom": "Indications diverses",
+    "description": "Panneau à inscription utilisé pour porter une indication utile ne correspondant à aucun panneau type, par exemple « Arrêt autorisé sur trottoir ». L'indication s'applique au lieu ou à la section signalée.",
+    "attitude": "Lire l'inscription et adapter immédiatement son comportement. Vérifier que l'indication concerne bien son véhicule avant d'agir."
+  },
+  {
+    "code": "C51a",
+    "nom": "Section à vitesse régulée",
+    "description": "Annonce le début d'une section sur laquelle la vitesse est contrôlée et régulée, notamment par contrôle de la vitesse moyenne. La régulation s'applique depuis l'entrée de la section signalée.",
+    "attitude": "Adopter immédiatement l'allure prescrite et la maintenir sur toute la section. Ne jamais freiner au dernier moment pour échapper au contrôle."
+  },
+  {
+    "code": "C51b",
+    "nom": "Fin de section à vitesse régulée",
+    "description": "Signale la fin de la section à vitesse régulée annoncée en amont. Le contrôle cesse à partir de ce panneau.",
+    "attitude": "Ne pas accélérer brutalement à la sortie de la section. Rester maître de sa vitesse et vérifier la nouvelle limitation applicable."
+  },
+  {
+    "code": "C62",
+    "nom": "Borne de retrait du ticket de péage",
+    "description": "Annonce à distance la borne où le ticket de péage doit être retiré avant de franchir le poste. L'annonce est valable à l'approche de la gare de péage.",
+    "attitude": "Ralentir à l'approche de la borne et prendre le ticket sans manoeuvrer. Conserver le ticket jusqu'au paiement à la sortie."
+  },
+  {
+    "code": "C64a",
+    "nom": "Paiement du péage auprès d'un péagiste",
+    "description": "Indique une voie de péage où le paiement s'effectue auprès d'un agent, en espèces ou par carte. Le paiement s'applique sur la voie signalée, au passage du poste.",
+    "attitude": "S'arrêter à hauteur du péagiste et régler le péage sans hâte. Préparer sa monnaie à l'avance pour ne pas retenir la file."
+  },
+  {
+    "code": "C64b",
+    "nom": "Paiement automatique par carte bancaire",
+    "description": "Indique une voie de péage équipée d'un automate recevant la carte bancaire ou une accréditive, sans intervention d'un agent. Le paiement s'effectue sur la voie signalée, au passage du poste.",
+    "attitude": "S'arrêter au distributeur, insérer la carte et attendre la validation. Ne pas redémarrer avant l'ouverture de la barrière."
+  },
+  {
+    "code": "C107",
+    "nom": "Route à accès réglementé",
+    "description": "Annonce le début d'une route réservée à la circulation automobile, soumise aux mêmes règles qu'une autoroute, avec une vitesse maximale de 110 km/h sauf indication contraire. Ces règles s'appliquent à partir de ce panneau jusqu'au panneau de fin.",
+    "attitude": "Vérifier que son véhicule est autorisé à s'engager et respecter la vitesse maximale de 110 km/h. Circuler sur la voie de droite hors dépassement et ne jamais s'arrêter sur la chaussée."
+  },
+  {
+    "code": "C111",
+    "nom": "Entrée d'un tunnel",
+    "description": "Indique l'entrée d'un tunnel où le demi-tour, l'arrêt et le stationnement sont interdits hors emplacements d'arrêt d'urgence, et où l'allumage des feux de croisement est obligatoire. Ces prescriptions s'appliquent depuis l'entrée jusqu'à la sortie du tunnel.",
+    "attitude": "Allumer les feux de croisement avant de s'engager et respecter les distances de sécurité. En cas d'incident, poursuivre jusqu'à un arrêt d'urgence ou jusqu'à la sortie."
+  },
+  {
+    "code": "C112",
+    "nom": "Sortie de tunnel",
+    "description": "Signale la sortie du tunnel et la fin des prescriptions qui l'accompagnent : feux de croisement obligatoires, interdictions d'arrêt, de stationnement et de demi-tour. La fin s'applique à partir de ce panneau.",
+    "attitude": "Adapter sa vision au changement de luminosité en sortant. Reprendre un comportement normal en restant attentif aux usagers qui se réorganisent."
+  },
+  {
+    "code": "C113",
+    "nom": "Piste ou bande cyclable conseillée",
+    "description": "Indique une piste ou une bande cyclable conseillée aux cycles et réservée à ces véhicules : les piétons et les autres véhicules n'ont pas le droit de l'emprunter ni de s'y arrêter. La règle s'applique sur toute la longueur de l'aménagement.",
+    "attitude": "Cycliste : emprunter la piste conseillée et y circuler avec prudence. Automobiliste : ne jamais s'y engager ni y stationner, même pour déposer un passager."
+  },
+  {
+    "code": "C115",
+    "nom": "Voie verte",
+    "description": "Indique une voie réservée à la circulation des piétons et des véhicules non motorisés. La réservation s'applique sur toute la section signalée.",
+    "attitude": "Ne jamais y engager un véhicule motorisé ni y stationner. Cycliste : adapter l'allure et céder le passage aux piétons."
+  },
+  {
+    "code": "C207",
+    "nom": "Début d'une section d'autoroute",
+    "description": "Annonce le début d'une autoroute : la circulation y est réservée aux véhicules motorisés et les règles particulières d'autoroute s'appliquent dès ce panneau. Elles demeurent en vigueur jusqu'au panneau de fin de section.",
+    "attitude": "S'engager par la voie d'insertion en accélérant pour atteindre l'allure du trafic. Respecter les interdictions propres à l'autoroute : arrêt, stationnement, demi-tour et marche arrière."
+  },
+  {
+    "code": "C208",
+    "nom": "Fin d'une section d'autoroute",
+    "description": "Signale la fin de l'autoroute et la fin des règles particulières qui s'y appliquent. Les règles générales de circulation reprennent à partir de ce panneau.",
+    "attitude": "Adapter immédiatement son allure aux nouvelles limites. Anticiper la présence de carrefours, de piétons et de véhicules lents après la fin de l'autoroute."
+  },
+  {
+    "code": "CE1",
+    "nom": "Poste de secours",
+    "description": "Signale la présence d'un poste de secours à proximité immédiate du panneau. Il est implanté à l'entrée de la zone ou de l'équipement concerné.",
+    "attitude": "Repérer l'emplacement du poste dès l'entrée sur le site. En cas d'accident, s'y rendre ou orienter les secours vers ce point."
+  },
+  {
+    "code": "CE2a",
+    "nom": "Poste d'appel d'urgence",
+    "description": "Indique un poste d'appel d'urgence permettant de joindre directement les secours, implanté au lieu signalé, souvent le long des tunnels et des autoroutes. Le poste se trouve à partir de l'endroit indiqué par le panneau.",
+    "attitude": "Repérer ces postes avant de s'engager sur une section à risques. En cas de panne ou d'accident, y accéder sans délai et suivre les instructions du standard."
+  },
+  {
+    "code": "CE2b",
+    "nom": "Cabine téléphonique publique",
+    "description": "Signale une cabine téléphonique publique à proximité du panneau. L'équipement est disponible à partir du lieu indiqué.",
+    "attitude": "Utiliser la cabine pour alerter les secours si aucun poste d'appel d'urgence n'est disponible. Ne pas stationner son véhicule devant l'accès."
+  },
+  {
+    "code": "CE3a",
+    "nom": "Informations touristiques et services",
+    "description": "Signale un point où sont fournies des informations sur les services et les activités touristiques de la zone. L'information est disponible à partir de l'endroit signalé.",
+    "attitude": "S'y arrêter uniquement hors de la chaussée, dans un emplacement prévu. Ne jamais immobiliser son véhicule sur la route pour consulter ces informations."
+  },
+  {
+    "code": "CE3b",
+    "nom": "Relais d'information service",
+    "description": "Indique un panneau d'information service faisant partie d'un relais d'information service, qui annonce conjointement plusieurs équipements. Il est implanté à l'approche de la zone desservie.",
+    "attitude": "Lire les services annoncés et préparer sa sortie sans freiner brutalement. Ne s'arrêter que dans les emplacements prévus."
+  },
+  {
+    "code": "CE4a",
+    "nom": "Terrain de camping pour tentes",
+    "description": "Signale un terrain de camping réservé aux tentes, accessible à partir de l'endroit signalé. Le panneau est implanté à l'approche de l'entrée du site.",
+    "attitude": "Quitter la chaussée par la sortie indiquée sans gêner le trafic. Circuler au pas à l'intérieur du site et se ranger sur l'emplacement assigné."
+  },
+  {
+    "code": "CE4b",
+    "nom": "Terrain de camping pour caravanes",
+    "description": "Signale un terrain de camping réservé aux caravanes et aux autocaravanes, accessible à partir de l'endroit signalé. L'entrée du site se trouve au lieu indiqué par le panneau.",
+    "attitude": "Anticiper la sortie car la manœuvre s'effectue avec une remorque. Circuler au pas dans le terrain et respecter le sens de visite."
+  },
+  {
+    "code": "CE4c",
+    "nom": "Terrain de camping pour tentes et caravanes",
+    "description": "Signale un terrain de camping accueillant à la fois les tentes, les caravanes et les autocaravanes. Le panneau est implanté à l'approche de l'entrée du site.",
+    "attitude": "Emprunter la sortie signalée en réduisant l'allure avant la manœuvre. Respecter le partage des emplacements prévus pour chaque catégorie."
+  },
+  {
+    "code": "CE15a",
+    "nom": "Station-service ouverte 24h/24",
+    "description": "Signale un poste de distribution de carburant ouvert 7 jours sur 7 et 24 heures sur 24, à proximité du panneau. L'accès s'effectue à partir de l'endroit signalé.",
+    "attitude": "Anticiper le ravitaillement dès l'annonce sur les longs trajets. Quitter la chaussée par la sortie prévue et ne jamais faire le plein sur la route."
+  },
+  {
+    "code": "CE16",
+    "nom": "Restaurant",
+    "description": "Signale un restaurant ouvert 7 jours sur 7 à proximité du panneau. L'accès s'effectue par la sortie indiquée à partir de l'endroit signalé.",
+    "attitude": "Préparer la sortie sans ralentir brutalement sur la chaussée. Se garer exclusivement sur le parking de l'établissement."
+  },
+  {
+    "code": "CE17",
+    "nom": "Hôtel ou motel",
+    "description": "Signale un hôtel ou un motel ouvert 7 jours sur 7 à proximité du panneau. L'équipement est accessible à partir de l'endroit signalé.",
+    "attitude": "Sortir par la voie prévue sans gêner le trafic. Ne jamais stationner en bord de chaussée pour s'informer."
+  },
+  {
+    "code": "CE29",
+    "nom": "Moyen de lutte contre l'incendie",
+    "description": "Signale la présence d'un moyen de lutte contre l'incendie, tel un extincteur ou un point d'eau, à l'endroit signalé. Le panneau est implanté à proximité immédiate de l'équipement.",
+    "attitude": "Repérer ces panneaux dans les tunnels et les zones à risques. En cas de départ de feu, alerter les secours puis utiliser le moyen disponible."
+  },
+  {
+    "code": "CE30a",
+    "nom": "Issue de secours à droite",
+    "description": "Indique une issue de secours située à droite, à utiliser pour évacuer la voie en cas de danger. Elle se trouve à partir de l'endroit signalé par le panneau.",
+    "attitude": "En cas d'incident, rejoindre l'issue indiquée à pied en suivant le balisage. Aider les autres usagers à localiser la sortie sans revenir sur la chaussée."
+  }
+]

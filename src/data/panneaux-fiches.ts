@@ -3,6 +3,7 @@
  * (fiches complètes) ; les panneaux du catalogue sans fiche rédigée restent
  * visibles avec leur code seul.
  */
+import fichesJson from "./fiches.json";
 
 export interface Fiche {
   /** Le code du panneau dans le catalogue (liaison avec le SVG). */
@@ -33,30 +34,30 @@ export const FAMILLES: { slug: string; nom: string; intro: string; ink: string }
   },
   {
     slug: "priorite",
-    nom: "Priorité et arrêt",
+    nom: "Priorité, obligations et fins",
     intro:
-      "Panneaux de prescription de priorité : STOP octogonal, cédez le passage inversé. On s'arrête ou on cède la passage aux usagers de l'autre route.",
+      "STOP octogonal et cédez le passage inversé : céder aux usagers de l'autre route. Les panneaux circulaires bleus imposent une direction, un passage ou une voie ; les panneaux barrés d'obliques noires marquent la fin d'une interdiction ou d'une obligation.",
     ink: "--outremer",
   },
   {
     slug: "interdiction",
-    nom: "Panneaux d'interdiction",
+    nom: "Interdictions et indications",
     intro:
-      "Forme circulaire, listel rouge : une interdiction commence ici. Les panneaux de fin d'interdiction (B3x/B4x) sont barrés d'obliques noires.",
+      "Listel rouge = interdiction de faire ce que montre le dessin ; fond bleu = indication ou conseil (vitesse conseillée, sens unique, impasse). Les panneaux carrés à fond bleu clair signalent les services : poste de secours, carburant, camping.",
     ink: "--grenat",
   },
   {
     slug: "obligation",
-    nom: "Panneaux d'obligation",
+    nom: "Direction et guidage",
     intro:
-      "Forme circulaire bleue : une obligation commence ici —Direction obligatoire, passage obligatoire, vitesse minimale.",
+      "Signaux rectangulaires et cartouches de guidage : présignalisation, confirmation d'itinéraire, sorties et jalonnement. Ils guident le conducteur, ils n'interdisent rien.",
     ink: "--outremer",
   },
   {
     slug: "indication",
-    nom: "Panneaux d'indication",
+    nom: "Localisation",
     intro:
-      "Forme carrée ou rectangulaire bleue : ils indiquent un service, une installation ou une suggestion utile, sans imposer quoi que ce soit.",
+      "Ils situent un point du réseau : lieu-dit, cours d'eau, ouvrage d'art, repère kilométrique, entrée et sortie d'agglomération.",
     ink: "--foret",
   },
   {
@@ -76,13 +77,4 @@ export const FAMILLES: { slug: string; nom: string; intro: string; ink: string }
 ];
 
 /** Fiches rédigées, liées au catalogue par leur code. */
-export const FICHES: Fiche[] = [
-  {
-    code: "A13a",
-    nom: "Endroit fréquenté par les enfants",
-    description:
-      "Signale un endroit fréquenté par des enfants (école, aire de jeux, groupe scolaire) à proximité immédiate de la chaussée. Il invite le conducteur à redoubler de vigilance.",
-    attitude:
-      "Réduire la vitesse et adapter son allure. Anticiper les comportements imprévisibles des enfants, respecter les passages pour piétons, éviter toute manœuvre brusque ou dépassement dangereux à proximité.",
-  },
-];
+export const FICHES: Fiche[] = fichesJson;

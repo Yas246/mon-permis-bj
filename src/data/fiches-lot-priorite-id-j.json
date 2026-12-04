@@ -1,0 +1,278 @@
+[
+  {
+    "code": "B1",
+    "nom": "Sens interdit",
+    "description": "Interdit à tout véhicule d'engager ou de circuler sur la voie signalée dans le sens indiqué par le panneau. La circulation dans le sens contraire reste autorisée : la voie est à sens unique.",
+    "attitude": "Ne jamais s'engager sur la voie signalée, même pour un court trajet. Poursuivre en empruntant un itinéraire qui respecte le sens de circulation."
+  },
+  {
+    "code": "B2a",
+    "nom": "Interdiction de tourner à gauche",
+    "description": "Interdit aux véhicules de tourner à gauche à l'intersection signalée. Les mouvements vers la droite et la poursuite en face restent possibles selon la configuration des lieux.",
+    "attitude": "Préparer son itinéraire avant le carrefour et signaler toute intention de changement de direction. Si sa route impose la gauche, chercher plus loin un itinéraire de remplacement autorisé."
+  },
+  {
+    "code": "B2b",
+    "nom": "Interdiction de tourner à droite",
+    "description": "Interdit aux véhicules de tourner à droite à l'intersection signalée. Les autres mouvements, notamment la poursuite en face et le virage à gauche, restent soumis aux seuls panneaux qui les concernent.",
+    "attitude": "Franchir le carrefour sans engager le virage à droite. Anticiper son itinéraire et emprunter plus loin une direction autorisée si la droite est imposée."
+  },
+  {
+    "code": "B2c",
+    "nom": "Interdiction de faire un demi-tour",
+    "description": "Interdit d'effectuer un demi-tour à l'endroit signalé, cette manœuvre présentant un danger pour la circulation venant en sens inverse. Les virages à gauche ou à droite restent autorisés si aucun autre panneau ne les interdit.",
+    "attitude": "Poursuivre sa route jusqu'à un endroit sûr et autorisé pour se retourner. Ne jamais tenter la manœuvre, même si la circulation semble momentanément libre."
+  },
+  {
+    "code": "B3",
+    "nom": "Interdiction de dépasser",
+    "description": "Interdit de dépasser tout véhicule en circulation sur la section de route signalée. La prescription vaut pour tous les conducteurs jusqu'au panneau de fin d'interdiction correspondant.",
+    "attitude": "Rester derrière le véhicule qui précède, même s'il roule lentement. Reprendre les dépassements seulement après avoir franchi le panneau de fin d'interdiction."
+  },
+  {
+    "code": "B3a",
+    "nom": "Interdiction de dépasser pour les poids lourds",
+    "description": "Interdit aux véhicules de transport en commun et de transport de marchandises de dépasser tout autre véhicule sur la section signalée. Les véhicules légers ne sont pas concernés par la prescription.",
+    "attitude": "Les conducteurs de poids lourds garderont leur place dans la file jusqu'à la fin de la prescription. Les conducteurs de véhicules légers resteront vigilants face aux véhicules lents qui les précèdent."
+  },
+  {
+    "code": "B4",
+    "nom": "Douane",
+    "description": "Signale un poste de douane installé sur la voie : l'arrêt y est imposé à tout conducteur pour le contrôle des marchandises et des voyageurs. L'arrêt s'effectue à l'emplacement indiqué par les agents ou par la barrière du poste.",
+    "attitude": "Arrêter complètement le véhicule au poste et se soumettre au contrôle douanier. Ne repartir qu'après l'autorisation des agents."
+  },
+  {
+    "code": "B5a",
+    "nom": "Halte gendarmerie",
+    "description": "Impose l'arrêt du véhicule à l'approche d'un poste de gendarmerie signalé sur la voie. L'arrêt s'effectue à l'endroit indiqué et le conducteur se conforme aux instructions des autorités.",
+    "attitude": "Arrêter complètement le véhicule au poste signalé. Obéir aux instructions des autorités avant de poursuivre sa route."
+  },
+  {
+    "code": "B5c",
+    "nom": "Halte péage",
+    "description": "Impose l'arrêt au point de péage pour acquitter le droit de passage prélevé sur la voie signalée. L'arrêt est obligatoire pour tous les véhicules qui empruntent la voie concédée.",
+    "attitude": "S'arrêter à la barrière et acquitter le péage exigé. Ne franchir la barrière qu'une fois le passage payé."
+  },
+  {
+    "code": "B6a1",
+    "nom": "Arrêt et stationnement interdit",
+    "description": "Interdit à tout véhicule de s'arrêter, même momentanément, et de stationner sur la section signalée. L'interdiction vaut pour tous les véhicules, en tout temps, tant que la prescription est en vigueur.",
+    "attitude": "Ne jamais immobiliser le véhicule sur la section, ni pour déposer un passager ni pour attendre. Continuer jusqu'à un lieu d'arrêt autorisé."
+  },
+  {
+    "code": "B6d",
+    "nom": "Stationnement interdit",
+    "description": "Interdit le stationnement des véhicules sur la section signalée : immobiliser un véhicule au-delà du temps nécessaire à un arrêt momentané est prohibé. Le conducteur doit rester à proximité de son véhicule pour pouvoir le déplacer immédiatement.",
+    "attitude": "Ne stationner que le temps d'un arrêt bref, en restant au volant ou à côté du véhicule. Chercher un emplacement autorisé pour tout arrêt prolongé."
+  },
+  {
+    "code": "B8",
+    "nom": "Accès interdit aux véhicules de transport de marchandises",
+    "description": "Interdit l'accès de la voie signalée aux véhicules automobiles de transport de marchandises (camions). Les autres catégories d'usagers restent autorisées à circuler.",
+    "attitude": "Les conducteurs de camions emprunteront un autre itinéraire. Ne pas s'engager sur la voie, quel que soit le motif du déplacement."
+  },
+  {
+    "code": "B14_50",
+    "nom": "Limitation de vitesse à 50 km/h",
+    "description": "Interdit de circuler à une vitesse supérieure à 50 km/h sur la section signalée. La limitation s'applique à tous les véhicules jusqu'au panneau de fin de limitation.",
+    "attitude": "Adapter immédiatement son allure, sans freiner brutalement. Ne jamais dépasser 50 km/h tant qu'un panneau de fin n'a pas été rencontré."
+  },
+  {
+    "code": "B15",
+    "nom": "Cédez le passage à la circulation venant en sens inverse",
+    "description": "Sur le passage étroit signalé, le croisement des véhicules est difficile voire impossible : le conducteur qui rencontre ce panneau doit céder le passage aux véhicules venant en sens inverse. La flèche rouge figure son propre sens, tenu d'attendre ; la flèche noire figure le sens prioritaire.",
+    "attitude": "Attendre devant le rétrécissement tant qu'un véhicule est engagé en sens inverse. Ne s'engager qu'une fois la voie totalement dégagée."
+  },
+  {
+    "code": "B16",
+    "nom": "Usage de l'avertisseur sonore interdit",
+    "description": "Interdit l'usage de l'avertisseur sonore (klaxon) sur la section signalée, afin de préserver le calme et le repos des riverains. Seule l'alerte destinée à éviter un accident immédiat reste tolérée.",
+    "attitude": "Rouler en silence et ne pas sonner par impatience. N'utiliser l'avertisseur qu'en cas de danger imminent."
+  },
+  {
+    "code": "B19",
+    "nom": "Interdit aux troupeaux",
+    "description": "Interdit aux conducteurs de troupeaux d'engager ou de faire circuler leurs animaux sur la voie signalée. La prescription protège la sécurité des animaux, des conducteurs de bêtes et des véhicules sur une route à trafic rapide.",
+    "attitude": "Emprunter avec les troupeaux un itinéraire de déviation ou une voie de parcours autorisée. Ne jamais faire traverser ou cheminer les animaux sur la section interdite."
+  },
+  {
+    "code": "B21-1",
+    "nom": "Direction obligatoire à droite",
+    "description": "Oblige les conducteurs à suivre la direction indiquée par la flèche : tout véhicule doit se diriger vers la droite à l'intersection signalée. Toute autre direction est interdite à ce carrefour.",
+    "attitude": "S'engager dans la direction imposée par la flèche. Ralentir avant le carrefour et signaler son intention en temps utile."
+  },
+  {
+    "code": "B21-2",
+    "nom": "Direction obligatoire à gauche",
+    "description": "Oblige les conducteurs à suivre la direction indiquée par la flèche : tout véhicule doit se diriger vers la gauche à l'intersection signalée. Toute autre direction est interdite à ce carrefour.",
+    "attitude": "S'engager dans la direction imposée par la flèche. Ralentir avant le carrefour et signaler son intention en temps utile."
+  },
+  {
+    "code": "B21b",
+    "nom": "Direction obligatoire : tout droit",
+    "description": "Oblige les conducteurs à poursuivre tout droit à l'intersection signalée. Les virages à gauche comme à droite sont interdits à ce carrefour.",
+    "attitude": "Franchir le carrefour en gardant sa file. Renoncer à toute manœuvre de changement de direction."
+  },
+  {
+    "code": "B22a",
+    "nom": "Passage obligatoire pour les cyclistes",
+    "description": "Réserve le passage signalé aux cycles et oblige les cyclistes à l'emprunter. La prescription guide les deux-roues sur un itinéraire adapté, à l'écart du flux général des véhicules.",
+    "attitude": "Emprunter obligatoirement ce passage si l'on conduit un cycle. Les autres conducteurs s'abstenir d'y circuler et rester attentifs aux cyclistes."
+  },
+  {
+    "code": "B22b",
+    "nom": "Passage obligatoire pour les piétons",
+    "description": "Réserve aux piétons le passage signalé et leur impose de l'emprunter à l'endroit indiqué. Il canalise les déplacements des personnes, notamment aux abords des zones à forte circulation.",
+    "attitude": "Les piétons traverseront ou chemineront uniquement par ce passage. Les conducteurs redoubleront de vigilance à l'approche et s'attendront à rencontrer des piétons."
+  },
+  {
+    "code": "B30",
+    "nom": "Zone 30",
+    "description": "Annonce l'entrée d'une zone dans laquelle la vitesse est limitée à 30 km/h sur l'ensemble des voies comprises dans le périmètre signalé. La prescription s'applique jusqu'au panneau de fin de zone.",
+    "attitude": "Rouler à 30 km/h ou moins dès l'entrée dans la zone. Redoubler de prudence face aux piétons et aux cyclistes qui y circulent."
+  },
+  {
+    "code": "B31",
+    "nom": "Fin de toutes les interdictions précédemment signalées",
+    "description": "Annonce la fin de toutes les interdictions en vigueur jusqu'à ce point, signalées par des panneaux à cercle rouge. Chaque usager reprend les règles générales de circulation applicables à la voie.",
+    "attitude": "Reprendre une allure et des manœuvres conformes aux règles générales. Rester prudent : la fin d'une interdiction n'est pas une invitation à la témérité."
+  },
+  {
+    "code": "B33_110",
+    "nom": "Fin de la limitation de vitesse à 110 km/h",
+    "description": "Annonce la fin de l'interdiction de dépasser la vitesse limitée à 110 km/h signalée en amont de la section. Au-delà du panneau, l'allure choisie doit rester adaptée à la route, au trafic et aux conditions.",
+    "attitude": "Adapter sa vitesse aux circonstances dès la fin de la section limitée. Respecter en tout état de cause les limites générales applicables au type de voie."
+  },
+  {
+    "code": "B34",
+    "nom": "Fin de l'interdiction de dépasser",
+    "description": "Annonce la fin de l'interdiction de dépasser signalée par le panneau correspondant en amont. Les dépassements redeviennent possibles dans les conditions habituelles de sécurité et de visibilité.",
+    "attitude": "Ne dépasser qu'après s'être assuré que la manœuvre est sûre : visibilité totale, vitesse adaptée, aucun véhicule en approche. S'abstenir de tout dépassement risqué."
+  },
+  {
+    "code": "B34a",
+    "nom": "Fin de l'interdiction de dépasser pour les poids lourds",
+    "description": "Annonce la fin de l'interdiction de dépasser qui concernait les véhicules de transport en commun et de transport de marchandises. Les conducteurs de poids lourds reprennent les règles ordinaires de dépassement.",
+    "attitude": "Les poids lourds ne dépasser qu'avec une visibilité complète et un dégagement total de la voie. Les autres usagers anticiper le retour des dépassements de véhicules lents."
+  },
+  {
+    "code": "ID1a",
+    "nom": "Parking",
+    "description": "Indique un parc de stationnement ouvert au public, où les véhicules peuvent s'arrêter et stationner le temps nécessaire. Le panneau guide les conducteurs vers un emplacement autorisé en bordure ou hors de la chaussée.",
+    "attitude": "Entrer dans le parc à faible vitesse et garer le véhicule dans les emplacements prévus. Respecter le sens de circulation et les places réservées."
+  },
+  {
+    "code": "ID2",
+    "nom": "Aérodrome ou aéroport",
+    "description": "Signale la proximité d'un aérodrome ou d'un aéroport desservi par la voie signalée. Il permet aux usagers de repérer l'accès aux installations aéronautiques et aux navettes qui les desservent.",
+    "attitude": "S'attendre à une circulation renforcée aux abords de l'aérodrome. Suivre la signalisation directionnelle vers l'aéroport si c'est sa destination."
+  },
+  {
+    "code": "ID4",
+    "nom": "Hôpital",
+    "description": "Signale un établissement hospitalier à proximité immédiate de la route. La signalisation aide les usagers, notamment en cas d'urgence médicale, à localiser rapidement l'établissement.",
+    "attitude": "Rester calme et courtois aux abords de l'hôpital. En cas d'urgence, y conduire le blessé ou le malade sans délai."
+  },
+  {
+    "code": "ID5a",
+    "nom": "Poste d'appel d'urgence S.O.S.",
+    "description": "Signale un poste d'appel d'urgence permettant de joindre rapidement les secours depuis la route. Ces postes sont implantés le long des axes où l'assistance doit pouvoir être appelée sans délai.",
+    "attitude": "Utiliser le poste en cas d'accident, de panne ou de danger. Indiquer clairement le lieu et la nature de l'incident aux secours appelés."
+  },
+  {
+    "code": "ID6",
+    "nom": "Point d'information",
+    "description": "Signale un bureau d'information ou d'accueil où les usagers peuvent obtenir des renseignements sur la route, la région ou les services locaux. Il est implanté à l'entrée des localités ou des sites touristiques.",
+    "attitude": "S'y arrêter pour obtenir renseignements et cartes si nécessaire. Garer le véhicule sans gêner la circulation."
+  },
+  {
+    "code": "ID7",
+    "nom": "Accès aux personnes handicapées",
+    "description": "Signale un lieu ou un service aménagé pour l'accès des personnes handicapées ou à mobilité réduite. L'idéogramme guide ces usagers vers les installations adaptées à leurs besoins.",
+    "attitude": "Laisser libres les accès signalés et ne jamais y stationner. Faciliter le passage des personnes à mobilité réduite."
+  },
+  {
+    "code": "ID8",
+    "nom": "Camping",
+    "description": "Signale un terrain de camping aménagé pour recevoir tentes, caravanes et équipements de campement. L'idéogramme est implanté aux abords du site, souvent accompagné d'un panneau de direction.",
+    "attitude": "Suivre la direction indiquée pour rejoindre le camping. Garer son véhicule aux emplacements prévus par l'aménagement."
+  },
+  {
+    "code": "ID12a",
+    "nom": "Gare ferroviaire",
+    "description": "Signale une gare ferroviaire desservie par la route signalée. L'idéogramme permet aux voyageurs de repérer l'accès aux trains depuis la route.",
+    "attitude": "Suivre la signalisation vers la gare et garer le véhicule aux emplacements prévus. Rester attentif aux voyageurs piétons aux abords."
+  },
+  {
+    "code": "ID13a",
+    "nom": "Traversée par bac",
+    "description": "Signale un embarcadère où un bac transporte les véhicules et les voyageurs d'une rive à l'autre. L'idéogramme annonce la fin de la route et la traversée d'un cours d'eau par navette.",
+    "attitude": "Rejoindre la file d'attente de l'embarcadère et attendre les consignes d'embarquement. Embarquer et débarquer lentement, en suivant les instructions du personnel du bac."
+  },
+  {
+    "code": "ID14a",
+    "nom": "Station-service",
+    "description": "Signale une station-service où les véhicules peuvent s'approvisionner en carburant et effectuer les menues opérations d'entretien. Elle peut offrir d'autres services selon l'aménagement du site.",
+    "attitude": "Ralentir avant d'entrer et circuler à petite vitesse dans la station. Respecter l'interdiction de fumer et les consignes de sécurité pendant le ravitaillement."
+  },
+  {
+    "code": "ID18",
+    "nom": "Hôtel",
+    "description": "Signale un hôtel, établissement offrant hébergement et services aux voyageurs. L'idéogramme est implanté aux abords de l'établissement ou aux entrées des localités touristiques.",
+    "attitude": "Suivre la direction indiquée et garer le véhicule aux emplacements de l'hôtel. Manœuvrer sans gêner la circulation locale."
+  },
+  {
+    "code": "ID26a",
+    "nom": "Restaurant",
+    "description": "Signale un restaurant ouvert aux usagers de la route, à proximité immédiate de la voie. L'idéogramme facilite les haltes repas lors des longs trajets.",
+    "attitude": "Sortir de la voie et garer le véhicule dans l'aire prévue avant de s'arrêter. Reprendre la route après un repos suffisant."
+  },
+  {
+    "code": "ID31",
+    "nom": "Toilettes",
+    "description": "Signale des installations sanitaires accessibles aux usagers, souvent dans une aire de repos ou un lieu de service. L'idéogramme distingue les accès réservés à chaque sexe.",
+    "attitude": "Garer le véhicule correctement avant d'utiliser les installations. Laisser les lieux propres à l'usage des suivants."
+  },
+  {
+    "code": "J3",
+    "nom": "Balise de position d'intersection",
+    "description": "Balise cylindrique blanche portant une bande réfléchissante rouge, implantée pour matérialiser la position d'une intersection de routes. Elle rend le carrefour visible de loin, de jour comme de nuit.",
+    "attitude": "Repérer le carrefour dès l'apparition des balises et redoubler d'attention. Ralentir et préparer la règle de priorité applicable au croisement."
+  },
+  {
+    "code": "J4-d",
+    "nom": "Balise de virage à chevrons à droite",
+    "description": "Panneau de balisage à chevrons blancs sur fond bleu, implanté aux virages pour renforcer l'alerte et matérialiser le tracé extérieur du virage vers la droite. Les chevrons indiquent le sens du contournement.",
+    "attitude": "Suivre la direction indiquée par les chevrons sans couper le virage. Réduire la vitesse avant le virage et rester dans sa voie."
+  },
+  {
+    "code": "J4-g",
+    "nom": "Balise de virage à chevrons à gauche",
+    "description": "Panneau de balisage à chevrons blancs sur fond bleu, implanté aux virages pour renforcer l'alerte et matérialiser le tracé extérieur du virage vers la gauche. Les chevrons indiquent le sens du contournement.",
+    "attitude": "Suivre la direction indiquée par les chevrons sans couper le virage. Réduire la vitesse avant le virage et rester dans sa voie."
+  },
+  {
+    "code": "J5",
+    "nom": "Balise de nez d'îlot séparateur",
+    "description": "Balise carrée à flèche blanche coudée sur fond bleu, implantée sur le nez d'un îlot séparateur ou à l'origine d'un terre-plein central. Elle signale un obstacle fixe que l'on doit contourner dans le sens de la flèche.",
+    "attitude": "Contourner l'îlot en suivant la flèche, sans en franchir le nez. Réduire la vitesse et garder sa droite au passage."
+  },
+  {
+    "code": "J10-d",
+    "nom": "Balise de présignalisation d'un passage à niveau",
+    "description": "Balise blanche à bandes rouges obliques, implantée en approche d'un passage à niveau : le nombre de bandes, qui se réduit à mesure que l'on approche, indique la distance restant à parcourir. La dernière balise annonce le passage à niveau immédiat.",
+    "attitude": "Réduire l'allure dès la première balise et observer la voie ferrée. Ne s'engager sur le passage qu'après s'être assuré qu'aucun train n'approche."
+  },
+  {
+    "code": "J13",
+    "nom": "Balise de signalisation d'obstacle",
+    "description": "Balise trapézoïdale à bandes obliques bleues et blanches, implantée pour signaler un obstacle fixe voisin de la chaussée : pilier de pont, mur, ouvrage d'art ou installation de passage à niveau. Les bandes rendent l'obstacle perceptible de jour comme de nuit.",
+    "attitude": "Écarter légèrement et prudemment la trajectoire de l'obstacle balisé. Maintenir une vitesse permettant d'éviter toute approche latérale dangereuse."
+  },
+  {
+    "code": "J14a",
+    "nom": "Balise de musoir",
+    "description": "Balise portant deux flèches blanches sur fond vert, implantée au musoir qui sépare deux voies qui divergent. Elle guide chaque courant de circulation vers sa propre chaussée au point de séparation.",
+    "attitude": "Suivre les flèches en se rangeant tôt dans la voie qui correspond à sa direction. Ne jamais franchir le musoir ni couper la séparation des voies."
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "code": "D31D",
+    "nom": "Signal de direction à l'abord d'un carrefour",
+    "description": "Implanté au carrefour, il indique par sa flèche la direction à prendre pour rejoindre chaque destination annoncée, le cartouche rappelant le numéro de la route à suivre. Les destinations y sont hiérarchisées et présentées sur fond blanc pour les itinéraires ordinaires.",
+    "attitude": "Repérer sa destination avant le carrefour et s'engager dans la branche indiquée. Signaler son intention à l'approche et laisser la priorité aux usagers déjà engagés."
+  },
+  {
+    "code": "D31F",
+    "nom": "Signal de direction sur axe autoroutier",
+    "description": "Version du signal de direction à fond bleu, réservée aux itinéraires de type autoroutier. La grande flèche montre la direction à suivre pour rejoindre les destinations listées.",
+    "attitude": "Choisir sa voie dès l'annonce du panneau et s'engager dans la direction indiquée. Adapter son allure au trafic à grande circulation avant la manœuvre."
+  },
+  {
+    "code": "D32A",
+    "nom": "Sortie d'aire de repos (fond blanc)",
+    "description": "Panneau de localisation implanté à l'entrée de la voie d'accès d'une aire de repos ou de service hors autoroute. La flèche diagonale montre l'embranchement à suivre pour pénétrer dans l'aire.",
+    "attitude": "Décélérer dès la voie d'accès et céder le passage aux usagers de la route principale en quittant l'aire."
+  },
+  {
+    "code": "D32B",
+    "nom": "Sortie d'aire de repos (fond bleu)",
+    "description": "Même localisation d'accès à une aire, sur fond bleu pour les itinéraires autoroutiers. La flèche blanche indique l'embranchement menant à l'aire.",
+    "attitude": "Ralentir sur la voie d'accès et ne jamais s'arrêter sur la chaussée principale ni sur la bande d'arrêt d'urgence."
+  },
+  {
+    "code": "D41A",
+    "nom": "Présignalisation de direction (fond blanc)",
+    "description": "Annonce à l'approche d'un carrefour la distance restante et la direction des destinations desservies. Le cartouche rappelle le numéro de la route à suivre ; le fond blanc est réservé aux itinéraires ordinaires.",
+    "attitude": "Se placer à l'avance dans la voie correspondant à sa destination et adapter son allure pour la manœuvre."
+  },
+  {
+    "code": "D41B",
+    "nom": "Présignalisation de direction (fond vert)",
+    "description": "Même présignalisation à l'approche d'un carrefour, mais sur fond vert. Cette couleur signale un itinéraire de substitution, à suivre notamment lors de travaux ou de perturbation du trajet habituel.",
+    "attitude": "Suivre l'itinéraire vert lorsqu'il correspond à sa destination. Ne pas quitter ce jalonnement avant la fin de l'itinéraire de substitution."
+  },
+  {
+    "code": "D41C",
+    "nom": "Présignalisation de direction (fond bleu)",
+    "description": "Présignalisation de direction à fond bleu, réservée aux axes de type autoroutier. Elle annonce la distance restante et les destinations desservies par l'axe.",
+    "attitude": "Choisir sa voie en fonction de sa destination et maintenir une allure adaptée à l'axe à grande circulation."
+  },
+  {
+    "code": "D42A",
+    "nom": "Présignalisation par schéma de carrefour",
+    "description": "Reproduit le plan du carrefour à 150 m environ, chaque branche portant le nom de sa destination. Le conducteur sait ainsi où se situe son itinéraire avant de s'engager.",
+    "attitude": "Lire le schéma à l'approche et se placer dans la bonne voie sans manœuvre de dernière minute."
+  },
+  {
+    "code": "D43a",
+    "nom": "Présignalisation d'un carrefour autoroutier",
+    "description": "Ensemble de panneaux implanté avant un carrefour autoroutier : le panneau bleu confirme l'axe suivi et les autres indiquent la direction prise par chaque destination. Chaque flèche correspond à une branche du carrefour.",
+    "attitude": "Repérer sa destination sur les panneaux et rejoindre la voie de décélération correspondante sans brusquer le trafic."
+  },
+  {
+    "code": "D44",
+    "nom": "Présignalisation d'un village étape",
+    "description": "Annonce un village étape à 500 m avec le numéro de la route à suivre et les services disponibles : restauration, hébergement, informations, artisanat. Ces bourgs aménagés permettent une halte sûre à proximité de la route.",
+    "attitude": "Sortir au jalonnement indiqué pour faire halte. Ne jamais s'arrêter sur la chaussée ni sur la bande d'arrêt d'urgence."
+  },
+  {
+    "code": "D46a",
+    "nom": "Présignalisation d'une aire de repos",
+    "description": "Annonce une aire de repos ou de service à 2000 m, le nom de l'aire étant écrit en italique sur fond bleu. La distance annoncée permet de préparer la sortie sans freiner brutalement.",
+    "attitude": "Décider à distance d'y faire halte et rejoindre la voie de décélération à l'approche de l'aire."
+  },
+  {
+    "code": "D47a",
+    "nom": "Présignalisation d'une section à péage",
+    "description": "Avertit qu'une section de route à péage commence à 1500 m. La distance donnée permet de préparer son titre de paiement avant l'entrée.",
+    "attitude": "Préparer son moyen de paiement et aborder la section à une allure régulière. Respecter la barrière à l'approche."
+  },
+  {
+    "code": "D47c",
+    "nom": "Présignalisation d'une gare de péage",
+    "description": "Annonce une gare de péage à 1000 m. La distance permet de ralentir progressivement avant les barrières.",
+    "attitude": "Lever le pied dès l'annonce et se placer dans la voie de péage adaptée. Respecter la barrière levée ou abaissée."
+  },
+  {
+    "code": "D51c",
+    "nom": "Présignalisation d'une sortie",
+    "description": "Annonce à 2000 m une sortie desservant la route dont le numéro figure dans le cartouche. Le schéma du poteau branché indique que la sortie quitte l'itinéraire principal sur la droite.",
+    "attitude": "Repérer sa sortie à distance et se rabattre progressivement sur la voie de droite. Emprunter la voie de décélération pour quitter la chaussée."
+  },
+  {
+    "code": "D51d",
+    "nom": "Présignalisation d'une sortie desservant deux routes",
+    "description": "Même présignalisation de sortie à 2000 m, mais le cartouche annonce deux numéros de routes. La sortie dessert donc deux itinéraires au même carrefour.",
+    "attitude": "Vérifier que sa route figure bien dans le cartouche avant de sortir. Se placer à droite dès l'annonce."
+  },
+  {
+    "code": "D52A",
+    "nom": "Présignalisation d'un échangeur autoroutier",
+    "description": "Annonce à 2000 m un échangeur où se séparent deux autoroutes, ici l'une vers Bordeaux et l'autre vers Nantes. La flèche en T figure la séparation des deux branches.",
+    "attitude": "Choisir son autoroute avant l'échangeur et rejoindre la branche correspondante sans ralentir inutilement."
+  },
+  {
+    "code": "D61A",
+    "nom": "Confirmation de direction avec distances",
+    "description": "Implanté après un carrefour, ce panneau confirme l'itinéraire suivi : numéro de route en tête, destinations et distances kilométriques restantes. Il permet de vérifier immédiatement que la bonne direction a été prise.",
+    "attitude": "Contrôler sa destination dès le passage du carrefour. En cas d'erreur, faire demi-tour seulement aux emplacements autorisés."
+  },
+  {
+    "code": "D62A",
+    "nom": "Confirmation avec numéro de route",
+    "description": "Rappelle le numéro de la route empruntée, en cartouche en tête, et les destinations à poursuivre sur cet axe. Il rassure le conducteur entre deux carrefours.",
+    "attitude": "Continuer tout droit tant que sa destination figure sur le panneau. Rester attentif aux prochaines présignalisations."
+  },
+  {
+    "code": "D69A",
+    "nom": "Présignalisation d'un échangeur à 3000 m",
+    "description": "Le pictogramme d'échangeur, accompagné des numéros des routes qu'il relie, annonce une bifurcation importante à 3000 m. La distance permet d'anticiper largement la manœuvre.",
+    "attitude": "Anticiper le choix de branche dès l'annonce et se placer sur la voie adaptée avant la fin de la présignalisation."
+  },
+  {
+    "code": "D71",
+    "nom": "Prochaine sortie",
+    "description": "Annonce la prochaine sortie desservant une localité ou un équipement, ici une gendarmerie. Précieux sur les routes à accès limité où l'arrêt n'est possible qu'aux sorties aménagées.",
+    "attitude": "Attendre la sortie annoncée pour quitter la route. Ne jamais s'arrêter ailleurs sur une chaussée à accès réglementé."
+  },
+  {
+    "code": "DA31A",
+    "nom": "Présignalisation éloignée de direction",
+    "description": "Implanté loin du carrefour, souvent à l'entrée du tronçon, il confirme l'itinéraire à suivre : destinations, numéro de route et flèche dirigée vers le bas. C'est la première annonce d'une succession de panneaux.",
+    "attitude": "Mémoriser l'itinéraire annoncé dès ce premier panneau et rester sur l'axe indiqué."
+  },
+  {
+    "code": "DA32A",
+    "nom": "Présignalisation éloignée d'une aire",
+    "description": "Annonce à distance l'aire de repos ou de service accessible plus loin, la flèche vers le bas confirmant l'axe à suivre. La halte se prépare dès cette première annonce.",
+    "attitude": "Décider de sa halte à ce stade et surveiller les panneaux suivants jusqu'à la sortie de l'aire."
+  },
+  {
+    "code": "DA41A",
+    "nom": "Présignalisation rapprochée à 600 m",
+    "description": "Reprend l'itinéraire confirmé en l'accompagnant de la distance restante, ici 600 m, avant le carrefour. Le conducteur sait exactement quand agir.",
+    "attitude": "Préparer la manœuvre à cette distance et signaler son intention aux autres usagers."
+  },
+  {
+    "code": "DA41C",
+    "nom": "Présignalisation rapprochée sur autoroute",
+    "description": "À fond bleu, elle annonce à 500 m la répartition des destinations entre les branches, flèches vers le bas à l'appui. Chaque branche du carrefour reçoit sa destination propre.",
+    "attitude": "Choisir sa voie très en amont et ne plus changer de file à l'approche du carrefour."
+  },
+  {
+    "code": "DA52a",
+    "nom": "Présignalisation d'un échangeur à 1000 m",
+    "description": "Annonce un échangeur à 1000 m où les itinéraires se séparent, chacun vers sa destination propre. Le schéma du poteau branché figure la séparation des deux axes.",
+    "attitude": "Prendre sa décision avant l'échangeur et rejoindre la branche correspondante à allure stable."
+  },
+  {
+    "code": "Dp2a",
+    "nom": "Sortie de secours",
+    "description": "Panneau vert jalonnant une issue de secours à 100 m, avec le pictogramme d'une personne en mouvement vers une porte. Il est implanté dans les tunnels et les grands ouvrages pour guider une évacuation.",
+    "attitude": "En cas d'incident, rejoindre calmement la sortie de secours indiquée. Suivre les consignes d'évacuation et laisser la priorité aux secours."
+  },
+  {
+    "code": "Dv11",
+    "nom": "Balise d'itinéraire cyclable",
+    "description": "Carré vert au pictogramme de cycliste, il marque le parcours d'un itinéraire cyclable balisé. Les cyclistes y reconnaissent le jalonnement de leur circuit.",
+    "attitude": "Suivre le balisage vert pour rester sur l'itinéraire cyclable. Rester attentif aux carrefours traversés."
+  },
+  {
+    "code": "Dv21b",
+    "nom": "Flèche directionnelle d'itinéraire cyclable",
+    "description": "Panneau fléché vert donnant la direction de l'itinéraire cyclable, avec la destination et le pictogramme de cycliste. Il guide le cycliste à chaque changement de direction du parcours.",
+    "attitude": "S'engager dans la direction de la flèche après avoir contrôlé les véhicules croisés. Signaler son changement de direction du bras."
+  },
+  {
+    "code": "Dv42a",
+    "nom": "Schéma de carrefour d'itinéraire cyclable",
+    "description": "Reproduit le carrefour à 50 m avec la branche à prendre pour chaque destination de l'itinéraire cyclable. Le cycliste anticipe ainsi son engagement.",
+    "attitude": "Lire le schéma avant le carrefour et se placer correctement. Céder le passage selon les règles applicables au carrefour."
+  },
+  {
+    "code": "Dv44",
+    "nom": "Confirmation d'itinéraire cyclable",
+    "description": "Confirme au cycliste qu'il suit le bon itinéraire : destination et pictogramme de cycliste sur fond vert après un carrefour. Il complète le jalonnement du parcours.",
+    "attitude": "Poursuivre sur l'itinéraire confirmé. Rester vigilant face aux conflits possibles avec les autres usagers."
+  },
+  {
+    "code": "E31a",
+    "nom": "Localisation d'un lieu-dit",
+    "description": "Plaque à fond noir et texte blanc portant le nom d'un lieu-dit, d'un site ou d'une forêt traversée, parfois accompagnée d'un logo. Elle situe le conducteur sans commander aucun comportement.",
+    "attitude": "Utiliser ces repères pour se situer sur son itinéraire ou sur une carte. Aucune manœuvre n'est imposée."
+  },
+  {
+    "code": "E31b",
+    "nom": "Localisation d'un cours d'eau",
+    "description": "Plaque de localisation dont le nom est précédé de vagues : elle signale un cours d'eau, le plus souvent au droit d'un pont. Utile pour se repérer et anticiper le franchissement de l'ouvrage.",
+    "attitude": "Se repérer sur le cours d'eau annoncé et adapter son allure à l'entrée du pont si la chaussée est étroite."
+  },
+  {
+    "code": "E32",
+    "nom": "Information du concessionnaire d'autoroute",
+    "description": "Panneaux bleus du gestionnaire d'autoroute souhaitant la bienvenue à l'entrée du réseau et un bon voyage, puis au revoir à la sortie. Ils portent le logo du concessionnaire et ne comportent aucune prescription.",
+    "attitude": "Les lire pour situer le réseau parcouru. Aucune manœuvre particulière n'est demandée."
+  },
+  {
+    "code": "E33b",
+    "nom": "Commune d'un parc naturel régional",
+    "description": "Panneau à fond brun portant le logo du parc et la mention de la commune qui y adhère. Il signale l'entrée dans un territoire protégé où prudence et respect des lieux s'imposent.",
+    "attitude": "Adapter sa conduite à un environnement rural partagé : faune, piétons, circulation locale. Respecter les aménagements du parc."
+  },
+  {
+    "code": "E34A",
+    "nom": "Localisation d'une aire de repos",
+    "description": "Panneau de localisation d'une aire de repos ou de service hors autoroute : nom de l'aire en italique sur fond noir, sans cartouche de route. Il confirme l'arrivée dans l'aire.",
+    "attitude": "Circuler à faible vitesse dans l'aire et se garer dans les emplacements prévus."
+  },
+  {
+    "code": "E34B",
+    "nom": "Fin de localisation d'une aire de repos",
+    "description": "Le nom de l'aire est barré d'une oblique rouge : la localisation est terminée et l'accès à l'aire est dépassé. Un cartouche de route peut l'accompagner.",
+    "attitude": "Ne pas freiner brutalement pour revenir sur une aire dépassée. Continuer jusqu'à la prochaine aire ou sortie."
+  },
+  {
+    "code": "E35A",
+    "nom": "Localisation d'une aire sur autoroute",
+    "description": "Version autoroutière de la localisation d'aire : le nom en italique sur fond bleu. Il confirme l'entrée dans l'aire au droit de la sortie.",
+    "attitude": "Suivre la voie de décélération et circuler doucement dans l'aire. Se garer aux emplacements prévus."
+  },
+  {
+    "code": "E35B",
+    "nom": "Fin de localisation d'une aire sur autoroute",
+    "description": "Nom de l'aire autoroutière barré d'une oblique rouge, avec le cartouche de l'autoroute : la localisation est passée. Aucun arrêt ni demi-tour n'est possible à ce niveau.",
+    "attitude": "Ne pas tenter d'arrêt ni de demi-tour après ce panneau. Attendre la prochaine aire ou la prochaine sortie."
+  },
+  {
+    "code": "E36a-exemple",
+    "nom": "Localisation d'un département",
+    "description": "Panneau à fond bleu clair portant le nom et le logo du département traversé. Il marque l'entrée dans un nouveau département et complète le repérage géographique.",
+    "attitude": "S'en servir pour suivre sa progression sur l'itinéraire. Aucune manœuvre n'est requise."
+  },
+  {
+    "code": "E36b-exemple",
+    "nom": "Localisation d'une région",
+    "description": "Même principe au niveau régional : fond bleu clair, nom et logo de la région traversée. Il situe le conducteur à l'échelle des grands trajets.",
+    "attitude": "Utiliser ce repère pour confirmer sa route lors des longs trajets. Aucune prescription n'en découle."
+  },
+  {
+    "code": "E37a",
+    "nom": "Localisation d'une œuvre d'art",
+    "description": "Plaque à fond noir donnant le nom d'une œuvre artistique et celui de son auteur, implantée au bord de la route. Elle signale un point d'intérêt du parcours artistique routier.",
+    "attitude": "Admirer l'œuvre seulement à l'arrêt complet dans un emplacement autorisé. Ne jamais ralentir sur la chaussée pour observer."
+  },
+  {
+    "code": "E37b",
+    "nom": "Localisation d'une œuvre d'art (auteur)",
+    "description": "Variante de la localisation artistique mettant en avant le sculpteur de l'œuvre. Le fond noir et le texte blanc rappellent la famille des panneaux de localisation.",
+    "attitude": "Garder sa trajectoire et son allure en passant devant. Prévoir un arrêt hors chaussée si l'on souhaite s'y attarder."
+  },
+  {
+    "code": "E39",
+    "nom": "Plaque Europe",
+    "description": "Plaque bleue aux étoiles du drapeau européen portant le nom du pays traversé, ici la France. Elle est implantée sur les grands itinéraires européens, notamment au passage des frontières.",
+    "attitude": "Se situer sur le réseau européen parcouru. Anticiper les règles locales et les contrôles au passage de la frontière."
+  },
+  {
+    "code": "E41-42-43-44-45",
+    "nom": "Cartouches de numérotation des routes",
+    "description": "Petites plaques donnant le type et le numéro de la route parcourue : réseau européen, national, autoroute, départemental, communal, rural ou forestier. La couleur du cartouche suffit à identifier la hiérarchie du réseau.",
+    "attitude": "Repérer le cartouche pour suivre son itinéraire ou localiser précisément un incident pour les secours. Aucune manœuvre n'en découle."
+  },
+  {
+    "code": "E51",
+    "nom": "Repère de position kilométrique",
+    "description": "Plaque blanche portant le point de repère kilométrique de la route, avec sa décimale. Elle sert au repérage fin du tracé, notamment pour annoncer un incident aux secours.",
+    "attitude": "Noter ce repère en cas d'incident pour localiser exactement son véhicule. Ne s'arrêter qu'en cas de nécessité réelle."
+  },
+  {
+    "code": "EB10",
+    "nom": "Entrée d'agglomération",
+    "description": "Panneau au liseré rouge portant le nom de la localité, parfois surmonté du numéro de la route ou accompagné de la commune d'appartenance. Son franchissement marque l'entrée en agglomération et l'application de ses règles, notamment la limitation de vitesse.",
+    "attitude": "Adapter immédiatement son allure aux règles d'agglomération. Redoubler d'attention face aux piétons, cyclistes et intersections."
+  },
+  {
+    "code": "EB20",
+    "nom": "Sortie d'agglomération",
+    "description": "Le nom de la localité est barré d'une oblique rouge : l'agglomération est quittée et ses règles cessent avec elle. La limitation propre à l'agglomération n'est plus applicable, sans autoriser des vitesses supérieures aux limitations générales.",
+    "attitude": "Ne réaccélérer qu'après le panneau et si les conditions le permettent. Rester prudent face aux sorties de propriétés et aux usagers résiduels."
+  }
+]

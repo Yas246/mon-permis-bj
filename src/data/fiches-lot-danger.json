@@ -1,0 +1,224 @@
+[
+  {
+    "code": "A1a",
+    "nom": "Virage à droite",
+    "description": "Signale un virage à droite, souvent à visibilité réduite, sur la route que l'on parcourt. La flèche coudée annonce la direction que prend la chaussée et invite à la prudence.",
+    "attitude": "Ralentir avant d'aborder le virage, pas pendant. Se tenir à droite sans couper la trajectoire et s'abstenir de dépasser tant que la visibilité sur la route opposée n'est pas rétablie."
+  },
+  {
+    "code": "A1b",
+    "nom": "Virage à gauche",
+    "description": "Signale un virage à gauche, souvent masqué par le relief ou la végétation. La flèche coudée indique la direction que prend la chaussée.",
+    "attitude": "Réduire la vitesse avant d'entrer dans le virage. Rester bien au centre-droit de sa voie, ne pas couper le virage et éviter tout dépassement à l'approche du coude."
+  },
+  {
+    "code": "A1c",
+    "nom": "Succession de virages, le premier à droite",
+    "description": "Signale une succession de virages dont le premier est à droite. La chaussée change plusieurs fois de direction sur un court tronçon, avec une visibilité réduite à chaque coude.",
+    "attitude": "Ralentir nettement avant le premier virage et conserver une allure adaptée sur toute la succession. Se tenir à droite et ne pas dépasser tant que la visibilité n'est pas entièrement rétablie."
+  },
+  {
+    "code": "A1d",
+    "nom": "Succession de virages, le premier à gauche",
+    "description": "Signale une succession de virages dont le premier est à gauche. La route s'incurve plusieurs fois de suite et chaque coude masque la suite du tracé.",
+    "attitude": "Réduire la vitesse dès le panneau et franchir chaque virage à allure modérée. Rester sur sa droite, ne pas tracer une trajectoire diagonale et s'interdire tout dépassement dans la série de virages."
+  },
+  {
+    "code": "A2a",
+    "nom": "Chaussée déformée (cassis ou dos-d'âne)",
+    "description": "Signale une chaussée déformée par des creux (cassis) et des bosses (dos-d'âne). Ces déformations perturbent la trajectoire et peuvent faire perdre le contrôle du véhicule ou endommager sa suspension.",
+    "attitude": "Ralentir fortement avant d'aborder la zone déformée. Tenir fermement le volant, franchir les déformations à faible vitesse et éviter de freiner à l'arrivée sur une bosse."
+  },
+  {
+    "code": "A2b",
+    "nom": "Ralentisseur de type dos-d'âne",
+    "description": "Signale un ralentisseur volontaire de type dos-d'âne dressé en travers de la chaussée. Il impose une allure réduite, généralement à l'approche de zones sensibles comme les agglomérations ou les écoles.",
+    "attitude": "Réduire nettement la vitesse avant la bosse et franchir le ralentisseur à petite allure. Tenir le volant fermement et ne reprendre l'allure normale qu'une fois le ralentisseur entièrement franchi."
+  },
+  {
+    "code": "A3",
+    "nom": "Chaussée rétrécie des deux côtés",
+    "description": "Signale un rétrécissement de la chaussée des deux côtés, par exemple sur un pont étroit ou entre deux obstacles. La largeur disponible devient insuffisante pour un croisement aisé.",
+    "attitude": "Réduire la vitesse et se tenir à droite. Adapter son allure pour croiser en sécurité et céder le passage au véhicule le plus engagé si le rétrécissement ne permet pas le croisement simultané."
+  },
+  {
+    "code": "A3a",
+    "nom": "Chaussée rétrécie par la droite",
+    "description": "Signale un rétrécissement de la chaussée du côté droit, par un accotement non stabilisé, la fin d'un trottoir ou un obstacle. L'espace utilisable diminue sur la droite.",
+    "attitude": "Ralentir et se rabattre prudemment vers le centre de sa voie sans empiéter sur la chaussée adverse. Surveiller les piétons et les cyclistes refoulés par le rétrécissement."
+  },
+  {
+    "code": "A3b",
+    "nom": "Chaussée rétrécie par la gauche",
+    "description": "Signale un rétrécissement de la chaussée du côté gauche. La largeur praticable se réduit du côté gauche de la voie.",
+    "attitude": "Réduire la vitesse et se tenir plus franchement à droite que d'habitude, sans gêner les usagers de sa voie. Rester attentif aux véhicules qui arrivent en face, eux aussi confrontés au rétrécissement."
+  },
+  {
+    "code": "A4",
+    "nom": "Chaussée particulièrement glissante",
+    "description": "Signale une chaussée particulièrement glissante en cas de pluie, de gravillons ou de traces d'huile. Les roues peuvent perdre leur adhérence et un freinage brusque peut provoquer un dérapage.",
+    "attitude": "Réduire la vitesse dès l'annonce du panneau et augmenter les distances de sécurité. Bannir les freinages, accélérations et coups de volant brusques, en particulier dans les virages."
+  },
+  {
+    "code": "A6",
+    "nom": "Pont mobile",
+    "description": "Signale l'approche d'un pont mobile (pont-levis) qui peut être levé pour laisser passer les bateaux. La route se trouve alors interrompue au-dessus de l'eau.",
+    "attitude": "Ralentir et se préparer à s'arrêter devant le signal de fermeture. Respecter impérativement les barrières et les feux, ne jamais s'engager ni dépasser, et attendre la remise en place complète du pont."
+  },
+  {
+    "code": "A7",
+    "nom": "Passage à niveau avec barrières",
+    "description": "Signale l'approche d'un passage à niveau muni de barrières ou de demi-barrières. La circulation routière est régulièrement interrompue au passage des trains.",
+    "attitude": "Réduire la vitesse et anticiper un arrêt obligatoire. Ne jamais franchir ni contourner les barrières fermées ou en mouvement, et ne s'engager sur le passage que si la sortie est entièrement dégagée."
+  },
+  {
+    "code": "A8",
+    "nom": "Passage à niveau sans barrière",
+    "description": "Signale l'approche d'un passage à niveau dépourvu de barrière : aucune protection matérielle ne bloque la voie lors du passage des trains. Le conducteur doit assurer lui-même la sécurité du franchissement.",
+    "attitude": "Ralentir, observer des deux côtés et ne traverser qu'en certitude qu'aucun train n'arrive. Marquer l'arrêt si un panneau Stop l'impose et ne jamais s'immobiliser ou s'engager si la sortie n'est pas libre."
+  },
+  {
+    "code": "A9",
+    "nom": "Traversée de voie de tramway",
+    "description": "Signale une traversée de voie de tramway. Le tramway, guidé sur ses rails, ne peut ni s'écarter ni s'arrêter rapidement et dispose d'une prise au vent qui le rend vulnérable aux manoeuvres imprudentes.",
+    "attitude": "Céder le passage au tramway et ne jamais s'arrêter ou circuler sur les voies. Franchir les rails à angle droit et à faible vitesse, en se méfiant de leur glissance par temps de pluie."
+  },
+  {
+    "code": "A13b",
+    "nom": "Passage pour piétons",
+    "description": "Signale l'approche d'un passage pour piétons matérialisé sur la chaussée. Des usagers peuvent s'y engager à tout moment et ils y sont prioritaires.",
+    "attitude": "Réduire la vitesse et se tenir prêt à s'arrêter pour laisser traverser. Ne pas dépasser un véhicule qui ralentit ou s'arrête devant le passage, et ne jamais stationner ou s'arrêter sur celui-ci."
+  },
+  {
+    "code": "A14",
+    "nom": "Autres dangers",
+    "description": "Signale un danger dont la nature n'est pas précisée par le pictogramme. Le point d'exclamation impose une vigilance générale, la nature du danger pouvant être indiquée par un panonceau.",
+    "attitude": "Réduire la vitesse, observer attentivement les lieux et lire le panonceau éventuel. Se tenir prêt à réagir à un danger imprévu tant que la zone signalée n'est pas passée."
+  },
+  {
+    "code": "A15a1",
+    "nom": "Passage d'animaux domestiques",
+    "description": "Signale un endroit où des animaux domestiques, notamment des bovins, traversent ou circulent sur la chaussée. Leur comportement est imprévisible et leur corps est massif.",
+    "attitude": "Réduire la vitesse et être prêt à s'arrêter. Ne pas klaxonner brutalement pour ne pas affoler les animaux, les laisser passer et rester vigilant même après leur franchissement."
+  },
+  {
+    "code": "A15a2",
+    "nom": "Passage de troupeaux",
+    "description": "Signale une zone de passage de troupeaux, moutons ou chèvres, qui peuvent occuper largement la chaussée. Le croisement peut imposer un arrêt prolongé.",
+    "attitude": "Ralentir très tôt, s'arrêter si nécessaire et laisser passer le troupeau sans le forcer. Suivre les indications du berger, reprendre ensuite la route très lentement et ne pas déranger les animaux."
+  },
+  {
+    "code": "A15b",
+    "nom": "Passage d'animaux sauvages",
+    "description": "Signale une zone où des animaux sauvages traversent fréquemment la route, surtout à l'aube et au crépuscule. Un animal peut surgir brutalement et être suivi d'autres individus.",
+    "attitude": "Adapter sa vitesse dans la zone signalée et redoubler d'attention. Face à un animal qui surgit, freiner franchement sans dévier brutalement de sa trajectoire et ne pas s'arrêter sur la chaussée."
+  },
+  {
+    "code": "A15c",
+    "nom": "Passage de cavaliers",
+    "description": "Signale un endroit où des cavaliers et leurs chevaux empruntent ou traversent la route. Les chevaux peuvent s'affoler au bruit ou à la vitesse des véhicules.",
+    "attitude": "Ralentir et dépasser très largement et très lentement, sans klaxonner ni accélérer brutalement. Attendre que le cavalier ait complètement dégagé la trajectoire et surveiller les réactions du cheval."
+  },
+  {
+    "code": "A16",
+    "nom": "Descente dangereuse",
+    "description": "Signale une descente dangereuse dont la pente est chiffrée en pourcentage par le panneau (ici 10 %). La vitesse peut s'emballer et les freins surchauffer sur une longue pente.",
+    "attitude": "Réduire l'allure dès le sommet et engager un rapport inférieur pour profiter du frein moteur. Éviter de rouler sur les freins en continu, ne pas dépasser et conserver ses distances de sécurité."
+  },
+  {
+    "code": "A17",
+    "nom": "Annonce de feux tricolores",
+    "description": "Signale l'approche d'une intersection réglée par des feux tricolores. Le feu peut changer de couleur juste au moment où l'on arrive et se trouver masqué par un véhicule.",
+    "attitude": "Réduire la vitesse à l'approche de l'intersection et se préparer à marquer l'arrêt si le feu passe à l'orange. Respecter impérativement le rouge et ne s'engager que lorsque la traversée est sûre."
+  },
+  {
+    "code": "A18",
+    "nom": "Circulation dans les deux sens",
+    "description": "Signale l'entrée d'une section de route à circulation dans les deux sens, à la sortie d'une voie à sens unique ou d'une chaussée séparée. Les véhicules arrivent en face, parfois sur une chaussée étroite.",
+    "attitude": "Se tenir strictement à droite et adapter sa vitesse pour croiser en sécurité. Renoncer aux dépassements hasardeux et éviter de couper les virages, car un véhicule peut surgir en sens inverse."
+  },
+  {
+    "code": "A19",
+    "nom": "Risque de chute de pierres",
+    "description": "Signale une zone où des pierres peuvent tomber d'un talus ou d'une falaise, ou encombrer déjà la chaussée. Des débris peuvent apparaître sur la voie sans préavis.",
+    "attitude": "Réduire la vitesse et observer à la fois la chaussée et les flancs rocheux. Éviter de s'arrêter dans la zone, contourner les pierres tombées avec prudence et signaler tout obstacle important."
+  },
+  {
+    "code": "A20",
+    "nom": "Débouché sur un quai ou une berge",
+    "description": "Signale un débouché sur un quai ou une berge où la chaussée se termine au-dessus de l'eau. Le risque de chute dans l'eau est réel, surtout de nuit ou par mauvaise visibilité.",
+    "attitude": "Réduire fortement la vitesse et suivre impérativement la direction de la chaussée. Ne pas dépasser, garder ses distances et redoubler de prudence la nuit ou par temps de pluie."
+  },
+  {
+    "code": "A21",
+    "nom": "Débouché de cyclistes",
+    "description": "Signale un endroit où des cyclistes débouchent sur la chaussée depuis la droite ou la gauche, depuis des pistes ou des chemins. Ils sont peu visibles et très vulnérables.",
+    "attitude": "Réduire la vitesse et surveiller attentivement les débouchés latéraux. Céder le passage aux cyclistes déjà engagés, augmenter les distances et ne jamais leur couper la route."
+  },
+  {
+    "code": "A23",
+    "nom": "Traversée d'une aire de danger aérien",
+    "description": "Signale la traversée d'une aire de danger aérien à proximité d'un aérodrome : des avions peuvent voler à basse altitude ou franchir la route. Le bruit soudain d'un appareil peut surprendre le conducteur.",
+    "attitude": "Rester vigilant et éviter toute manœuvre brusque au passage d'un appareil. Ne pas s'arrêter sur la chaussée et conserver une allure adaptée dans la zone."
+  },
+  {
+    "code": "A24",
+    "nom": "Vent latéral",
+    "description": "Signale une zone exposée au vent latéral, souvent sur un pont, à la sortie d'un tunnel ou dans une plaine dégagée. Les rafales peuvent déporter le véhicule, surtout les deux-roues et les véhicules hauts.",
+    "attitude": "Réduire la vitesse et tenir fermement le volant. Anticiper les rafales au débouché des zones abritées, laisser de la marge avec les deux-roues et rectifier la trajectoire avec douceur après une poussée de vent."
+  },
+  {
+    "code": "AB1",
+    "nom": "Priorité à droite",
+    "description": "Signale une intersection régie par la règle de la priorité à droite : il faut céder le passage aux véhicules débouchant de la ou des routes situées à sa droite. La croix noire symbolise le carrefour à venir.",
+    "attitude": "Ralentir à l'approche du carrefour et céder le passage aux véhicules venant de la droite. Contrôler aussi la gauche avant de s'engager et ne jamais imposer sa priorité."
+  },
+  {
+    "code": "AB2",
+    "nom": "Priorité ponctuelle",
+    "description": "Signale la prochaine intersection avec une route dont les usagers doivent céder le passage : le conducteur est prioritaire de façon ponctuelle. La branche épaisse de la flèche représente la route suivie.",
+    "attitude": "Garder une allure maîtrisée à l'approche du carrefour et surveiller les routes affluentes. Ne pas imposer sa priorité : un usager peut s'engager sans avoir observé la cession de passage."
+  },
+  {
+    "code": "AB3a",
+    "nom": "Cédez le passage à l'intersection",
+    "description": "Indique, à l'intersection même, l'obligation de céder le passage aux usagers de la ou des routes abordées. L'arrêt n'est obligatoire que lorsqu'un usager circule sur la route prioritaire.",
+    "attitude": "Ralentir et observer la route abordée avant de s'engager. Marquer l'arrêt si nécessaire pour bien voir et venir, laisser passer tout usager prioritaire et ne jamais forcer la priorité."
+  },
+  {
+    "code": "AB3b",
+    "nom": "Cédez le passage, signal avancé",
+    "description": "Annonce, à la distance indiquée par le panonceau (150 m), une intersection où il faudra céder le passage. C'est le signal avancé du panneau cédez le passage AB3a.",
+    "attitude": "Utiliser la distance annoncée pour ralentir progressivement et choisir sa place sur la chaussée. À l'intersection, appliquer la règle du cédez le passage avant de s'engager."
+  },
+  {
+    "code": "AB4",
+    "nom": "Arrêt obligatoire (STOP)",
+    "description": "Oblige à marquer un arrêt complet et absolu à l'intersection, même si aucune circulation n'est en vue. Son octogone rouge à bord blanc le rend unique et immédiatement reconnaissable.",
+    "attitude": "S'arrêter impérativement à la ligne d'arrêt, ou à défaut au niveau du panneau. Reprendre la circulation seulement après avoir vérifié la droite, la gauche puis de nouveau la droite, en cédant le passage à tous les usagers."
+  },
+  {
+    "code": "AB5",
+    "nom": "Arrêt obligatoire, signal avancé",
+    "description": "Annonce, à la distance indiquée par le panonceau (150 m), une intersection où un arrêt obligatoire sera exigé. C'est le signal avancé du panneau STOP AB4.",
+    "attitude": "Se préparer à l'arrêt complet sur la distance annoncée : ralentir, bien occuper sa voie et observer l'intersection. Au panneau STOP, marquer l'arrêt absolu avant de s'engager."
+  },
+  {
+    "code": "AB6",
+    "nom": "Route prioritaire",
+    "description": "Indique que la route sur laquelle on circule est prioritaire : aux carrefours, les usagers des routes croisées doivent céder le passage. Ce régime s'applique jusqu'à l'annonce de sa fin.",
+    "attitude": "Circuler avec confiance mais sans excès de vitesse aux carrefours. Vérifier que les usagers des routes affluentes s'arrêtent effectivement et adapter son allure en conséquence."
+  },
+  {
+    "code": "AB7",
+    "nom": "Fin de route prioritaire",
+    "description": "Signale la fin du caractère prioritaire de la route : aux prochains carrefours non réglementés, la règle de la priorité à droite redevient applicable. Le losange barré d'une traverse noire marque ce changement.",
+    "attitude": "Redoubler de vigilance aux intersections suivantes et appliquer de nouveau la priorité à droite. Adapter sa vitesse pour céder le passage aux véhicules débouchant de la droite."
+  },
+  {
+    "code": "AB25",
+    "nom": "Carrefour à sens giratoire",
+    "description": "Annonce un carrefour organisé en giratoire : la circulation y est continue dans le sens indiqué par les flèches et l'entrée est soumise à la règle du cédez le passage. Les usagers déjà engagés sur l'anneau sont prioritaires.",
+    "attitude": "Ralentir avant l'entrée et céder le passage aux véhicules circulant dans le giratoire. S'engager seulement si la place est libre, rester à faible allure sur l'anneau et signaler sa sortie avec l'indicateur de direction."
+  }
+]
