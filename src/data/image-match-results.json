@@ -1,0 +1,4737 @@
+{
+ "/images_extraites/page_3_image_1.png": {
+  "questions": [
+   15
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C13a.svg",
+    "distance": 2
+   },
+   {
+    "svg": "/panneaux/interdiction/C13c.svg",
+    "distance": 5
+   },
+   {
+    "svg": "/panneaux/interdiction/C28_ex3.svg",
+    "distance": 6
+   }
+  ]
+ },
+ "/images_extraites/page_3_image_2.png": {
+  "questions": [
+   16
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_3_image_7.png": {
+  "questions": [
+   17
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E33a_ex2.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_3_image_3.png": {
+  "questions": [
+   18
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K10.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_3_image_4.png": {
+  "questions": [
+   19
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_3_image_5.png": {
+  "questions": [
+   20
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_3_image_6.png": {
+  "questions": [
+   21
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_4_image_2.png": {
+  "questions": [
+   22
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_4_image_3.png": {
+  "questions": [
+   23
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/danger/A3.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/danger/A3b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/danger/A14.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_4_image_4.png": {
+  "questions": [
+   24
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/danger/A3.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K5D.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/danger/A3a.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_4_image_1.png": {
+  "questions": [
+   25
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_5_image_1.png": {
+  "questions": [
+   28,
+   30
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_5_image_2.png": {
+  "questions": [
+   29,
+   31
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/signaux_K/K10.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_5_image_3.png": {
+  "questions": [
+   32
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C27.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K10.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_5_image_4.png": {
+  "questions": [
+   33
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_5_image_5.png": {
+  "questions": [
+   34
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_7.png": {
+  "questions": [
+   35
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_1.png": {
+  "questions": [
+   36
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D45.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KM/KM1_cd.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_2.png": {
+  "questions": [
+   37
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/fin/CE3b.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_3.png": {
+  "questions": [
+   38
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 11
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_4.png": {
+  "questions": [
+   39
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_5.png": {
+  "questions": [
+   40
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_6_image_6.png": {
+  "questions": [
+   41
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J4-g.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J13.svg",
+    "distance": 22
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID4.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_7_image_5.png": {
+  "questions": [
+   43
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_extraites/page_7_image_1.png": {
+  "questions": [
+   44
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20a.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_7_image_2.png": {
+  "questions": [
+   45,
+   46
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 11
+   }
+  ]
+ },
+ "/images_extraites/page_7_image_3.png": {
+  "questions": [
+   47
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20a.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_7_image_4.png": {
+  "questions": [
+   48
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex3.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42ex2_dc.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42_ex1_cd.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_8_image_1.png": {
+  "questions": [
+   49
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_8_image_2.png": {
+  "questions": [
+   50
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID23.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_extraites/page_8_image_3.png": {
+  "questions": [
+   51
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_8_image_5.png": {
+  "questions": [
+   53
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR41.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_8_image_4.png": {
+  "questions": [
+   54
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a5.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID2.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_9_image_1.png": {
+  "questions": [
+   55
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_9_image_6.png": {
+  "questions": [
+   56
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C28_ex3.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B6a1.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B6a2.svg",
+    "distance": 7
+   }
+  ]
+ },
+ "/images_extraites/page_9_image_2.png": {
+  "questions": [
+   57
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_extraites/page_9_image_3.png": {
+  "questions": [
+   58
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex1.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex2.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_9_image_4.jpeg": {
+  "questions": [
+   59
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK5.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/danger/A13b.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/danger/A14.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_9_image_5.jpeg": {
+  "questions": [
+   60
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD42b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/danger/A7.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_10_image_1.png": {
+  "questions": [
+   61
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_10_image_2.png": {
+  "questions": [
+   62
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_extraites/page_10_image_4.png": {
+  "questions": [
+   63
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31E.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D79b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Obligation/B22a.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_10_image_3.png": {
+  "questions": [
+   65,
+   66
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_1.png": {
+  "questions": [
+   67
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex4.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/interdiction/C27.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_2.png": {
+  "questions": [
+   68
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C27.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex1.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex4.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_3.png": {
+  "questions": [
+   69
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 11
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_4.png": {
+  "questions": [
+   70
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_5.png": {
+  "questions": [
+   71
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex3.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20d.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42ex2_dc.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_6.png": {
+  "questions": [
+   72
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID22.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_11_image_7.png": {
+  "questions": [
+   73
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_1.png": {
+  "questions": [
+   74
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex2.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_7.png": {
+  "questions": [
+   75
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20a.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_2.png": {
+  "questions": [
+   76
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D63C.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69a.svg",
+    "distance": 22
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D52b.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_3.png": {
+  "questions": [
+   77
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_4.png": {
+  "questions": [
+   78
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20e.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21a.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_5.png": {
+  "questions": [
+   79
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID36.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_12_image_6.png": {
+  "questions": [
+   80
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID36.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID11.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a5.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_13_image_1.jpeg": {
+  "questions": [
+   81
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Signaux_G/G1B.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D52A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a20.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_16_image_1.png": {
+  "questions": [
+   103
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_16_image_2.png": {
+  "questions": [
+   104,
+   106
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_16_image_3.png": {
+  "questions": [
+   107
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J15b.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_16_image_4.png": {
+  "questions": [
+   108
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex1.svg",
+    "distance": 11
+   }
+  ]
+ },
+ "/images_extraites/page_17_image_1.png": {
+  "questions": [
+   109
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID3.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_17_image_2.png": {
+  "questions": [
+   110
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex2.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_17_image_3.png": {
+  "questions": [
+   111,
+   112
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_17_image_4.png": {
+  "questions": [
+   114
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex2.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_extraites/page_17_image_5.png": {
+  "questions": [
+   115
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_18_image_2.png": {
+  "questions": [
+   116
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43c_ex1.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/interdiction/C13a.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/interdiction/C28_ex1.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_18_image_1.png": {
+  "questions": [
+   117
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_18_image_3.jpeg": {
+  "questions": [
+   118
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C12.svg",
+    "distance": 5
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID22.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_18_image_4.png": {
+  "questions": [
+   119
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_18_image_5.png": {
+  "questions": [
+   121
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_19_image_4.jpeg": {
+  "questions": [
+   122
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK5.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/danger/A13b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/danger/A14.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_19_image_5.png": {
+  "questions": [
+   123
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID22.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_19_image_1.png": {
+  "questions": [
+   123
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20e.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID24.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/priorite/Fin_interdiction/B31.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_19_image_2.png": {
+  "questions": [
+   123
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B50c.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B50c_ancien.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B50e.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_19_image_3.png": {
+  "questions": [
+   123
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID36.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID11.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a5.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png": {
+  "questions": [
+   123
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KM/KM9_ex2_cd.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/interdiction/C50.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E39.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png": {
+  "questions": [
+   127
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b2.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b4.svg",
+    "distance": 8
+   }
+  ]
+ },
+ "/images_extraites/page_20_image_2.png": {
+  "questions": [
+   128
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_20_image_5.png": {
+  "questions": [
+   129
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex1.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex2.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dc/Dc43_ex1.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png": {
+  "questions": [
+   130
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b2.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E_46_dc.svg",
+    "distance": 8
+   }
+  ]
+ },
+ "/images_extraites/page_20_image_1.png": {
+  "questions": [
+   131
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20e.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21a.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_20_image_6.png": {
+  "questions": [
+   132
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png": {
+  "questions": [
+   135
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_21_image_1.png": {
+  "questions": [
+   136
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20e.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21a.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_21_image_4.png": {
+  "questions": [
+   137
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_21_image_5.png": {
+  "questions": [
+   138
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_21_image_6.png": {
+  "questions": [
+   139
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_22_image_1.png": {
+  "questions": [
+   140
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_22_image_2.png": {
+  "questions": [
+   141
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_22_image_6.jpeg": {
+  "questions": [
+   143
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/danger/A20.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/balises/Signaux_G/G1_bis.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/danger/A7.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_22_image_3.png": {
+  "questions": [
+   144
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_extraites/page_22_image_4.png": {
+  "questions": [
+   145
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_22_image_5.png": {
+  "questions": [
+   145
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_23_image_3.png": {
+  "questions": [
+   146
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex3.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20d.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42ex2_dc.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_23_image_4.png": {
+  "questions": [
+   147
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E52a_ex3.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K10.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_23_image_5.png": {
+  "questions": [
+   148
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K14.svg",
+    "distance": 22
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD42a_ex2.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_23_image_2.png": {
+  "questions": [
+   149
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_23_image_6.png": {
+  "questions": [
+   150
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_23_image_1.png": {
+  "questions": [
+   151
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_24_image_2.jpeg": {
+  "questions": [
+   155
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK30.svg",
+    "distance": 3
+   },
+   {
+    "svg": "/panneaux/danger/A13b.svg",
+    "distance": 4
+   },
+   {
+    "svg": "/panneaux/danger/A19.svg",
+    "distance": 4
+   }
+  ]
+ },
+ "/images_extraites/page_24_image_1.png": {
+  "questions": [
+   156
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_24_image_3.png": {
+  "questions": [
+   157
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69a.svg",
+    "distance": 22
+   },
+   {
+    "svg": "/panneaux/interdiction/C116.svg",
+    "distance": 23
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B55.svg",
+    "distance": 23
+   }
+  ]
+ },
+ "/images_extraites/page_25_image_1.jpeg": {
+  "questions": [
+   159
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/danger/A13b.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK5.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png": {
+  "questions": [
+   160
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b2.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_25_image_3.png": {
+  "questions": [
+   161
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_spe/{6372ACD6-2DA8-44A3-A7FB-F88EFBFD9A61}.png": {
+  "questions": [
+   165
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C29a.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J13.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/interdiction/C28_ex1.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_spe/{1B4B9938-3399-487A-9EF5-CE0134A6F606}.png": {
+  "questions": [
+   165
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a29.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E_46_dc.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_spe/{F9D7F8DE-1B92-4AF1-BC17-530303C297AC}.png": {
+  "questions": [
+   165
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C28_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/interdiction/C64b.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C7.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_spe/{905A45C3-1EC7-40AF-8D5B-4D280057960F}.png": {
+  "questions": [
+   165
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C24b_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/interdiction/C24c_ex1.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/interdiction/fin/CE30b.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_26_image_1.png": {
+  "questions": [
+   167
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_26_image_2.jpeg": {
+  "questions": [
+   168
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD8_ex5.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E35B.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E35B_dc.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_27_image_1.jpeg": {
+  "questions": [
+   170,
+   171
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E35B_dc.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41A.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J15b.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_27_image_2.jpeg": {
+  "questions": [
+   172
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69a.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B50a.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B50b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_28_image_1.jpeg": {
+  "questions": [
+   173,
+   174
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Signaux_G/G1_bis.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31F.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Signaux_G/G1a_bis.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_29_image_2.png": {
+  "questions": [
+   179
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_29_image_3.png": {
+  "questions": [
+   180
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID26b.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15d.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15e.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_29_image_1.png": {
+  "questions": [
+   181
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_29_image_4.jpeg": {
+  "questions": [
+   182
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/danger/A15c.svg",
+    "distance": 5
+   },
+   {
+    "svg": "/panneaux/danger/A20.svg",
+    "distance": 6
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK30.svg",
+    "distance": 6
+   }
+  ]
+ },
+ "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png": {
+  "questions": [
+   183
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E39.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E_46_dc.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C51a.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_extraites/page_30_image_1.png": {
+  "questions": [
+   190
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_30_image_2.png": {
+  "questions": [
+   190
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID10.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID20b.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_31_image_2.png": {
+  "questions": [
+   191
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_31_image_1.png": {
+  "questions": [
+   192
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 11
+   }
+  ]
+ },
+ "/images_extraites/page_31_image_3.png": {
+  "questions": [
+   193
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K10.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_31_image_4.jpeg": {
+  "questions": [
+   194
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C12.svg",
+    "distance": 1
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID1a.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_31_image_5.png": {
+  "questions": [
+   195
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_32_image_1.png": {
+  "questions": [
+   198,
+   199
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID3.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_32_image_3.png": {
+  "questions": [
+   200
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_32_image_4.png": {
+  "questions": [
+   201
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_33_image_1.jpeg": {
+  "questions": [
+   205
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C26a.svg",
+    "distance": 5
+   },
+   {
+    "svg": "/panneaux/interdiction/C13c.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/interdiction/C13d.svg",
+    "distance": 8
+   }
+  ]
+ },
+ "/images_extraites/page_35_image_1.jpeg": {
+  "questions": [
+   218
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR41.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_36_image_1.jpeg": {
+  "questions": [
+   220
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B0.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B19.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_37_image_1.jpeg": {
+  "questions": [
+   225
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD21b.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_37_image_2.jpeg": {
+  "questions": [
+   226
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41D.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR43.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J4-g.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_38_image_2.jpeg": {
+  "questions": [
+   227
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID5a.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/e31a-ex6.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43c.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_38_image_3.jpeg": {
+  "questions": [
+   228
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41D.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR43.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J4-g.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_38_image_1.jpeg": {
+  "questions": [
+   229
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41D.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR43.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J4-g.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_39_image_2.jpeg": {
+  "questions": [
+   230
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J15a.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/danger/A16.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_AK/AK32.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_39_image_1.jpeg": {
+  "questions": [
+   231
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID5a.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/e31a-ex6.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43c.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_40_image_1.jpeg": {
+  "questions": [
+   233
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41D.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41E.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_40_image_2.jpeg": {
+  "questions": [
+   234
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K8.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_41_image_2.jpeg": {
+  "questions": [
+   235
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv61_ex1.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv61_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/interdiction/fin/CE3b.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_41_image_3.jpeg": {
+  "questions": [
+   236
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K8.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_41_image_1.jpeg": {
+  "questions": [
+   237
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR41.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_42_image_1.jpeg": {
+  "questions": [
+   238
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/fin/CE15e.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/interdiction/fin/CE15f.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv61_ex1.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_42_image_2.jpeg": {
+  "questions": [
+   240
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KS1.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_43_image_2.jpeg": {
+  "questions": [
+   241
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E34B.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31C.svg",
+    "distance": 10
+   }
+  ]
+ },
+ "/images_extraites/page_43_image_1.jpeg": {
+  "questions": [
+   242
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KS1.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_44_image_2.jpeg": {
+  "questions": [
+   244
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41D.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E41-42-43-44-45.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E52b_ex1.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_44_image_1.jpeg": {
+  "questions": [
+   245
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K8.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_45_image_2.jpeg": {
+  "questions": [
+   246
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D43a_dc.svg",
+    "distance": 15
+   }
+  ]
+ },
+ "/images_extraites/page_45_image_3.jpeg": {
+  "questions": [
+   247
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv61_ex1.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_45_image_1.jpeg": {
+  "questions": [
+   248
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA31A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD21b.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_46_image_1.jpeg": {
+  "questions": [
+   249
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B0.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B19.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_46_image_2.jpeg": {
+  "questions": [
+   250
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD8_ex4.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_47_image_2.jpeg": {
+  "questions": [
+   251
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD8_ex4.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_47_image_1.jpeg": {
+  "questions": [
+   252
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B0.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B19.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_48_image_2.jpeg": {
+  "questions": [
+   253
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/fin/CE25.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41E.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_48_image_1.jpeg": {
+  "questions": [
+   254
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv61_ex1.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_49_image_2.jpeg": {
+  "questions": [
+   255
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J15a.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/interdiction/C115.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_49_image_1.jpeg": {
+  "questions": [
+   256
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/fin/CE25.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41E.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_49_image_3.jpeg": {
+  "questions": [
+   257
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41E.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B9b.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_52_image_1.png": {
+  "questions": [
+   272,
+   273
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID22.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 11
+   }
+  ]
+ },
+ "/images_extraites/page_54_image_1.jpeg": {
+  "questions": [
+   287
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dp/Dp2b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K1.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_54_image_2.jpeg": {
+  "questions": [
+   288
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K5B.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dc/Dc29_ex2_dc.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_55_image_1.jpeg": {
+  "questions": [
+   289
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD42d.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD42c.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_55_image_2.jpeg": {
+  "questions": [
+   290
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K5B.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD42d.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_56_image_2.jpeg": {
+  "questions": [
+   291
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J1_bis.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR2.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E52b_ex2.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_56_image_3.jpeg": {
+  "questions": [
+   292
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J1_bis.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR2.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E52b_ex2.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_56_image_1.jpeg": {
+  "questions": [
+   293
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dp/Dp2b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K1.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_57_image_1.jpeg": {
+  "questions": [
+   294
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K5B.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dc/Dc29_ex2_dc.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_57_image_2.jpeg": {
+  "questions": [
+   295
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31F.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dc/Dc29_ex2_dc.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22a.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_61_image_1.jpeg": {
+  "questions": [
+   319
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E54c_ex.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv44.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_61_image_2.jpeg": {
+  "questions": [
+   320
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/interdiction/C207.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_62_image_1.jpeg": {
+  "questions": [
+   321
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_62_image_2.jpeg": {
+  "questions": [
+   322
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/interdiction/C207.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_62_image_3.jpeg": {
+  "questions": [
+   323
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E31b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD42d.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41B.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_64_image_2.jpeg": {
+  "questions": [
+   333
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C60.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D47a.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/interdiction/C63.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_64_image_1.jpeg": {
+  "questions": [
+   334
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C12.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID22.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID12b.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_65_image_1.jpeg": {
+  "questions": [
+   335
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41B.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD44b_ex2.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KM/KM9_ex1_cd.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_65_image_2.jpeg": {
+  "questions": [
+   336
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E54a_ex.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J1.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J11.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_65_image_3.jpeg": {
+  "questions": [
+   337
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37a_cd.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J15a.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E35B_dc.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_66_image_1.jpeg": {
+  "questions": [
+   338
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C12.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B9h.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/priorite/Interdiction/B9i.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_66_image_2.jpeg": {
+  "questions": [
+   339
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID15a33.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43b.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KM/KM9_ex1_cd.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_1.jpeg": {
+  "questions": [
+   340
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/signaux_K/K5B.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KS1.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E52c_dc.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_2.jpeg": {
+  "questions": [
+   341
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69b.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K2_ex1.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_3.png": {
+  "questions": [
+   341
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_4.png": {
+  "questions": [
+   341
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_5.png": {
+  "questions": [
+   341
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_6.png": {
+  "questions": [
+   341
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_67_image_7.png": {
+  "questions": [
+   341
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_12.jpeg": {
+  "questions": [
+   342
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C20c.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41C.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_13.png": {
+  "questions": [
+   342,
+   344
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_14.png": {
+  "questions": [
+   342,
+   343
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_2.png": {
+  "questions": [
+   342,
+   343,
+   344
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_19.png": {
+  "questions": [
+   342,
+   343,
+   344
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E34A.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_21.png": {
+  "questions": [
+   342,
+   344
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_16.jpeg": {
+  "questions": [
+   343
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C20c.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41C.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D52C.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_17.png": {
+  "questions": [
+   343,
+   344
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_18.png": {
+  "questions": [
+   343
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_68_image_20.jpeg": {
+  "questions": [
+   344
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41C.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69b.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_11.jpeg": {
+  "questions": [
+   345
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69b.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42_ex1_cd.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_12.png": {
+  "questions": [
+   345,
+   346
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_13.png": {
+  "questions": [
+   345,
+   346
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_5.png": {
+  "questions": [
+   345
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 8
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E34A.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_6.png": {
+  "questions": [
+   345
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png": {
+  "questions": [
+   345
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E37a.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K1.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_14.jpeg": {
+  "questions": [
+   346
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD69b.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42_ex1_cd.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_15.png": {
+  "questions": [
+   346
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41F.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43c_ex1.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_16.png": {
+  "questions": [
+   346
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_1.png": {
+  "questions": [
+   346
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_69_image_17.jpeg": {
+  "questions": [
+   347
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/interdiction/C20c.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41C.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_18.png": {
+  "questions": [
+   347
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_1.png": {
+  "questions": [
+   347
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_20.png": {
+  "questions": [
+   347
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41F.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43c_ex1.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_3.png": {
+  "questions": [
+   347,
+   348
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_21.png": {
+  "questions": [
+   347,
+   348
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D69b_ex1.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR11v.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_22.jpeg": {
+  "questions": [
+   348
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42_ex1_cd.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR42ex2_dc.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA52a.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_4.png": {
+  "questions": [
+   348
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C14_ex3.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/interdiction/C14_ex2.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex1.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_9.png": {
+  "questions": [
+   348
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/balises/Balises_J/J14a.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D31B_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/balises/Balises_J/J14b.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_19.png": {
+  "questions": [
+   348
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 15
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_70_image_23.jpeg": {
+  "questions": [
+   349
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43a_ex1.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43d.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D32A_dc.svg",
+    "distance": 17
+   }
+  ]
+ },
+ "/images_extraites/page_71_image_1.jpeg": {
+  "questions": [
+   350
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C29b.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C29c.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/interdiction/C24a_ex2.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_71_image_2.jpeg": {
+  "questions": [
+   351
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43a_ex2.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22a.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22a_1.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_71_image_3.jpeg": {
+  "questions": [
+   352
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_dc.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_spe/image.png": {
+  "questions": [
+   353,
+   354
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E51.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/interdiction/C24a_ex3.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/interdiction/C28_ex2.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png": {
+  "questions": [
+   355
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C28_ex2.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID28.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/interdiction/C24a_ex3.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png": {
+  "questions": [
+   356
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43a_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22a.svg",
+    "distance": 22
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22a_1.svg",
+    "distance": 22
+   }
+  ]
+ },
+ "/images_extraites/page_74_image_1.jpeg": {
+  "questions": [
+   357
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C9.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D41B.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/balises/Signaux_G/G1A.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_74_image_2.jpeg": {
+  "questions": [
+   358
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR2.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/interdiction/C60.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/obligation/Signaux_D/D47a.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_83_image_4.png": {
+  "questions": [
+   413
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 11
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex2.svg",
+    "distance": 13
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b.svg",
+    "distance": 13
+   }
+  ]
+ },
+ "/images_extraites/page_83_image_3.png": {
+  "questions": [
+   414
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID3.svg",
+    "distance": 20
+   }
+  ]
+ },
+ "/images_extraites/page_83_image_1.png": {
+  "questions": [
+   416
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K15_ex2.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_83_image_2.png": {
+  "questions": [
+   427
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_87_image_3.png": {
+  "questions": [
+   452
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_87_image_1.png": {
+  "questions": [
+   454
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex2.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 9
+   }
+  ]
+ },
+ "/images_extraites/page_87_image_2.png": {
+  "questions": [
+   455
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b3_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b5_ancien.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_extraites/page_87_image_4.png": {
+  "questions": [
+   456
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Dv/Dv43c_ex1.svg",
+    "distance": 20
+   },
+   {
+    "svg": "/panneaux/interdiction/C13a.svg",
+    "distance": 21
+   },
+   {
+    "svg": "/panneaux/interdiction/C28_ex1.svg",
+    "distance": 21
+   }
+  ]
+ },
+ "/images_extraites/page_88_image_1.png": {
+  "questions": [
+   457
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/obligation/Signaux_Da/DA41A.svg",
+    "distance": 18
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 19
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD43a.svg",
+    "distance": 19
+   }
+  ]
+ },
+ "/images_extraites/page_89_image_1.jpeg": {
+  "questions": [
+   468
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/interdiction/C12.svg",
+    "distance": 5
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KX/KX50.svg",
+    "distance": 9
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID22.svg",
+    "distance": 12
+   }
+  ]
+ },
+ "/images_extraites/page_113_image_1.jpeg": {
+  "questions": [
+   626
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KD/KD22b.svg",
+    "distance": 17
+   },
+   {
+    "svg": "/panneaux/interdiction/C63.svg",
+    "distance": 18
+   }
+  ]
+ },
+ "/images_extraites/page_117_image_1.png": {
+  "questions": [
+   682
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex2.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_118_image_1.png": {
+  "questions": [
+   687
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID17.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID21b.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID34b_ex2.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_135_image_1.jpeg": {
+  "questions": [
+   912
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/indication/Signaux_E/E34A.svg",
+    "distance": 12
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KC/KC1_ex2.svg",
+    "distance": 14
+   },
+   {
+    "svg": "/panneaux/divers/Signaux_KR/KR44.svg",
+    "distance": 14
+   }
+  ]
+ },
+ "/images_extraites/page_136_image_1.jpeg": {
+  "questions": [
+   919
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/ideogrammes-svg/ID16a.svg",
+    "distance": 10
+   },
+   {
+    "svg": "/panneaux/divers/signaux_K/K14.svg",
+    "distance": 16
+   },
+   {
+    "svg": "/panneaux/interdiction/C207.svg",
+    "distance": 16
+   }
+  ]
+ },
+ "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png": {
+  "questions": [
+   924
+  ],
+  "candidats": [
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b1.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/priorite/Prescription_zonale/B6b2.svg",
+    "distance": 7
+   },
+   {
+    "svg": "/panneaux/indication/Signaux_E/E_46_dc.svg",
+    "distance": 9
+   }
+  ]
+ }
+}

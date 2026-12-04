@@ -1,13 +1,17 @@
 # HANDOFF — PermiX (mon-permis-bj)
 
-> Dernière mise à jour : 2026-12-02 (redesign « manuel à feuilles » + catégories poussés)
+> Dernière mise à jour : 2026-12-04 (chantier 1 : mode Apprentissage — en attente de validation utilisateur)
 
 ## Objectif courant
-Redesign et catégories **poussés** (`09fd516..a106d3d`) : monde « manuel à
-feuilles » neutre (intercalaires par catégorie thématique, tampons, thèmes
-clair+sombre), lecture auto de l'audio avec interrupteur global, sommaire en
-table des matières filtrable. **Reste en option : DESIGN.md** (documentation
-du système visuel impeccable) et la vérification en production Vercel.
+**Chantier 1 fait localement** (`f44e2b4..f626ab1`, NON poussé) : mode
+/apprentissage — 642 panneaux SVG (catalogue du zip client, 16 familles → 9
+familles affichées), 181 fiches curatées (nom/description/attitude, vérifiées
+visuellement + arrêté du 24-11-1967), familles réétiquetées d'après la
+convention IISR réelle. **À faire : validation utilisateur (localhost:3000),
+puis chantier 2** : matching perceptuel des images PNG des questions ↔ 642 SVG
+et remplacement (fiabilité 100 % exigée, revue par l'utilisateur). Audio TTS
+des fiches = extension future. À noter : dossier jetable `C:\temp-permix-svgpng`
+(scripts d'agent) à supprimer à la main.
 
 ## État actuel
 - **Plans 01 à 04 implémentés** (commits `a4be3f0` → `df8cf29`) : mode hors ligne corrigé, dépendances montées, 44 tests, lint propre, build bloquant sur question cassée, examens avec chrono réglable (15/30/60 s ou sans chrono), recherche dans le sommaire.
