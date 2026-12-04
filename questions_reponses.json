@@ -792,10 +792,7 @@
     "answer": [
       "b"
     ],
-    "page": 5,
-    "contextImages": [
-      "/images_extraites/page_5_image_1.png"
-    ]
+    "page": 5
   },
   {
     "id": 29,
@@ -820,10 +817,7 @@
     "answer": [
       "c"
     ],
-    "page": 5,
-    "contextImages": [
-      "/images_extraites/page_5_image_2.png"
-    ]
+    "page": 5
   },
   {
     "id": 30,

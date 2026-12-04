@@ -1,0 +1,1169 @@
+[
+ {
+  "id": 23,
+  "texte": "Que m’indique le panneau A1d1 ?",
+  "choix": [
+   "Succession de virage dont le 1er est à droite à 5 km",
+   "Succession de virage sur 5 km dont le 1er est à gauche",
+   "Succession de virage sur 5 km dont le 1er est à droite"
+  ],
+  "images": [
+   "/images_extraites/page_4_image_3.png"
+  ]
+ },
+ {
+  "id": 24,
+  "texte": "Que signifie le panneau A3a1 ?",
+  "choix": [
+   "Chaussée rétrécie par la gauche à 200m",
+   "Chaussée rétrécie par la droite sur 200m",
+   "Chaussée rétrécie par la gauche sur 200m",
+   "Chaussée rétrécie par la droite à 200m"
+  ],
+  "images": [
+   "/images_extraites/page_4_image_4.png"
+  ]
+ },
+ {
+  "id": 30,
+  "texte": "Quel danger signale le panneau A21b ?",
+  "choix": [
+   "Voie réservée aux cyclistes",
+   "Voie interdite aux cyclistes",
+   "Débouché de cyclistes venant de gauche seulement",
+   "Débouché de cyclistes venant de gauche ou de droite"
+  ],
+  "images": [
+   "/images_extraites/page_5_image_1.png"
+  ]
+ },
+ {
+  "id": 56,
+  "texte": "Que signifie le panneau B27",
+  "choix": [
+   "Arrêt d'autobus",
+   "Parking réservé aux autobus",
+   "Voie réservée aux véhicules de transport en commun de personnes",
+   "Arrêt obligatoire aux autobus"
+  ],
+  "images": [
+   "/images_extraites/page_9_image_6.png"
+  ]
+ },
+ {
+  "id": 59,
+  "texte": "Que signifie le panneau B14(3) ?",
+  "choix": [
+   "Vitesse limitée à 60km/h pour les deux roues",
+   "Vitesse limitée à 60km/h pour les cyclomoteurs",
+   "Vitesse limitée à 60km/h pour les motocyclettes",
+   "Vitesse limitée à 60km/h pour les cyclomoteurs et les motocyclettes"
+  ],
+  "images": [
+   "/images_extraites/page_9_image_4.jpeg"
+  ]
+ },
+ {
+  "id": 60,
+  "texte": "Le panneau B29(2) :",
+  "choix": [
+   "Ne concerne pas les motocyclettes roulant à moins de 60km/h",
+   "Concerne tout véhicule à moteur roulant à moins de 60km/h",
+   "Concerne seulement les véhicules automobiles roulant à moins de 60km/h"
+  ],
+  "images": [
+   "/images_extraites/page_9_image_5.jpeg"
+  ]
+ },
+ {
+  "id": 63,
+  "texte": "Le panneau B14(4) concerne",
+  "choix": [
+   "Les véhicules de transport en commun de personnes",
+   "Les véhicules de transport de marchandises",
+   "Tout véhicule de transport",
+   "Tout véhicule de tourisme"
+  ],
+  "images": [
+   "/images_extraites/page_10_image_4.png"
+  ]
+ },
+ {
+  "id": 122,
+  "texte": "En voiture à la vue du panneau B14 (3) hors agglomération :",
+  "choix": [
+   "Je peux rouler à plus de 60km/h",
+   "Je peux rouler à moins de 60km/h",
+   "Je peux rouler à 60km/h strictement",
+   "Je ne suis pas concerné par cette signalisation"
+  ],
+  "images": [
+   "/images_extraites/page_19_image_4.jpeg"
+  ]
+ },
+ {
+  "id": 123,
+  "texte": "Quels sont les panneaux qui mettent fin à ce panneau (B3) ?",
+  "choix": [],
+  "images": [
+   "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png"
+  ]
+ },
+ {
+  "id": 127,
+  "texte": "A la vue du panneau A18-1 :",
+  "choix": [
+   "La circulation est alternée à 150m",
+   "La circulation est alternée sur 150m",
+   "Circulation à double sens à 150m"
+  ],
+  "images": [
+   "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png"
+  ]
+ },
+ {
+  "id": 129,
+  "texte": "Les balises (J3) à anneau rouge :",
+  "choix": [
+   "Indiquent le régime de priorité à appliquer",
+   "Précisent la position d’une intersection",
+   "Délimitent la chaussée"
+  ],
+  "images": [
+   "/images_extraites/page_20_image_5.png"
+  ]
+ },
+ {
+  "id": 130,
+  "texte": "Cette signalisation indique :",
+  "choix": [
+   "une entrée d'agglomération",
+   "une fin d'interdiction de klaxonner",
+   "une limitation de vitesse",
+   "une interdiction de klaxonner"
+  ],
+  "images": [
+   "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png"
+  ]
+ },
+ {
+  "id": 135,
+  "texte": "A la vue du panneau A7-1 je dois rencontrer un passage à niveau équipé de :",
+  "choix": [
+   "deux barrières à fonctionnement manuel",
+   "deux demi – barrière à fonctionnement automatique",
+   "deux demi – barrière à fonctionnement automatique avec feux clignotant"
+  ],
+  "images": [
+   "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png"
+  ]
+ },
+ {
+  "id": 160,
+  "texte": "Ce panneau indique :",
+  "choix": [
+   "que le premier virage est à 150m",
+   "plusieurs virages à 500m",
+   "plusieurs virages sur 500m",
+   "Un ralentissement"
+  ],
+  "images": [
+   "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png"
+  ]
+ },
+ {
+  "id": 168,
+  "texte": "A cette image Im1 P64, sur la ligne brisée à bord de ce véhicule, je peux :",
+  "choix": [
+   "m’arrêter",
+   "stationner",
+   "circuler"
+  ],
+  "images": [
+   "/images_extraites/page_26_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 170,
+  "texte": "Sur cette image Im2 P64, la ligne jaune discontinue en bordure du trottoir :",
+  "choix": [
+   "Interdit l’arrêt",
+   "Autorise l’arrêt",
+   "Interdit le stationnement",
+   "Autorise le stationnement"
+  ],
+  "images": [
+   "/images_extraites/page_27_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 171,
+  "texte": "Sur cette image Im2 P64 à bord de ce véhicule, je peux",
+  "choix": [
+   "m’arrêter",
+   "stationner",
+   "circuler"
+  ],
+  "images": [
+   "/images_extraites/page_27_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 172,
+  "texte": "Sur cette image Im3 P64 à bord de ce véhicule je peux :",
+  "choix": [
+   "avancer à la limite de la ligne transversale",
+   "avancer à la limite de la chaussée",
+   "Franchir la ligne transversale"
+  ],
+  "images": [
+   "/images_extraites/page_27_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 173,
+  "texte": "Sur cette image Im4 P64 à bord de ce véhicule je peux:",
+  "choix": [
+   "m’arrêter à la limite de la ligne transversale",
+   "franchir la ligne transversale avant de céder le passage",
+   "franchir la ligne transversale en l’absence de tout véhicule"
+  ],
+  "images": [
+   "/images_extraites/page_28_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 174,
+  "texte": "Sur cette image Im4 P64 à bord de ce véhicule, je peux :",
+  "choix": [
+   "m’arrêter immédiatement",
+   "avancer à la limite de la ligne transversale",
+   "avancer à la limite de la chaussée abordée",
+   "Franchir la ligne transversale"
+  ],
+  "images": [
+   "/images_extraites/page_28_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 183,
+  "texte": "La limitation de vitesse :",
+  "choix": [
+   "commence au panneau",
+   "commence à 300 mètres",
+   "s'étend sur 300 mètres"
+  ],
+  "images": [
+   "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png"
+  ]
+ },
+ {
+  "id": 218,
+  "texte": "A cette intersection I17, quel doit être l’ordre de passage des véhicules ?",
+  "choix": [
+   "Jaune – vert – bleu",
+   "Bleu – vert – jaune",
+   "Rien de tout ce qui précède"
+  ],
+  "images": [
+   "/images_extraites/page_35_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 220,
+  "texte": "A cette intersection I14, quel doit être l’ordre de passage des véhicules?",
+  "choix": [
+   "1. le véhicule bleu démarre, fait ¼ de tour et s’arrête 2. le véhicule rouge passe ensuite 3. le véhicule jaune passe 4. le véhicule bleu après",
+   "1. le véhicule bleu démarre, fait ¼ de tour et s’arrête 2. le véhicule jaune passe, 3. le véhicule rouge passe ensuite 4. le véhicule bleu passe après"
+  ],
+  "images": [
+   "/images_extraites/page_36_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 225,
+  "texte": "Quel doit être l’ordre de passage des véhicules à cette intersection I3 ?",
+  "choix": [
+   "Le véhicule rouge, le véhicule jaune et le véhicule bleu",
+   "Le véhicule bleu, le véhicule jaune et le véhicule rouge",
+   "Les véhicules jaune, rouge et bleu"
+  ],
+  "images": [
+   "/images_extraites/page_37_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 226,
+  "texte": "A cette intersection I7 :",
+  "choix": [
+   "Il faut appliquer la règle de la priorité à droite",
+   "Il faut appliquer la règle de courtoisie",
+   "La voiture jaune doit céder le passage à la rouge",
+   "La voiture rouge doit céder le passage à la jaune"
+  ],
+  "images": [
+   "/images_extraites/page_37_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 227,
+  "texte": "A l’intersection I9 :",
+  "choix": [
+   "Le véhicule jaune peut tourner immédiatement à droite",
+   "Le véhicule jaune peut tourner immédiatement à gauche",
+   "Le véhicule jaune peut aller immédiatement tout droit"
+  ],
+  "images": [
+   "/images_extraites/page_38_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 228,
+  "texte": "A cette intersection I7, en agglomération, le véhicule rouge est sur la chaussée revêtue et le véhicule jaune est sur la chaussée en terre, quelle est la règle de priorité à observer ?",
+  "choix": [
+   "La règle de courtoisie",
+   "La règle de la priorité à droite",
+   "La règle de la perte de priorité",
+   "La règle de la priorité de passage"
+  ],
+  "images": [
+   "/images_extraites/page_38_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 229,
+  "texte": "A cette intersection I7, hors agglomération, le véhicule rouge est sur la chaussée revêtue et le véhicule jaune est sur la chaussée en terre, quelle est la règle de priorité à appliquer ?",
+  "choix": [
+   "La priorité de passage par le véhicule rouge",
+   "La perte de priorité par le véhicule jaune",
+   "La priorité à droite par les deux véhicules",
+   "La règle de courtoisie par les deux véhicules"
+  ],
+  "images": [
+   "/images_extraites/page_38_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 230,
+  "texte": "A cette intersection I8, quel doit être l’ordre de passage des véhicules ?",
+  "choix": [
+   "1. les véhicules, jaune, bleu et la moto passent simultanément 2. le véhicule rouge passe après",
+   "1. les véhicules jaune et bleu passent 2. le véhicule rouge passe 3. la moto passe après"
+  ],
+  "images": [
+   "/images_extraites/page_39_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 231,
+  "texte": "A cette intersection I9, qui passera définitivement le premier ?",
+  "choix": [
+   "la moto",
+   "le véhicule rouge",
+   "le véhicule vert",
+   "le véhicule jaune"
+  ],
+  "images": [
+   "/images_extraites/page_39_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 233,
+  "texte": "A cette intersection I10, quel doit être l'ordre de passage des véhicules ?",
+  "choix": [
+   "1. la moto, 2. le véhicule jaune ensuite, 3. le véhicule bleu après",
+   "1. le véhicule jaune, 2. le véhicule bleu ensuite, 3. la moto après"
+  ],
+  "images": [
+   "/images_extraites/page_40_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 234,
+  "texte": "A cette intersection I12, quel doit être l'ordre de passage des véhicules ?",
+  "choix": [
+   "le véhicule bleu, le véhicule rouge et le véhicule vert",
+   "le véhicule vert démarre, fait ¼ de tour et s'arrête, le véhicule bleu tourne, le véhicule rouge passe et le vert continue",
+   "le véhicule rouge avance en suivant le véhicule bleu qui tourne puis le véhicule vert tourne après"
+  ],
+  "images": [
+   "/images_extraites/page_40_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 235,
+  "texte": "A cette intersection I18, quel doit être l’ordre de passage des véhicules?",
+  "choix": [
+   "- le véhicule orange marque un arrêt - les véhicules jaune, rouge et vert passent simultanément - le véhicule orange laisse passer les piétons et passera au feu vert.",
+   "– les véhicules jaune, rouge et vert passent simultanément - le véhicule orange qui a vu la flèche verte tourne à droite",
+   "- véhicule orange tourne immédiatement - les véhicules jaune, rouge et vert passent simultanément"
+  ],
+  "images": [
+   "/images_extraites/page_41_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 236,
+  "texte": "Avant cette intersection I6, quel panneau ont rencontré les véhicules jaune et rouge ?",
+  "choix": [
+   "panneau indiquant l’intersection d’une route à grande circulation",
+   "panneau indiquant le caractère prioritaire de la route"
+  ],
+  "images": [
+   "/images_extraites/page_41_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 237,
+  "texte": "A cette intersection I17, quel sera l'ordre de passage ?",
+  "choix": [
+   "le véhicule jaune, le véhicule vert et le véhicule bleu",
+   "le véhicule bleu, le véhicule vert et le véhicule jaune",
+   "le véhicule bleu passe derrière le véhicule jaune et le véhicule vert après"
+  ],
+  "images": [
+   "/images_extraites/page_41_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 238,
+  "texte": "A cette intersection I22, quel sera l'ordre de passage ?",
+  "choix": [
+   "Les véhicules jaune et bleu passent simultanément le véhicule rouge laisse passer les piétons et tourne à droite",
+   "Le véhicule rouge tourne immédiatement à droite et les véhicules jaune et bleu passent après",
+   "Pendant que les véhicules jaune et bleu passent simultanément, le véhicule rouge tourne à droite"
+  ],
+  "images": [
+   "/images_extraites/page_42_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 240,
+  "texte": "Sur cette image PN1, le véhicule bleu doit :",
+  "choix": [
+   "S’arrêter devant la demi-barrière et attendre le passage du train",
+   "Attendre que la demi-barrière s’élève et que le feu rouge s’éteigne avant de démarrer",
+   "Pouvoir se faufiler entre les demi-barrières pour partir après le passage du train"
+  ],
+  "images": [
+   "/images_extraites/page_42_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 241,
+  "texte": "Sur cette image PN3, les véhicules rouge et bleu doivent :",
+  "choix": [
+   "Passer",
+   "Attendre devant le premier panneau de signalisation et passer après l’avion",
+   "Attendre devant le deuxième panneau d e signalisation et ne passer qu’après l’extinction du feu"
+  ],
+  "images": [
+   "/images_extraites/page_43_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 242,
+  "texte": "Sur cette image PN1, le véhicule jaune se situe à :",
+  "choix": [
+   "150m environ du passage à niveau",
+   "100m environ du passage à niveau",
+   "50m environ du passage à niveau"
+  ],
+  "images": [
+   "/images_extraites/page_43_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 244,
+  "texte": "A cette intersection I11, quel sera l'ordre de passage ?",
+  "choix": [
+   "1- la moto, 2-le véhicule jaune ensuite, 3-le véhicule rouge après",
+   "1- le véhicule jaune, 2-le véhicule rouge ensuite, 3-la moto après"
+  ],
+  "images": [
+   "/images_extraites/page_44_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 245,
+  "texte": "A cette intersection I12, quel est le véhicule qui passera définitivement le premier ?",
+  "choix": [
+   "le véhicule rouge",
+   "le véhicule bleu",
+   "le véhicule vert"
+  ],
+  "images": [
+   "/images_extraites/page_44_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 246,
+  "texte": "A cette intersection I24, quel sera l’ordre de passage ?",
+  "choix": [
+   "1- le véhicule bleu 2- le véhicule rouge ensuite 3- le véhicule vert après",
+   "1- le véhicule vert 2- le véhicule bleu ensuite 3- le véhicule rouge après"
+  ],
+  "images": [
+   "/images_extraites/page_45_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 247,
+  "texte": "A cette intersection I26, quel est le véhicule qui passera le premier ?",
+  "choix": [
+   "Le véhicule vert",
+   "Le véhicule Jaune",
+   "Le véhicule Rouge",
+   "Le véhicule bleu"
+  ],
+  "images": [
+   "/images_extraites/page_45_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 248,
+  "texte": "Quel panneau verra le véhicule jaune à cette intersection I3 ?",
+  "choix": [
+   "Panneau d'intersection de deux routes de même nature",
+   "Panneau indiquant le caractère prioritaire d'une route",
+   "Aucun panneau"
+  ],
+  "images": [
+   "/images_extraites/page_45_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 249,
+  "texte": "A cette intersection I14, quel est le véhicule qui passera définitivement le premier ?",
+  "choix": [
+   "Le véhicule bleu",
+   "Le véhicule Rouge",
+   "Le véhicule jaune"
+  ],
+  "images": [
+   "/images_extraites/page_46_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 250,
+  "texte": "A cette intersection I1, quel est l’ordre de passage ?",
+  "choix": [
+   "1- Le véhicule jaune 2- Le véhicule rouge 3- Le véhicule vert",
+   "1- Le véhicule rouge 2- Les véhicules jaune et vert ensuite"
+  ],
+  "images": [
+   "/images_extraites/page_46_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 251,
+  "texte": "A cette intersection I5, quel sera l'ordre de passage ?",
+  "choix": [
+   "1-le véhicule vert marque un arrêt, 2-les véhicules rouge et jaune passent ensuite, 3-enfin le véhicule vert passe",
+   "1- le véhicule rouge passe, 2-le véhicule vert passe, 3-le véhicule jaune passe après"
+  ],
+  "images": [
+   "/images_extraites/page_47_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 252,
+  "texte": "A cette intersection I14, quel sera l’ordre de passage ?",
+  "choix": [
+   "1- le véhicule bleu passe 2- le véhicule jaune passe ensuite 3- Enfin le véhicule rouge passe",
+   "1-le véhicule bleu démarre, fait un quart de tour et s’arrête 2- le véhicule rouge passe 3- le véhicule bleu passe ensuite 4- enfin le véhicule jaune passe",
+   "1- le véhicule bleu démarre fait un quart de tour et s’arrête 2- le véhicule jaune passe 3- le véhicule rouge passe ensuite 4 – enfin le véhicule bleu passe"
+  ],
+  "images": [
+   "/images_extraites/page_47_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 253,
+  "texte": "A cette intersection I23, quel sera l'ordre de passage ?",
+  "choix": [
+   "1- les véhicules vert et rouge passent, 2-les véhicules jaune et bleu passent après",
+   "1- les véhicules jaune et bleu s'arrêtent, 2-les véhicules vert et rouge passent, 3-le véhicule bleu tourne",
+   "1- le véhicule bleu tourne, 2-les véhicules vert et rouge passent, 3-le véhicule jaune passe au feu vert"
+  ],
+  "images": [
+   "/images_extraites/page_48_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 254,
+  "texte": "A cette intersection I 26, quel sera l’ordre de passage ?",
+  "choix": [
+   "1- les véhicules jaune et vert passent 2- le véhicule bleu et le véhicule rouge marque un arrêt",
+   "1- les véhicules jaune, bleu et vert marquent un arrêt 2- le véhicule rouge passe 3- les véhicules qui auront le feu vert passeront après le véhicule rouge"
+  ],
+  "images": [
+   "/images_extraites/page_48_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 255,
+  "texte": "Quel panneau le conducteur du véhicule vert peut rencontrer à cette intersection I15 ?",
+  "choix": [
+   "Panneau d’intersection de deux routes de même nature",
+   "Panneau d’intersection d’une route à grande circulation et d’une route secondaire",
+   "Panneau indiquant le caractère prioritaire d’une route",
+   "Panneau indiquant la fin du caractère prioritaire d’une route"
+  ],
+  "images": [
+   "/images_extraites/page_49_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 256,
+  "texte": "A cette intersection I23, quel est le véhicule qui passera le dernier ?",
+  "choix": [
+   "Le véhicule jaune",
+   "Le véhicule Bleu",
+   "Les véhicules Jaune et bleu"
+  ],
+  "images": [
+   "/images_extraites/page_49_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 257,
+  "texte": "A cette intersection I20, quel est le véhicule qui peut passer immédiatement ?",
+  "choix": [
+   "Le véhicule jaune",
+   "Le véhicule vert qui a sa droite libre",
+   "Aucun véhicule",
+   "Les véhicules vert et jaune"
+  ],
+  "images": [
+   "/images_extraites/page_49_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 287,
+  "texte": "Sur cette image D9",
+  "choix": [
+   "Le véhicule bleu est en infraction",
+   "Le véhicule bleu effectue une bonne manœuvre",
+   "Le véhicule bleu n’est pas en infraction",
+   "Le véhicule bleu effectue une mauvaise manœuvre"
+  ],
+  "images": [
+   "/images_extraites/page_54_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 288,
+  "texte": "Sur cette chaussée D10 à trois voies et à double sens de circulation :",
+  "choix": [
+   "Le véhicule jaune est en infraction",
+   "Le véhicule jaune n’est pas en infraction",
+   "Le véhicule jaune effectue une bonne manoeuvre",
+   "Le véhicule jaune effectue une mauvaise manoeuvre"
+  ],
+  "images": [
+   "/images_extraites/page_54_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 289,
+  "texte": "Sur cette image D11",
+  "choix": [
+   "Le véhicule jaune effectue une bonne manoeuvre",
+   "Le véhicule jaune n'est pas en infraction",
+   "Le véhicule jaune effectue une mauvaise manoeuvre",
+   "Le véhicule jaune est en infraction"
+  ],
+  "images": [
+   "/images_extraites/page_55_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 290,
+  "texte": "Sur cette image D12",
+  "choix": [
+   "Le véhicule vert est en infraction",
+   "Le véhicule vert effectue une bonne manœuvre",
+   "Le véhicule vert n’est pas en infraction",
+   "Le véhicule vert effectue une mauvaise manœuvre"
+  ],
+  "images": [
+   "/images_extraites/page_55_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 291,
+  "texte": "Sur cette chaussée D13 à quatre voies et à double sens de circulation,",
+  "choix": [
+   "Le véhicule vert n'est pas en infraction",
+   "Le véhicule vert effectue une bonne manoeuvre",
+   "Le véhicule vert effectue une mauvaise manoeuvre",
+   "Le véhicule vert est en infraction"
+  ],
+  "images": [
+   "/images_extraites/page_56_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 292,
+  "texte": "Sur cette chaussée D13 à quatre voies et à sens unique :",
+  "choix": [
+   "Le véhicule vert n’est pas en infraction",
+   "Le véhicule vert effectue une bonne manœuvre",
+   "Le véhicule vert effectue une mauvaise manœuvre",
+   "Le véhicule vert est en infraction"
+  ],
+  "images": [
+   "/images_extraites/page_56_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 293,
+  "texte": "Sur cette image D9 :",
+  "choix": [
+   "Le véhicule bleu est en infraction",
+   "Le véhicule bleu n’est pas en infraction",
+   "Le véhicule bleu effectue une mauvaise manoeuvre",
+   "Le véhicule bleu effectue une bonne manoeuvre"
+  ],
+  "images": [
+   "/images_extraites/page_56_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 294,
+  "texte": "Sur cette chaussée D10 à trois voies et à sens unique de circulation",
+  "choix": [
+   "Le véhicule jaune est en infraction",
+   "Le véhicule jaune effectue une bonne manœuvre",
+   "Le véhicule jaune effectue une mauvaise manœuvre",
+   "Le véhicule jaune n’est pas en infraction"
+  ],
+  "images": [
+   "/images_extraites/page_57_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 295,
+  "texte": "Sur cette image D4",
+  "choix": [
+   "Le véhicule bleu est en infraction",
+   "Le véhicule bleu n’est pas en infraction",
+   "Le véhicule bleu effectue une bonne manœuvre",
+   "Le véhicule bleu effectue une mauvaise manœuvre"
+  ],
+  "images": [
+   "/images_extraites/page_57_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 319,
+  "texte": "A cette intersection Im4 ; P55, l’usager se trouvant dans la voie du milieu peut :",
+  "choix": [
+   "tourner à droite",
+   "tourner à gauche",
+   "continuer tout droit"
+  ],
+  "images": [
+   "/images_extraites/page_61_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 320,
+  "texte": "A cette intersection (Im5 ; P55) le véhicule bleu passe :",
+  "choix": [
+   "avant le véhicule blanc",
+   "après le véhicule blanc",
+   "le dernier"
+  ],
+  "images": [
+   "/images_extraites/page_61_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 321,
+  "texte": "A cette intersection (Im6 ; P65) quel est le véhicule qui passe le premier ?",
+  "choix": [
+   "le rouge",
+   "le jaune",
+   "le bleu"
+  ],
+  "images": [
+   "/images_extraites/page_62_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 322,
+  "texte": "A cette intersection Im7 ; P65, quel est le véhicule qui peut passer immédiatement ?",
+  "choix": [
+   "le bleu",
+   "le jaune",
+   "le vert"
+  ],
+  "images": [
+   "/images_extraites/page_62_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 323,
+  "texte": "A cette intersection Im8 P55 le véhicule vert peut :",
+  "choix": [
+   "tourner immédiatement à droit",
+   "continuer tout droit",
+   "ne peut tourner immédiatement à droite"
+  ],
+  "images": [
+   "/images_extraites/page_62_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 333,
+  "texte": "Sur cette image Im 3 quel est l'ordre de passage des voitures",
+  "choix": [
+   "rouge d'abord, bleue ensuite et enfin vert",
+   "bleue d'abord puis vert et rouge simultanément, vert d'abord, bleue ensuite et rouge en fin"
+  ],
+  "images": [
+   "/images_extraites/page_64_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 334,
+  "texte": "Donnez la règle à appliquer et l’ordre de passage des véhicules :",
+  "choix": [
+   "perte de priorité",
+   "priorité de passage",
+   "priorité à droite",
+   "rouge, bleu, jaune",
+   "bleu, jaune, rouge"
+  ],
+  "images": [
+   "/images_extraites/page_64_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 335,
+  "texte": "Sur cette image Im2 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   "priorité à droite",
+   "perte de priorité",
+   "priorité de passage",
+   "jaune et bleu simultanément puis rouge",
+   "rouge, jaune, bleu"
+  ],
+  "images": [
+   "/images_extraites/page_65_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 336,
+  "texte": "Sur cette image Im3 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   "priorité à droite",
+   "priorité de passage",
+   "perte de priorité",
+   "jaune, bleu, rouge",
+   "bleu, rouge, jaune"
+  ],
+  "images": [
+   "/images_extraites/page_65_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 337,
+  "texte": "Sur cette image Im4 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   "perte de priorité",
+   "priorité de passage",
+   "courtoisie",
+   "jaune et rouge simultanément puis bleu et blanc après",
+   "Bleu et blanc simultanément puis rouge et jaune après"
+  ],
+  "images": [
+   "/images_extraites/page_65_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 338,
+  "texte": "Sur cette image Im5 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   "perte de priorité",
+   "priorité à droite",
+   "priorité de passage",
+   "bleue, rouge, jaune",
+   "bleu et jaune simultanément puis rouge après"
+  ],
+  "images": [
+   "/images_extraites/page_66_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 339,
+  "texte": "Sur cette image Im6 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   "priorité à droite",
+   "priorité de passage",
+   "perte de priorité",
+   "rouge d’abord, puis bleu et jaune après",
+   "bleu, rouge et jaune"
+  ],
+  "images": [
+   "/images_extraites/page_66_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 340,
+  "texte": "Sur cette image Im7 P47, donnez les règles à appliquer et l’ordre de passage des véhicules",
+  "choix": [
+   "perte de priorité",
+   "priorité de passage",
+   "la priorité à droite",
+   "bleu, jaune, rouge",
+   "bleu et rouge simultanément, puis jaune après"
+  ],
+  "images": [
+   "/images_extraites/page_67_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 341,
+  "texte": "Sur cette image Im1 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_67_image_2.jpeg",
+   "/images_extraites/page_67_image_5.png"
+  ]
+ },
+ {
+  "id": 342,
+  "texte": "Sur cette image Im2 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_68_image_12.jpeg",
+   "/images_extraites/page_68_image_14.png"
+  ]
+ },
+ {
+  "id": 343,
+  "texte": "Sur cette image Im3 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_68_image_16.jpeg",
+   "/images_extraites/page_68_image_14.png"
+  ]
+ },
+ {
+  "id": 344,
+  "texte": "Sur cette image, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_68_image_20.jpeg"
+  ]
+ },
+ {
+  "id": 345,
+  "texte": "Sur cette image Im5 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_69_image_11.jpeg",
+   "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png"
+  ]
+ },
+ {
+  "id": 346,
+  "texte": "Sur cette image Im6 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_69_image_14.jpeg",
+   "/images_extraites/page_69_image_16.png"
+  ]
+ },
+ {
+  "id": 347,
+  "texte": "Sur cette image Im7 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_69_image_17.jpeg",
+   "/images_extraites/page_70_image_18.png"
+  ]
+ },
+ {
+  "id": 348,
+  "texte": "Sur cette image Im8 P49, choisissez le panneau manquant parmi les panneaux proposés",
+  "choix": [],
+  "images": [
+   "/images_extraites/page_70_image_22.jpeg",
+   "/images_extraites/page_70_image_9.png"
+  ]
+ },
+ {
+  "id": 349,
+  "texte": "Sur cette image Im N°1 P60:",
+  "choix": [
+   "nous sommes en présence d’une ligne d’avertissement",
+   "le véhicule bleu peut dépasser",
+   "le véhicule rouge peut s’arrêter sur la chaussée",
+   "la ligne de rive peut être franchie"
+  ],
+  "images": [
+   "/images_extraites/page_70_image_23.jpeg"
+  ]
+ },
+ {
+  "id": 350,
+  "texte": "Sur cette image (Im 1 p57), quelle est la position de l'agent qui vous autorise le passage ?",
+  "choix": [
+   "Position a",
+   "Position b",
+   "Position c"
+  ],
+  "images": [
+   "/images_extraites/page_71_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 351,
+  "texte": "Quel est l’ordre de passage des véhicules à cette intersection (Im 2)",
+  "choix": [
+   "rouge- jaune – bleu – blanc",
+   "rouge et bleu simultanément puis blanc et jaune sur ordre de l’agent",
+   "jaune et blanc simultanément puis bleu et rouge sur ordre de l’agent"
+  ],
+  "images": [
+   "/images_extraites/page_71_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 352,
+  "texte": "A cette intersection In 3, quel sera l’ordre de passage des véhicules ?",
+  "choix": [
+   "rouge – blanc- jaune –vert",
+   "bleu et rouge simultanément puis bleu et vert au feu vert a b c",
+   "bleu et vert simultanément puis rouge et jaune sur l’ordre de l’agent"
+  ],
+  "images": [
+   "/images_extraites/page_71_image_3.jpeg"
+  ]
+ },
+ {
+  "id": 353,
+  "texte": "Sur cette image (Im5) que signifie le geste de l'agent N°1 ?",
+  "choix": [
+   "passer rapidement",
+   "ralentir",
+   "s'arrêter"
+  ],
+  "images": [
+   "/images_spe/image.png"
+  ]
+ },
+ {
+  "id": 354,
+  "texte": "Sur cette image Im 5 que signifie le geste de l'agent N°2 ?",
+  "choix": [
+   "passer rapidement",
+   "ralentir",
+   "s'arrêter"
+  ],
+  "images": [
+   "/images_spe/image.png"
+  ]
+ },
+ {
+  "id": 355,
+  "texte": "Sur cette image Im 5 que signifie la position de l'agent N°3 ?",
+  "choix": [
+   "passer rapidement",
+   "ralentir",
+   "s'arrêter"
+  ],
+  "images": [
+   "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png"
+  ]
+ },
+ {
+  "id": 356,
+  "texte": "A cette intersection Im 6 quel sera l'ordre de passage des véhicules ?",
+  "choix": [
+   "jaune-rouge-bleu",
+   "bleu et jaune simultanément puis rouge dès que la chaussée abordée par lui sera libre",
+   "vert, jaune et rouge, bleu sur l'ordre de l'agent"
+  ],
+  "images": [
+   "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png"
+  ]
+ },
+ {
+  "id": 357,
+  "texte": "A cette image Im 7 quel sera l'ordre de passage des véhicules ?",
+  "choix": [
+   "vert et jaune, puis rouge et bleu",
+   "rouge et bleu puis le jaune et vert",
+   "vert et jaune, puis rouge et bleu sur ordre de l'agent"
+  ],
+  "images": [
+   "/images_extraites/page_74_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 358,
+  "texte": "Sur cette image Im 1 quel est l'ordre de passage des voitures :",
+  "choix": [
+   "rouge et jaune simultanément puis bleue au feu vert",
+   "bleue puis rouge et jaune simultanément",
+   "jaune d'abord, bleue ensuite et enfin rouge"
+  ],
+  "images": [
+   "/images_extraites/page_74_image_2.jpeg"
+  ]
+ },
+ {
+  "id": 626,
+  "texte": "Les mains sur le volant sont placées correctement sur le dessin :",
+  "choix": [
+   "Dessin a",
+   "Dessin b",
+   "Dessin c",
+   "Dessin d"
+  ],
+  "images": [
+   "/images_extraites/page_113_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 912,
+  "texte": "La liaison entre le moteur et les roues est établie sur le schéma :",
+  "choix": [
+   "Schéma a",
+   "Schéma b",
+   "Schéma c"
+  ],
+  "images": [
+   "/images_extraites/page_135_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 919,
+  "texte": "Le conducteur doit intervenir le plus rapidement possible si l’un de ces voyants s’allume :",
+  "choix": [
+   "en circulation",
+   "alors qu’il met le contact"
+  ],
+  "images": [
+   "/images_extraites/page_136_image_1.jpeg"
+  ]
+ },
+ {
+  "id": 924,
+  "texte": "La pré-signalisation doit être indiquée par :",
+  "choix": [
+   "les plaques d'immatriculation",
+   "les feux de croisement",
+   "le signal de détresse",
+   "le triangle de pré-signalisation"
+  ],
+  "images": [
+   "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png"
+  ]
+ }
+]
