@@ -2,9 +2,9 @@ import Link from "next/link";
 
 /** Les entrées du sommaire, chacune à son encre d'intercalaire. */
 const FEATURES = [
+  { href: "/apprentissage", title: "Apprentissage", description: "Découvre la signification des panneaux et les réflexes à avoir", ink: "--grenat" },
   { href: "/revision", title: "Mode Révision", description: "Apprenez à votre rythme le code de la route", ink: "--outremer" },
   { href: "/examen", title: "Mode Examen", description: "Testez vos connaissances dans des conditions réelles", ink: "--foret" },
-  { href: "/apprentissage", title: "Apprentissage", description: "Découvre la signification des panneaux et les réflexes à avoir", ink: "--grenat" },
   { href: "/historique", title: "Historique", description: "Suivez votre progression au fil du temps", ink: "--brule" },
   { href: "/sommaire", title: "Sommaire", description: "Accédez à toutes les questions du code de la route", ink: "--ink-soft" },
 ];
