@@ -63,13 +63,6 @@ export const FAMILLES: { slug: string; nom: string; intro: string; ink: string }
     ink: "--foret",
   },
   {
-    slug: "ideogrammes",
-    nom: "Idéogrammes",
-    intro:
-      "Les idéogrammes ID précisent la nature d'une route ou d'un lieu : autoroute, tunnel, passage pour piétons, itinéraire bus…",
-    ink: "--brule",
-  },
-  {
     slug: "balises",
     nom: "Balises J",
     intro:

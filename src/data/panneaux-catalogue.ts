@@ -2632,8 +2632,8 @@ export const CATALOGUE: PanneauCatalogue[] = [
   },
   {
     "code": "ID1a",
-    "famille": "Idéogrammes",
-    "ink": "--brule",
+    "famille": "Interdictions et indications",
+    "ink": "--grenat",
     "url": "/panneaux/ideogrammes-svg/ID1a.svg"
   },
   {

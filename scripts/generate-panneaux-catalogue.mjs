@@ -18,6 +18,7 @@ const FAMILIES = [
   { dir: "interdiction", prefix: /^C/i, name: "Interdictions et indications", ink: "--grenat" },
   { dir: "obligation", prefix: /^D/i, name: "Direction et guidage", ink: "--outremer" },
   { dir: "indication", prefix: /^E/i, name: "Localisation", ink: "--foret" },
+  { dir: "interdiction", prefix: /^ID1a$/i, name: "Interdictions et indications", ink: "--grenat" },
   { dir: "ideogrammes", prefix: /^ID/i, name: "Idéogrammes", ink: "--brule" },
   { dir: "balises", prefix: /^J/i, name: "Balises J", ink: "--foret" },
   { dir: "divers", prefix: /./, name: "Autres signaux", ink: "--ink-soft" },
