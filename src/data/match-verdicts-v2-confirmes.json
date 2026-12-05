@@ -1,0 +1,65 @@
+[
+ {
+  "id": 56,
+  "image": "/images_extraites/page_9_image_6.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Obligation/B27a.svg",
+  "note": "Rond bleu arret d'autobus = B27a ; pictogramme bus vu de face dans le scan vs profil dans le SVG, sens identique, dessin approximatif acceptable."
+ },
+ {
+  "id": 127,
+  "image": "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger/A18.svg",
+  "note": "Panneau central A18 (IoU 0,86 ; fleches quasi symetriques a 180 degres) + panonceau 150 m non catalogue ; un seul panneau central -> SVG A18."
+ },
+ {
+  "id": 341,
+  "image": "/images_extraites/page_67_image_5.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3a.svg",
+  "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+ },
+ {
+  "id": 342,
+  "image": "/images_extraites/page_68_image_14.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3a.svg",
+  "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+ },
+ {
+  "id": 343,
+  "image": "/images_extraites/page_68_image_14.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3a.svg",
+  "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+ },
+ {
+  "id": 345,
+  "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3b.svg",
+  "note": "fragment recadré mais panneau complet et identifiable : triangle cédez le passage avec plaque « 150m », dessin identique à AB3b (150 m)"
+ },
+ {
+  "id": 346,
+  "image": "/images_extraites/page_69_image_16.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3a.svg",
+  "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+ },
+ {
+  "id": 347,
+  "image": "/images_extraites/page_70_image_18.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3a.svg",
+  "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+ },
+ {
+  "id": 348,
+  "image": "/images_extraites/page_70_image_9.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger-ab/AB3a.svg",
+  "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+ }
+]

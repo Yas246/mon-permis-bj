@@ -1,0 +1,324 @@
+[
+ {
+  "id": 23,
+  "image": "/images_extraites/page_4_image_3.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger/A1d.svg",
+  "note": "Panneau central A1d (IoU 0,94 en orientation normale, miroir 0,03) + panonceau 5 km non catalogue ; un seul panneau central -> SVG A1d."
+ },
+ {
+  "id": 24,
+  "image": "/images_extraites/page_4_image_4.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger/A3a.svg",
+  "note": "Panneau central A3a (IoU 0,98 normal, miroir 0,02) + panonceau 200 m non catalogue ; un seul panneau central -> SVG A3a."
+ },
+ {
+  "id": 56,
+  "image": "/images_extraites/page_9_image_6.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Obligation/B27a.svg",
+  "note": "Rond bleu arret d'autobus = B27a ; pictogramme bus vu de face dans le scan vs profil dans le SVG, sens identique, dessin approximatif acceptable."
+ },
+ {
+  "id": 63,
+  "image": "/images_extraites/page_10_image_4.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+  "note": "Panneau central B14_50 identique (rond + chiffres) + panneau complementaire camion non catalogue ; un seul panneau central -> SVG B14_50."
+ },
+ {
+  "id": 127,
+  "image": "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger/A18.svg",
+  "note": "Panneau central A18 (IoU 0,86 ; fleches quasi symetriques a 180 degres) + panonceau 150 m non catalogue ; un seul panneau central -> SVG A18."
+ },
+ {
+  "id": 135,
+  "image": "/images_spe/{F3288C18-224D-42DC-AEC5-FADF52A04F3E}.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger/A7.svg",
+  "note": "Panneau central A7 (IoU 0,84 ; cloture symetrique) + panonceau SIGNAL AUTOMATIQUE non catalogue (code livre A7-1) ; un seul panneau central -> SVG A7."
+ },
+ {
+  "id": 160,
+  "image": "/images_spe/{ADC51496-BF33-4729-B619-D06B2993734F}.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/danger/A1d.svg",
+  "note": "Panneau central A1d (IoU 0,79-0,90 normal, miroir < 0,05) + panonceau 500 m non catalogue ; un seul panneau central -> SVG A1d."
+ },
+ {
+  "id": 183,
+  "image": "/images_spe/{29705242-ED2B-4581-A513-609884F2E202}.png",
+  "verdict": "match-exact",
+  "svg": "/panneaux/priorite/Interdiction/B14_50.svg",
+  "note": "Panneau central B14_50 identique + panonceau 300 m (fleches montantes) non catalogue ; un seul panneau central -> SVG B14_50."
+ },
+ {
+  "id": 28,
+  "image": "/images_extraites/page_5_image_1.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Orientation porte le sens : cycliste oriente a droite = miroir de A21 (le SVG A21 l'oriente a gauche), debouche venant de droite ; aucun panneau cycliste a droite au catalogue."
+ },
+ {
+  "id": 30,
+  "image": "/images_extraites/page_5_image_1.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Orientation porte le sens : cycliste oriente a droite = miroir de A21 (le SVG A21 l'oriente a gauche), debouche venant de droite ; aucun panneau cycliste a droite au catalogue."
+ },
+ {
+  "id": 59,
+  "image": "/images_extraites/page_9_image_4.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "B14 limite 60 km/h + plaque complementaire moto : B14_60 absent du catalogue (30/50/70/90/110/130 seulement) et plaque moto inexistante."
+ },
+ {
+  "id": 60,
+  "image": "/images_extraites/page_9_image_5.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Rond bleu « VEHICULES LENTS » + panneau fleche : variante textuelle absente du catalogue (B29_ex1/ex2 = ALLUMEZ VOS FEUX / CIRCULEZ AU PAS) et panneau fleche non catalogue."
+ },
+ {
+  "id": 122,
+  "image": "/images_extraites/page_19_image_4.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "B14 limite 60 km/h + plaque moto : B14_60 absent du catalogue (30/50/70/90/110/130 seulement) et plaque moto inexistante."
+ },
+ {
+  "id": 123,
+  "image": "/images_spe/{2F1348B2-596C-4E06-A3AE-84DD76B575FA}.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Cartouche de route RIE + signal de localite DASSA barre (fin d'agglomeration) : aucun equivalent au catalogue (KX50 = panneau a texte LED, sans rapport)."
+ },
+ {
+  "id": 130,
+  "image": "/images_spe/{946E2F02-2948-41E7-B8AC-E180F2649406}.png",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Cartouche RIE + signal de localite SAVE : aucun equivalent au catalogue (KX50 = panneau a texte LED, sans rapport)."
+ },
+ {
+  "id": 168,
+  "image": "/images_extraites/page_26_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene : marquage en zigzag, voiture, abri et panneau d'arret de bus minuscule dans le decor ; aucun panneau central isolable."
+ },
+ {
+  "id": 170,
+  "image": "/images_extraites/page_27_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene : marquage au sol (ligne jaune discontinue en bord de trottoir), aucun panneau du catalogue."
+ },
+ {
+  "id": 171,
+  "image": "/images_extraites/page_27_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene : marquage au sol (ligne jaune discontinue), aucun panneau du catalogue."
+ },
+ {
+  "id": 172,
+  "image": "/images_extraites/page_27_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene : feu tricolore au rouge + voiture a la ligne d'arret ; feu non catalogue, aucun panneau."
+ },
+ {
+  "id": 173,
+  "image": "/images_extraites/page_28_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene : triangles cedez-le-passage dessines dans le decor + marquage ; panneaux non centraux."
+ },
+ {
+  "id": 174,
+  "image": "/images_extraites/page_28_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene : triangles cedez-le-passage dans le decor + marquage ; panneaux non centraux."
+ },
+ {
+  "id": 218,
+  "image": "/images_extraites/page_35_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I17 : triangle A13b (pietons) dessine dans le decor, non central."
+ },
+ {
+  "id": 220,
+  "image": "/images_extraites/page_36_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I14 : triangle AB1 dessine dans le decor, non central."
+ },
+ {
+  "id": 225,
+  "image": "/images_extraites/page_37_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I3 : triangles AB3 et panneaux jaunes/noirs dans le decor, non centraux."
+ },
+ {
+  "id": 226,
+  "image": "/images_extraites/page_37_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I7 : deux vehicules seulement, aucun panneau."
+ },
+ {
+  "id": 227,
+  "image": "/images_extraites/page_38_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I9 (place ronde-point) : plusieurs vehicules + cycliste, aucun panneau."
+ },
+ {
+  "id": 228,
+  "image": "/images_extraites/page_38_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I7 : aucun panneau."
+ },
+ {
+  "id": 229,
+  "image": "/images_extraites/page_38_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I7 : aucun panneau."
+ },
+ {
+  "id": 230,
+  "image": "/images_extraites/page_39_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I8 : triangle AB1 dans le decor, non central."
+ },
+ {
+  "id": 231,
+  "image": "/images_extraites/page_39_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I9 (ronde-point) : plusieurs vehicules, aucun panneau."
+ },
+ {
+  "id": 233,
+  "image": "/images_extraites/page_40_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I10 : triangles AB1 dans le decor, non centraux."
+ },
+ {
+  "id": 234,
+  "image": "/images_extraites/page_40_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I12 : feux tricolores dans le decor, aucun panneau du catalogue."
+ },
+ {
+  "id": 235,
+  "image": "/images_extraites/page_41_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I18 : feu tricolore + pietons dans le decor, aucun panneau."
+ },
+ {
+  "id": 236,
+  "image": "/images_extraites/page_41_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I6 : STOP + cedez-le-passage + panneaux jaunes/noirs dans le decor (plusieurs panneaux, aucun central)."
+ },
+ {
+  "id": 237,
+  "image": "/images_extraites/page_41_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I17 : triangle A13b dans le decor, non central."
+ },
+ {
+  "id": 238,
+  "image": "/images_extraites/page_42_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I22 : feu tricolore + pietons dans le decor, aucun panneau."
+ },
+ {
+  "id": 240,
+  "image": "/images_extraites/page_42_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene passage a niveau PN1 : demi-barrieres + croix Saint-Andre AB7 + A7 SIGNAL AUTOMATIQUE dans le decor, non centraux."
+ },
+ {
+  "id": 241,
+  "image": "/images_extraites/page_43_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene passage a niveau PN3 : AB7 + triangle cedez-le-passage dans le decor, non centraux."
+ },
+ {
+  "id": 242,
+  "image": "/images_extraites/page_43_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene passage a niveau PN1 : A7 + AB7 dans le decor, non centraux."
+ },
+ {
+  "id": 244,
+  "image": "/images_extraites/page_44_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I11 : triangles AB1 dans le decor, non centraux."
+ },
+ {
+  "id": 245,
+  "image": "/images_extraites/page_44_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I12 : feux dans le decor, aucun panneau."
+ },
+ {
+  "id": 246,
+  "image": "/images_extraites/page_45_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I24 : feux tricolores dans le decor, aucun panneau."
+ },
+ {
+  "id": 247,
+  "image": "/images_extraites/page_45_image_3.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I26 : feux tricolores dans le decor, aucun panneau."
+ },
+ {
+  "id": 248,
+  "image": "/images_extraites/page_45_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I3 : AB3 + panneaux jaunes/noirs dans le decor, non centraux."
+ },
+ {
+  "id": 249,
+  "image": "/images_extraites/page_46_image_1.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I14 : AB1 dans le decor, non central."
+ },
+ {
+  "id": 250,
+  "image": "/images_extraites/page_46_image_2.jpeg",
+  "verdict": "pas-equivalent",
+  "svg": null,
+  "note": "Scene d'intersection I1 : AB6 (losange) + triangle cedez-le-passage dans le decor, non centraux."
+ }
+]

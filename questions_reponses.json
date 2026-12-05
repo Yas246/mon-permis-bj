@@ -1614,7 +1614,7 @@
     ],
     "page": 10,
     "contextImages": [
-      "/images_extraites/page_9_image_6.png"
+      "/panneaux/priorite/Obligation/B27a.svg"
     ]
   },
   {
@@ -3670,7 +3670,7 @@
     ],
     "page": 29,
     "contextImages": [
-      "/images_spe/{6D903EAB-C6F8-4B15-A74D-229BE77085D4}.png"
+      "/panneaux/danger/A18.svg"
     ]
   },
   {
@@ -9891,7 +9891,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_extraites/page_67_image_5.png"
+        "image": "/panneaux/danger-ab/AB3a.svg"
       },
       {
         "type": "image",
@@ -9924,7 +9924,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_extraites/page_68_image_14.png"
+        "image": "/panneaux/danger-ab/AB3a.svg"
       },
       {
         "type": "image",
@@ -9967,7 +9967,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_extraites/page_68_image_14.png"
+        "image": "/panneaux/danger-ab/AB3a.svg"
       },
       {
         "type": "image",
@@ -10054,7 +10054,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png"
+        "image": "/panneaux/danger-ab/AB3b.svg"
       }
     ],
     "answer": [
@@ -10087,7 +10087,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_extraites/page_69_image_16.png"
+        "image": "/panneaux/danger-ab/AB3a.svg"
       },
       {
         "type": "image",
@@ -10110,7 +10110,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_extraites/page_70_image_18.png"
+        "image": "/panneaux/danger-ab/AB3a.svg"
       },
       {
         "type": "image",
@@ -10153,7 +10153,7 @@
       {
         "type": "image",
         "content": "",
-        "image": "/images_extraites/page_70_image_9.png"
+        "image": "/panneaux/danger-ab/AB3a.svg"
       },
       {
         "type": "image",

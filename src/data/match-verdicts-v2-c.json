@@ -1,0 +1,408 @@
+[
+  {
+    "id": 251,
+    "image": "/images_extraites/page_47_image_2.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène I5 avec véhicules : losange route prioritaire (AB6) en bas à gauche + losange vu de dos en haut à droite ; panneaux périphériques, aucun panneau central"
+  },
+  {
+    "id": 252,
+    "image": "/images_extraites/page_47_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène d'intersection avec véhicules ; un seul panneau AB1 (priorité à droite) en bas à gauche mais accessoire : l'ordre de passage dépend des véhicules ; de plus l'orientation porte le sens (côté prioritaire du panneau selon le dessin), à remplacer à la main si besoin"
+  },
+  {
+    "id": 253,
+    "image": "/images_extraites/page_48_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de nuit avec feux tricolores, aucun panneau (confirmé après relecture)"
+  },
+  {
+    "id": 254,
+    "image": "/images_extraites/page_48_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de nuit avec feux tricolores et camion de pompiers, aucun panneau (confirmé)"
+  },
+  {
+    "id": 255,
+    "image": "/images_extraites/page_49_image_2.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène I15 : deux triangles cédez le passage nus (≈ AB3a) placés séparément aux abords, aucun panneau central"
+  },
+  {
+    "id": 256,
+    "image": "/images_extraites/page_49_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de nuit avec feux tricolores, aucun panneau (confirmé)"
+  },
+  {
+    "id": 257,
+    "image": "/images_extraites/page_49_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de nuit avec feux tricolores, aucun panneau (confirmé)"
+  },
+  {
+    "id": 287,
+    "image": "/images_extraites/page_54_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D9), aucun panneau (confirmé)"
+  },
+  {
+    "id": 288,
+    "image": "/images_extraites/page_54_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D10), aucun panneau (confirmé)"
+  },
+  {
+    "id": 289,
+    "image": "/images_extraites/page_55_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D11), aucun panneau (confirmé)"
+  },
+  {
+    "id": 290,
+    "image": "/images_extraites/page_55_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D12), aucun panneau (confirmé)"
+  },
+  {
+    "id": 291,
+    "image": "/images_extraites/page_56_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D13), aucun panneau (confirmé)"
+  },
+  {
+    "id": 292,
+    "image": "/images_extraites/page_56_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D13), aucun panneau (confirmé)"
+  },
+  {
+    "id": 293,
+    "image": "/images_extraites/page_56_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D9, même dessin que page_54_image_1), aucun panneau (confirmé)"
+  },
+  {
+    "id": 294,
+    "image": "/images_extraites/page_57_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D10, même dessin que page_54_image_2), aucun panneau (confirmé)"
+  },
+  {
+    "id": 295,
+    "image": "/images_extraites/page_57_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (D4), aucun panneau (confirmé)"
+  },
+  {
+    "id": 319,
+    "image": "/images_extraites/page_61_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schéma d'intersection avec feux tricolores et flèches au sol, aucun panneau (confirmé)"
+  },
+  {
+    "id": 320,
+    "image": "/images_extraites/page_61_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schéma d'intersection avec feux tricolores, aucun panneau (confirmé)"
+  },
+  {
+    "id": 321,
+    "image": "/images_extraites/page_62_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schéma d'intersection avec feux tricolores, aucun panneau (confirmé)"
+  },
+  {
+    "id": 322,
+    "image": "/images_extraites/page_62_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schéma d'intersection avec feux tricolores et piéton, aucun panneau (confirmé)"
+  },
+  {
+    "id": 323,
+    "image": "/images_extraites/page_62_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schéma d'intersection avec potences de feux tricolores, aucun panneau (confirmé)"
+  },
+  {
+    "id": 333,
+    "image": "/images_extraites/page_64_image_2.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im3 : feux tricolores + losange route prioritaire (AB6) au centre-droit ; le panneau est accessoire à la scène de passage"
+  },
+  {
+    "id": 334,
+    "image": "/images_extraites/page_64_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène Im3 : un seul panneau AB1 (priorité à droite) en bas à droite mais scène de véhicules (l'ordre de passage dépend des véhicules) ; panneau en coin, non central et orientation porte le sens (côté prioritaire), à remplacer à la main si besoin"
+  },
+  {
+    "id": 335,
+    "image": "/images_extraites/page_65_image_1.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im2 : cédez le passage nu (≈ AB3a) + cédez le passage avec « 150 m » (AB3b), panneaux séparés"
+  },
+  {
+    "id": 336,
+    "image": "/images_extraites/page_65_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène d'intersection sans panneau identifiable (extraction partielle) (confirmé)"
+  },
+  {
+    "id": 337,
+    "image": "/images_extraites/page_65_image_3.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im4 : STOP (AB4) sur potence + losange route prioritaire (AB6) en bas à droite ; panneaux séparés"
+  },
+  {
+    "id": 338,
+    "image": "/images_extraites/page_66_image_1.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im5 : cédez le passage nu (≈ AB3a) sur potence + triangle annonce d'intersection avec barre (AB2) en bas à droite ; panneaux séparés"
+  },
+  {
+    "id": 339,
+    "image": "/images_extraites/page_66_image_2.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im6 : cédez le passage nu (≈ AB3a) sur potence + losange route prioritaire (AB6) en bas à droite ; panneaux séparés"
+  },
+  {
+    "id": 340,
+    "image": "/images_extraites/page_67_image_1.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im7 : STOP (AB4) + cédez le passage + « STOP 150 m » (AB5) + losange à barre noire avec « 200 m » (AB7) ; 4 panneaux séparés"
+  },
+  {
+    "id": 341,
+    "image": "/images_extraites/page_67_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène Im1 P49 : plaque « ? » (essentielle à la question du panneau manquant) + triangle AB1 en bas à gauche ; le « ? » est le sujet, l'image ne se réduit pas à un seul panneau"
+  },
+  {
+    "id": 341,
+    "image": "/images_extraites/page_67_image_5.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+  },
+  {
+    "id": 342,
+    "image": "/images_extraites/page_68_image_12.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène Im2 P49 : plaque « ? » (essentielle) + triangle annonce d'intersection (AB2) à droite ; le « ? » est le sujet"
+  },
+  {
+    "id": 342,
+    "image": "/images_extraites/page_68_image_14.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+  },
+  {
+    "id": 343,
+    "image": "/images_extraites/page_68_image_16.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im3 P49 : plaque « ? » + cédez le passage nu (≈ AB3a) + cédez avec « 150 m » (AB3b) ; panneaux séparés"
+  },
+  {
+    "id": 343,
+    "image": "/images_extraites/page_68_image_14.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+  },
+  {
+    "id": 344,
+    "image": "/images_extraites/page_68_image_20.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène : plaque « ? » + deux losanges route prioritaire (AB6) + cédez avec « 150 m » (AB3b) ; panneaux séparés"
+  },
+  {
+    "id": 345,
+    "image": "/images_extraites/page_69_image_11.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène Im5 P49 : plaque « ? » (essentielle) + cédez le passage nu (≈ AB3a) ; le « ? » est le sujet"
+  },
+  {
+    "id": 345,
+    "image": "/images_spe/{431D9AC1-46CE-444D-B1F1-596F067826B2}.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3b.svg",
+    "note": "fragment recadré mais panneau complet et identifiable : triangle cédez le passage avec plaque « 150m », dessin identique à AB3b (150 m)"
+  },
+  {
+    "id": 346,
+    "image": "/images_extraites/page_69_image_14.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène Im6 P49 : plaque « ? » (essentielle) + STOP (AB4) ; le « ? » est le sujet"
+  },
+  {
+    "id": 346,
+    "image": "/images_extraites/page_69_image_16.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+  },
+  {
+    "id": 347,
+    "image": "/images_extraites/page_69_image_17.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène Im7 P49 : plaque « ? » (essentielle) + losange route prioritaire (AB6) en haut à gauche ; le « ? » est le sujet"
+  },
+  {
+    "id": 347,
+    "image": "/images_extraites/page_70_image_18.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+  },
+  {
+    "id": 348,
+    "image": "/images_extraites/page_70_image_22.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im8 P49 : plaque « ? » + STOP (AB4) + cédez « STOP 150 m » (AB5) ; panneaux séparés"
+  },
+  {
+    "id": 348,
+    "image": "/images_extraites/page_70_image_9.png",
+    "verdict": "match-exact",
+    "svg": "/panneaux/danger-ab/AB3a.svg",
+    "note": "triangle cédez le passage seul (nu) ; AB3a ajoute une plaque CÉDEZ LE PASSAGE sous le panneau — même précédent que b1 id20/id25"
+  },
+  {
+    "id": 349,
+    "image": "/images_extraites/page_70_image_23.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène de marquage au sol (ligne d'avertissement), aucun panneau (confirmé)"
+  },
+  {
+    "id": 350,
+    "image": "/images_extraites/page_71_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "trois positions d'agent, aucun panneau (confirmé)"
+  },
+  {
+    "id": 351,
+    "image": "/images_extraites/page_71_image_2.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène d'intersection avec agent, aucun panneau (confirmé)"
+  },
+  {
+    "id": 352,
+    "image": "/images_extraites/page_71_image_3.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "scène d'intersection avec agent et feux tricolores, aucun panneau (confirmé)"
+  },
+  {
+    "id": 353,
+    "image": "/images_spe/image.png",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "gestes d'agent (balle jaune / rouge), aucun panneau (confirmé)"
+  },
+  {
+    "id": 354,
+    "image": "/images_spe/image.png",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "gestes d'agent (balle jaune / rouge), même image que id353, aucun panneau (confirmé)"
+  },
+  {
+    "id": 355,
+    "image": "/images_spe/{4D69A669-400B-4EBA-8B55-4E5809E6EF91}.png",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "positions d'agent, aucun panneau (confirmé)"
+  },
+  {
+    "id": 356,
+    "image": "/images_spe/{87682222-4ED6-40A9-82D6-611E57989C0C}.png",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im6 : agent + cédez le passage nu (≈ AB3a) + cédez « 150 m » (AB3b) + losanges (AB6) ; panneaux multiples séparés"
+  },
+  {
+    "id": 357,
+    "image": "/images_extraites/page_74_image_1.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im7 : agent + feux tricolores + losange route prioritaire (AB6) + cédez près du véhicule vert ; panneaux multiples"
+  },
+  {
+    "id": 358,
+    "image": "/images_extraites/page_74_image_2.jpeg",
+    "verdict": "image-multi",
+    "svg": null,
+    "note": "scène Im1 : feux tricolores + losange route prioritaire (AB6) + panneau triangulaire près du véhicule rouge ; panneaux multiples"
+  },
+  {
+    "id": 626,
+    "image": "/images_extraites/page_113_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "quatre dessins de volants avec placement des mains, aucun panneau (confirmé)"
+  },
+  {
+    "id": 912,
+    "image": "/images_extraites/page_135_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schémas techniques d'embrayage/transmission, aucun panneau (confirmé)"
+  },
+  {
+    "id": 919,
+    "image": "/images_extraites/page_136_image_1.jpeg",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "voyants du tableau de bord (batterie, température, huile, frein), aucun panneau routier (confirmé)"
+  },
+  {
+    "id": 924,
+    "image": "/images_spe/{A3983D87-1617-48DD-AD4E-9E8279A1AA57}.png",
+    "verdict": "pas-equivalent",
+    "svg": null,
+    "note": "schéma d'une remorque/attelage, aucun panneau du catalogue (confirmé)"
+  }
+]
